@@ -1,0 +1,41 @@
+# SWRPG Character Builder: test vault
+
+A copy of the [SWRPG GM Vault](https://github.com/Doghouse-Mike/SWRPG-GM-Vault) with the
+**SWRPG Character Builder** plugin installed and enabled. It's for testing the plugin.
+
+## Getting started
+
+1. Clone or download this repo and open the folder as a vault in Obsidian (1.13 or later).
+2. When Obsidian asks, choose **Trust author and enable plugins**. The builder is the only community
+   plugin.
+3. Open a character in `Characters/Revenge crew/` and click **Edit in builder**.
+4. To make your own character, click the ribbon icon (a user with a plus) or run *SWRPG: New character*.
+
+## What's included
+
+- **The rules vault**: careers, specialisations, talents, species, equipment, Force powers and Lore,
+  from the Star Wars RPG (FFG) wiki and Wookieepedia.
+  - Specialisation notes carry `tree_links_*` properties: which talent boxes are joined.
+  - Species notes carry `chargen_*` properties: free ranks and special rules.
+- **The plugin** (`.obsidian/plugins/swrpg-chargen`), with three OggDude datasets already imported. They
+  add Force power and signature ability trees, plus reSpec and homebrew content:
+  - OggDude official data, from
+    [Septaris/OggDudes-Custom-Dataset-SW](https://github.com/Septaris/OggDudes-Custom-Dataset-SW).
+  - The [reSpecialized Project](https://www.swrpgcommunity.com/homebrew/respecialized-project).
+  - [Fires of Resistance](https://forum.swrpgcommunity.com/t/fires-of-resistance/493).
+  - Homebrew and reSpec stay hidden until you tick their switches in the builder header or settings.
+- **Test characters**: the crew of the Revenge from *Our Flag Means Death*, plus Elliot (a droid slicer).
+  - They are legal builds, from fresh starting characters to ~250 XP.
+  - Between them they cover a second specialisation, Force power trees, droid free ranks, an extra-limbed
+    species, attachments with mods, a Tinkerer tweak and custom items.
+  - Each exports to OggDude XML (*Export OggDude XML*), which RPG Sessions can import.
+
+## Notes
+
+- **Editing the sheet**: the generated sheet sits between the **Edit in builder** bar and the "end of
+  generated sheet" divider. Edits there are replaced on the next save; the builder asks first.
+- **Your own notes**: write anything that should stay below the divider.
+
+Wiki text is CC BY-SA 3.0; see LICENSE. The datasets are the work of their authors and are included
+only for testing. This is an unofficial fan project, not affiliated with Lucasfilm, Disney, Fantasy
+Flight Games, Edge Studio, Fandom or Obsidian.

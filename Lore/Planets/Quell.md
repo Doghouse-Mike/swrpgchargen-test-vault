@@ -1,0 +1,134 @@
+---
+title: "Quell"
+source: "https://starwars.fandom.com/wiki/Quell"
+revision: 15817888
+archived: 2026-12-02
+categories:
+  - "Category - Canon articles"
+  - "Category - Locations along the Salin Corridor"
+  - "Category - Locations in grid square Q-6"
+  - "Category - Nuiri sector locations"
+  - "Category - Planets in the New Territories"
+  - "Category - Planets in the Outer Rim Territories"
+  - "Category - Terrestrial planets"
+counterpart: "Quell - Legends"
+region:
+  - "Outer Rim Territories"
+  - "New Territories"
+sector:
+  - "Nuiri sector"
+system:
+  - "Quell system"
+grid_square: "Q-6"
+trade_routes:
+  - "Salin Corridor"
+class:
+  - "Terrestrial"
+continuity: "Canon"
+kind: "Planets"
+tags:
+  - fandom/starwars
+---
+**Other version:** [Legends](<https://starwars.fandom.com/wiki/Quell/Legends>)
+
+> [!infobox|planet] Quell
+> ![Quell-BTCG|250](https://static.wikia.nocookie.net/starwars/images/1/1a/Quell-BTCG.png/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Astrographical information** | |
+> | Region | • [Outer Rim Territories](<https://starwars.fandom.com/wiki/Outer_Rim_Territories>)[^Jedi-Crash-1]<br>• [New Territories](<https://starwars.fandom.com/wiki/New_Territories>)[^New-Territories-2] |
+> | Sector | [Nuiri sector](<https://starwars.fandom.com/wiki/Nuiri_sector>)[^Appendix-3] |
+> | System | [Quell system](<https://starwars.fandom.com/wiki/Quell_system>)[^Jedi-Crash-1] |
+> | Grid square | [Q-6](<https://starwars.fandom.com/wiki/Standard_Galactic_Grid>)[^Map-4] |
+> | Trade routes | [Salin Corridor](<https://starwars.fandom.com/wiki/Salin_Corridor>)[^Salin-5] |
+> | **Physical information** | |
+> | Class | Terrestrial[^Quell-card-6] |
+
+> "*Some battles simply can't be won. By the time we got to Quell, it was clear that the Separatists had the upper hand and weren't about to loosen their grip. Our only choice was to rescue Jedi General Aayla Secura from her flagship before it plummeted to the planet below. The Republic lost three Star Destroyers and a lot more good soldiers that day. It wasn't our best effort, but at least we lived to fight again—barely.*"
+>
+> ―Rex, *The Secrets of the Clone Troopers*
+>
+
+**Quell** was a terrestrial [planet](<https://starwars.fandom.com/wiki/Planet>) located in the [Quell system](<https://starwars.fandom.com/wiki/Quell_system>) of the [Outer Rim Territories](<https://starwars.fandom.com/wiki/Outer_Rim_Territories>). In [21 BBY](<https://starwars.fandom.com/wiki/21_BBY>), the planet served as a site of a [Clone Wars](<https://starwars.fandom.com/wiki/Clone_Wars>) [engagement](<https://starwars.fandom.com/wiki/Battle_of_Quell>), where the [Galactic Republic](<https://starwars.fandom.com/wiki/Galactic_Republic>) [task force](<https://starwars.fandom.com/wiki/Aayla_Secura's_task_force>) of [Jedi General](<https://starwars.fandom.com/wiki/Jedi_General>) [Aayla Secura](<https://starwars.fandom.com/wiki/Aayla_Secura>) was attacked by a [Confederacy of Independent Systems](<https://starwars.fandom.com/wiki/Confederacy_of_Independent_Systems>) [squadron](<https://starwars.fandom.com/wiki/TF-1726's_squadron>) of [frigates](<https://starwars.fandom.com/wiki/Frigate>) [commanded](<https://starwars.fandom.com/wiki/Commanding_officer>) by the [T-series tactical droid](<https://starwars.fandom.com/wiki/T-series_military_strategic_analysis_and_tactics_droid>) [TF-1726](<https://starwars.fandom.com/wiki/TF-1726>). During the battle, the Republic forces were inflicted with heavy casualties as the Confederacy claimed victory.
+
+## Description
+
+> "*We're entering the atmosphere.*"
+>
+> ―Aayla Secura, during the Battle of Quell
+>
+
+Quell was a largely unremarkable[^HC-73-8] terrestrial[^Quell-card-6] [planet](<https://starwars.fandom.com/wiki/Planet>)[^HC-73-8] located in the far reaches of[^Jedi-Crash-1] the [Nuiri sector](<https://starwars.fandom.com/wiki/Nuiri_sector>)'s[^Appendix-3] [Quell system](<https://starwars.fandom.com/wiki/Quell_system>)[^Jedi-Crash-1] and the distant reaches of [the galaxy](<https://starwars.fandom.com/wiki/The_galaxy>),[^Battles-9] in the regions known as the [Outer Rim Territories](<https://starwars.fandom.com/wiki/Outer_Rim_Territories>)[^Jedi-Crash-1] and [New Territories](<https://starwars.fandom.com/wiki/New_Territories>).[^New-Territories-2] Situated in grid square Q-6 of the [Standard Galactic Grid](<https://starwars.fandom.com/wiki/Standard_Galactic_Grid>), Quell was located along[^Map-4] the [Salin Corridor](<https://starwars.fandom.com/wiki/Salin_Corridor>) [hyperspace route](<https://starwars.fandom.com/wiki/Hyperspace_route>),[^Salin-5] which connected it to the astronomical object [[Yalbec Prime]] and[^Map-4] the planet[^USWNE-10] [[Lola Sayu]].[^Map-4] Viewed from [space](<https://starwars.fandom.com/wiki/Realspace>), the planet's surface was [cerulean](<https://starwars.fandom.com/wiki/Color>) in color[^Episode-Gallery-11] and its [atmosphere](<https://starwars.fandom.com/wiki/Atmosphere>) featured white [clouds](<https://starwars.fandom.com/wiki/Cloud>).[^Jedi-Crash-1] Quell had a brown terrain with large spherical formations sprouting out of the ground.[^Quell-card-6]
+
+## History
+
+> "*Hurry, Skywalker. We're depending on you.*"
+>
+> ―Aayla Secura, after her forces begin to suffer heavy casualties
+>
+
+![Aayla Secura's forces engaged a Separatist squadron in Quell's atmosphere.|300](https://static.wikia.nocookie.net/starwars/images/9/91/Battle_of_Quell2.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Aayla Secura's forces engaged a Separatist squadron in Quell's atmosphere.
+
+Aayla Secura's forces engaged a Separatist squadron in Quell's atmosphere.
+
+In [21 BBY](<https://starwars.fandom.com/wiki/21_BBY>),[^Timelines-12] during the [Clone Wars](<https://starwars.fandom.com/wiki/Clone_Wars>) fought between the [Galactic Republic](<https://starwars.fandom.com/wiki/Galactic_Republic>) and the [Confederacy of Independent Systems](<https://starwars.fandom.com/wiki/Confederacy_of_Independent_Systems>), the Republic [task force](<https://starwars.fandom.com/wiki/Aayla_Secura's_task_force>) of three [[Venator-class Star Destroyer|*Venator*-class Star Destroyers]], including the [*Liberty*](<https://starwars.fandom.com/wiki/Liberty_(Venator-class)>), [commanded](<https://starwars.fandom.com/wiki/Commanding_officer>) by [[Twi'lek]] [Jedi General](<https://starwars.fandom.com/wiki/Jedi_General>) [Aayla Secura](<https://starwars.fandom.com/wiki/Aayla_Secura>) came under [attack](<https://starwars.fandom.com/wiki/Battle_of_Quell>) by a Confederacy[^Jedi-Crash-1] [naval](<https://starwars.fandom.com/wiki/Confederacy_of_Independent_Systems_Navy>) [squadron](<https://starwars.fandom.com/wiki/TF-1726's_squadron>)[^Battles-9] of five [*Munificent*-class star frigates](<https://starwars.fandom.com/wiki/Munificent-class_star_frigate>) led by the [T-series military strategic analysis and tactics droid](<https://starwars.fandom.com/wiki/T-series_military_strategic_analysis_and_tactics_droid>) [TF-1726](<https://starwars.fandom.com/wiki/TF-1726>).[^Jedi-Crash-1] As the [battle](<https://starwars.fandom.com/wiki/Space_warfare>) raged, Secura's [327th Star Corps](<https://starwars.fandom.com/wiki/327th_Star_Corps>) [clone troopers](<https://starwars.fandom.com/wiki/Clone_trooper>) experienced heavy casualties, while the Republic [vessels](<https://starwars.fandom.com/wiki/Star_Destroyer>) descended from [orbit](<https://starwars.fandom.com/wiki/Orbit>) into the planet's upper atmosphere, where the attacks further intensified.[^Battles-9] Informed of Secura's situation over Quell, fellow [Jedi](<https://starwars.fandom.com/wiki/Jedi>) [[General]] [Anakin Skywalker](<https://starwars.fandom.com/wiki/Anakin_Skywalker>) and his [[Padawan]], [Ahsoka Tano](<https://starwars.fandom.com/wiki/Ahsoka_Tano>), reached the planet's orbit aboard the *Venator*-class Star Destroyer *[Resolute](<https://starwars.fandom.com/wiki/Resolute>)*.[^Jedi-Crash-1]
+
+Arriving over Quell, as the Twi'lek Jedi lost her accompanying pair of [Star Destroyers](<https://starwars.fandom.com/wiki/Starship>), Skywalker launched several [Low Altitude Assault Transport/infantry](<https://starwars.fandom.com/wiki/Low_Altitude_Assault_Transport/infantry>) [gunships](<https://starwars.fandom.com/wiki/Gunship>) from his [flagship](<https://starwars.fandom.com/wiki/Flagship>) in order to board the *Liberty* and rescue Secura. A Republic [*Consular*-class cruiser](<https://starwars.fandom.com/wiki/Unidentified_Consular-class_cruiser_(Quell)>) proceeded to dock with the *Liberty*'s lower [hangar](<https://starwars.fandom.com/wiki/Hangar>) as per Skywalker's orders in an effort to extract the Jedi and return to the *Resolute*. However, as the Jedi and several [clone](<https://starwars.fandom.com/wiki/Cloning>) [troopers](<https://starwars.fandom.com/wiki/Trooper>), including [Clone Captain](<https://starwars.fandom.com/wiki/Clone_Captain>) [Rex](<https://starwars.fandom.com/wiki/Rex>), [Lucky](<https://starwars.fandom.com/wiki/Lucky>), [Flash](<https://starwars.fandom.com/wiki/Flash>), and [Cameron](<https://starwars.fandom.com/wiki/Cameron>), boarded the [frigate](<https://starwars.fandom.com/wiki/Consular-class_cruiser_(Charger_c70_retrofit)>), Skywalker was injured while attempting to hold back an explosion using [the Force](<https://starwars.fandom.com/wiki/The_Force>) in order to allow his compatriots to enter the [ship](<https://starwars.fandom.com/wiki/Frigate>). While fleeing from the *Liberty*—which plummeted to Quell's surface—and returning to the *Resolute*, the frigate suffered damage from crossfire and was forced to activate its [hyperdrive](<https://starwars.fandom.com/wiki/Hyperdrive>). The vessel thus entered [hyperspace](<https://starwars.fandom.com/wiki/Hyperspace>), departing to the planet [[Maridun]], while the Republic's remaining forces continued to engage the Confederacy in Quell's atmosphere.[^Jedi-Crash-1]
+
+![Aayla Secura and the 327th returned to Quell later in the Clone Wars.|300](https://static.wikia.nocookie.net/starwars/images/9/90/Secura-327-art-canon-cropping.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Aayla Secura and the 327th returned to Quell later in the Clone Wars.
+
+Aayla Secura and the 327th returned to Quell later in the Clone Wars.
+
+After the battle had ended at Quell, the Confederacy had secured an unqualified victory over the Republic, which revealed the latter's struggles in maintaining control throughout the Outer Rim Territories, where acts of separatism had begun to flourish. In addition, the Battle of Quell also underscored how ultimate Republic victory in the war over the Confederacy was not truly certain.[^Battles-9]
+
+Later in the war, by the time [Phase II clone trooper armor](<https://starwars.fandom.com/wiki/Phase_II_clone_trooper_armor>) had been introduced, Secura and her troops returned to Quell and engaged in a battle on its surface.[^Quell-card-6] In [19 BBY](<https://starwars.fandom.com/wiki/19_BBY>),[^DateNeyo-13] Quell was mentioned in an intelligence report by [[Clone Commander]] [Bly](<https://starwars.fandom.com/wiki/Bly>) describing [B2-RP battle droids](<https://starwars.fandom.com/wiki/B2-RP_battle_droid>), which was included in the survival compendium "[Neyo's Almanac of Clankers](<https://starwars.fandom.com/wiki/Clankers_from_A_to_Z_and_where_to_find_them>)."[^Official-Magazine-118-14] Rex later mentioned his time serving on Quell in his [book](<https://starwars.fandom.com/wiki/Book>)—*[The Secrets of the Clone Troopers](<https://starwars.fandom.com/wiki/The_Secrets_of_the_Clone_Troopers>)*—which was published at some point following[^SecretsCloneTroopers-7] the [5 ABY](<https://starwars.fandom.com/wiki/5_ABY>)[^Timelines-12] [end](<https://starwars.fandom.com/wiki/Galactic_Concordance>) of the [Galactic Civil War](<https://starwars.fandom.com/wiki/Galactic_Civil_War>) between the Republic's [successor](<https://starwars.fandom.com/wiki/Proclamation_of_the_New_Order>) state, the [Galactic Empire](<https://starwars.fandom.com/wiki/Galactic_Empire>), and the [Alliance to Restore the Republic](<https://starwars.fandom.com/wiki/Alliance_to_Restore_the_Republic>). He recalled that the battle had been one with no easy way to win, reminiscing on Secura's rescue and the loss of three Republic Star Destroyers.[^SecretsCloneTroopers-7]
+
+## Behind the scenes
+
+Quell first appeared in "[Jedi Crash](<https://starwars.fandom.com/wiki/Jedi_Crash>),"[^Jedi-Crash-1] the thirteenth episode of the animated series [*Star Wars: The Clone Wars*'](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars>) [first season](<https://starwars.fandom.com/wiki/The_Clone_Wars:_Season_One>), which originally aired on [January 16](<https://starwars.fandom.com/wiki/January_16>), [2009](<https://starwars.fandom.com/wiki/2009>).[^Jedi-Crash-Ep-Guide-15] The episode's script described the Battle of Quell as being fought in space, but it was moved to the planet's upper atmosphere for dramatic effect as the show entered pre-production.[^Trivia-Gallery-16] The planet was first identified in the [Episode Guide](<https://starwars.fandom.com/wiki/The_Clone_Wars_Episode_Guides>) for "Jedi Crash" on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>).[^Jedi-Crash-Ep-Guide-15] The surface of Quell was pictured by the "Quell" card included in the [Way of the Force](<https://starwars.fandom.com/wiki/Way_of_the_Force>) wave of the *[Star Wars: Destiny](<https://starwars.fandom.com/wiki/Star_Wars:_Destiny>)* card game by [Fantasy Flight Games](<https://starwars.fandom.com/wiki/Fantasy_Flight_Games>). The art used[^Quell-card-6] was illustrated by artist [Chris Scalf](<https://starwars.fandom.com/wiki/Chris_Scalf>) and previously used in the [*Star Wars* Legends](<https://starwars.fandom.com/wiki/Star_Wars_Legends>) continuity to depict the [planet](<https://starwars.fandom.com/wiki/Planet/Legends>) [Saleucami](<https://starwars.fandom.com/wiki/Saleucami/Legends>) in the [2012](<https://starwars.fandom.com/wiki/2012>) reference book *[The Essential Guide to Warfare](<https://starwars.fandom.com/wiki/The_Essential_Guide_to_Warfare>)*.[^TEGtW-17]
+
+## Appearances
+
+- *[Star Wars: The Clone Wars](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars>)* — "[Jedi Crash](<https://starwars.fandom.com/wiki/Jedi_Crash>)" (First appearance)
+- *[Star Wars: The Clone Wars](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars>)* — "[Defenders of Peace](<https://starwars.fandom.com/wiki/Defenders_of_Peace>)" (In flashback(s))
+- *[Star Wars: The Clone Wars](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars>)* — "[The Deserter](<https://starwars.fandom.com/wiki/The_Deserter>)" (In flashback(s))
+- *[Star Wars: Galaxy of Heroes](<https://starwars.fandom.com/wiki/Star_Wars:_Galaxy_of_Heroes>)* (Mentioned only)
+
+## Sources
+
+| - [*The Clone Wars* Episode Guide: Jedi Crash](https://web.archive.org/web/20110717065904/https://www.starwars.com/theclonewars/guide/episode013.html) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>)  ([original site](https://www.starwars.com/theclonewars/guide/episode013.html) is defunct) (First identified as Quell) - [*Star Wars: The Clone Wars* The Complete Season One](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars_The_Complete_Season_One>) - ["Jedi Crash" Episode Guide \| The Clone Wars](https://www.starwars.com/series/clone-wars/jedi-crash-episode-guide) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20191021031449/https://www.starwars.com/series/clone-wars/jedi-crash-episode-guide)) -     [Ahsoka Tano](https://web.archive.org/web/20140104050218/http://starwars.com/explore/encyclopedia/characters/ahsokatano) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/characters/ahsokatano) is defunct) -     [Clone Captain Rex](https://web.archive.org/web/20140330173512/http://starwars.com/explore/encyclopedia/characters/rex) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/characters/rex) is defunct) -     [Clone Commander Bly](https://web.archive.org/web/20131221190229/http://starwars.com/explore/encyclopedia/characters/clone-commander-bly) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/characters/clone-commander-bly) is defunct) - [*Star Wars Helmet Collection*: Commander Bly](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_73>) Highlights of the Saga: The Maridun Incident - *[Star Wars Encyclopedia of Starfighters and Other Vehicles](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_of_Starfighters_and_Other_Vehicles>)* (Picture only) - ![SW Destiny Template|58](https://static.wikia.nocookie.net/starwars/images/1/19/SW_Destiny_Template.png/revision/latest/scale-to-width-down/800)     [*Star Wars*: Destiny](<https://starwars.fandom.com/wiki/Star_Wars:_Destiny>) — *[Way of the Force](<https://starwars.fandom.com/wiki/Way_of_the_Force>)* Card: [Quell](http://swdestinydb.com/card/07150)  ([backup link](https://web.archive.org/web/20200805130141/http://swdestinydb.com/card/07150)) - *[Star Wars: Women of the Galaxy](<https://starwars.fandom.com/wiki/Star_Wars:_Women_of_the_Galaxy>)* - *[Star Wars: X-Wing Second Edition](<https://starwars.fandom.com/wiki/Star_Wars:_X-Wing_Second_Edition>)* — [LAAT/i Gunship Expansion Pack](<https://starwars.fandom.com/wiki/LAAT/i_Gunship_Expansion_Pack>) Card: [Aayla Secura (Crew)](https://xwing-miniatures-second-edition.fandom.com/wiki/Aayla_Secura_(Crew%29) (Picture only) - "[Anakin Skywalker](<https://starwars.fandom.com/wiki/Anakin_Skywalker_(reference_book)>)" — *[Star Wars Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_(series)>)* - *[Star Wars: Battles that Changed the Galaxy](<https://starwars.fandom.com/wiki/Star_Wars:_Battles_that_Changed_the_Galaxy>)* - [*Star Wars: The Clone Wars* – The Official Collector's Edition](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars_–_The_Official_Collector's_Edition>) (Picture only) - [*Star Wars* Galaxy Map poster](<https://starwars.fandom.com/wiki/Star_Wars_Galaxy_Map_(poster)>) (also [published on StarWars.com](https://web.archive.org/web/20220528154744/https://www.starwars.com/news/swca-2022-lucasfilm-publishing-behind-the-page-panel)) - *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)* - *[Star Wars: The Secrets of the Clone Troopers](<https://starwars.fandom.com/wiki/Star_Wars:_The_Secrets_of_the_Clone_Troopers>)* - *[Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia:_The_Comprehensive_Guide_to_the_Star_Wars_Galaxy>)* - *[Star Wars: Complete Locations, New Edition](<https://starwars.fandom.com/wiki/Star_Wars:_Complete_Locations,_New_Edition>)* - *[Star Wars: Women of the Galaxy: Updated and Expanded](<https://starwars.fandom.com/wiki/Star_Wars:_Women_of_the_Galaxy:_Updated_and_Expanded>)* - "[Database](<https://starwars.fandom.com/wiki/Database>)" — [*Star Wars - Das offizielle Magazin* 118](<https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_118>) - [*Star Wars Encyclopedia of Starfighters and Other Vehicles*, second edition](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_of_Starfighters_and_Other_Vehicles_(second_edition)>) (Picture only) - [*Star Wars* Galaxy Map](<https://starwars.fandom.com/wiki/Star_Wars_Galaxy_Map>) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([article](https://www.starwars.com/star-wars-galaxy-map)) ([backup link](https://web.archive.org/web/20251014003840/https://www.starwars.com/star-wars-galaxy-map)) (Appears as point(s) on [galactic](<https://starwars.fandom.com/wiki/The_galaxy>) map(s)) - [Aayla Secura](https://www.starwars.com/databank/aayla-secura) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20220714224605/https://www.starwars.com/databank/aayla-secura)) - [Admiral Wullf Yularen](https://www.starwars.com/databank/wullf-yularen) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20221025132315/https://www.starwars.com/databank/wullf-yularen)) - [Ahsoka Tano](https://www.starwars.com/databank/ahsoka-tano) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20230807030336/https://www.starwars.com/databank/ahsoka-tano)) - [Clone Captain Rex](https://www.starwars.com/databank/clone-captain-rex) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20230204184649/https://www.starwars.com/databank/clone-captain-rex)) - [Clone Commander Bly](https://www.starwars.com/databank/clone-commander-bly) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20170823003049/https://www.starwars.com/databank/clone-commander-bly)) |
+| --- |
+
+## Notes and references
+
+[^Jedi-Crash-1]: *[Star Wars: The Clone Wars](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars>)* — "[Jedi Crash](<https://starwars.fandom.com/wiki/Jedi_Crash>)"
+[^New-Territories-2]: *[Star Wars: Battles that Changed the Galaxy](<https://starwars.fandom.com/wiki/Star_Wars:_Battles_that_Changed_the_Galaxy>)* places Quell in the area of [space](<https://starwars.fandom.com/wiki/Realspace>) *[Star Wars: The Galactic Explorer's Guide](<https://starwars.fandom.com/wiki/Star_Wars:_The_Galactic_Explorer's_Guide>)* identifies as the [New Territories](<https://starwars.fandom.com/wiki/New_Territories>).
+[^Appendix-3]: [Star Systems of the Galaxy](<https://starwars.fandom.com/wiki/Star_Systems_of_the_Galaxy>) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([current version](https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf)) ([backup link](https://web.archive.org/web/20251013215033/https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf)) ([previous version](https://web.archive.org/web/20251011065138/https://cdnvideo.dolimg.com/cdn_assets/ff2066584bf86e5376fdfc3b26f0479b8795c403.pdf)) — Based on corresponding data for the [Quell system](<https://starwars.fandom.com/wiki/Quell_system>)
+[^Map-4]: [*Star Wars* Galaxy Map poster](<https://starwars.fandom.com/wiki/Star_Wars_Galaxy_Map_(poster)>) (also [published on StarWars.com](https://web.archive.org/web/20220528154744/https://www.starwars.com/news/swca-2022-lucasfilm-publishing-behind-the-page-panel))
+[^Salin-5]: The [*Star Wars* Galaxy Map poster](<https://starwars.fandom.com/wiki/Star_Wars_Galaxy_Map_(poster)>) (also [published on StarWars.com](https://web.archive.org/web/20220528154744/https://www.starwars.com/news/swca-2022-lucasfilm-publishing-behind-the-page-panel)) places Quell along the [hyperspace route](<https://starwars.fandom.com/wiki/Hyperspace_route>) [*Star Wars: Build the Millennium Falcon* 75](<https://starwars.fandom.com/wiki/Star_Wars:_Build_the_Millennium_Falcon_75>) [Guide to the Galaxy: Lola Sayu and the Citadel](<https://starwars.fandom.com/wiki/Guide_to_the_Galaxy>) identifies as the [Salin Corridor](<https://starwars.fandom.com/wiki/Salin_Corridor>).
+[^Quell-card-6]: ![SW Destiny Template|58](https://static.wikia.nocookie.net/starwars/images/1/19/SW_Destiny_Template.png/revision/latest/scale-to-width-down/800) [*Star Wars*: Destiny](<https://starwars.fandom.com/wiki/Star_Wars:_Destiny>) — *[Way of the Force](<https://starwars.fandom.com/wiki/Way_of_the_Force>)* Card: [Quell](http://swdestinydb.com/card/07150)  ([backup link](https://web.archive.org/web/20200805130141/http://swdestinydb.com/card/07150))
+[^SecretsCloneTroopers-7]: *[Star Wars: The Secrets of the Clone Troopers](<https://starwars.fandom.com/wiki/Star_Wars:_The_Secrets_of_the_Clone_Troopers>)*
+[^HC-73-8]: [*Star Wars Helmet Collection*: Commander Bly](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_73>) Highlights of the Saga: The Maridun Incident
+[^Battles-9]: *[Star Wars: Battles that Changed the Galaxy](<https://starwars.fandom.com/wiki/Star_Wars:_Battles_that_Changed_the_Galaxy>)*
+[^USWNE-10]: *[Ultimate Star Wars, New Edition](<https://starwars.fandom.com/wiki/Ultimate_Star_Wars,_New_Edition>)*
+[^Episode-Gallery-11]: ["Jedi Crash" Episode Gallery](https://www.starwars.com/series/clone-wars/jedi-crash-episode-gallery) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20200309193745/https://www.starwars.com/series/clone-wars/jedi-crash-episode-gallery)) (Slide 1)
+[^Timelines-12]: *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)*
+[^DateNeyo-13]: "[Neyo's Almanac of Clankers](<https://starwars.fandom.com/wiki/Clankers_from_A_to_Z_and_where_to_find_them>)" establishes that it was written after the [mission to Mokivj](<https://starwars.fandom.com/wiki/Mission_to_Mokivj>), but while the [Clone Wars](<https://starwars.fandom.com/wiki/Clone_Wars>) was ongoing, which places it in [19 BBY](<https://starwars.fandom.com/wiki/19_BBY>) per *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)*.
+[^Official-Magazine-118-14]: "[Database](<https://starwars.fandom.com/wiki/Database>)" — [*Star Wars - Das offizielle Magazin* 118](<https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_118>)
+[^Jedi-Crash-Ep-Guide-15]: [*The Clone Wars* Episode Guide: Jedi Crash](https://web.archive.org/web/20110717065904/https://www.starwars.com/theclonewars/guide/episode013.html) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>)  ([original site](https://www.starwars.com/theclonewars/guide/episode013.html) is defunct)
+[^Trivia-Gallery-16]: ["Jedi Crash" Trivia Gallery](https://www.starwars.com/series/clone-wars/jedi-crash-trivia-gallery) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20191021031444/https://www.starwars.com/series/clone-wars/jedi-crash-trivia-gallery)) (Slide 2)
+[^TEGtW-17]: *[The Essential Guide to Warfare](<https://starwars.fandom.com/wiki/The_Essential_Guide_to_Warfare>)*
+
+In other languages
+
+- [čeština](https://starwars.fandom.com/cs/wiki/Quell)
+- [español](https://starwars.fandom.com/es/wiki/Quell)
+- [français](https://starwars.fandom.com/fr/wiki/Quell)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AF%E3%82%A8%E3%83%AB)

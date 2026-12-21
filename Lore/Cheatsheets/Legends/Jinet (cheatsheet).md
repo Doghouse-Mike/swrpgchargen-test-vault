@@ -1,0 +1,38 @@
+---
+planet: "Jinet"
+continuity: "Legends"
+region:
+  - "Expansion Region - Legends"
+sector:
+  - "Brak sector - Legends"
+system:
+  - "Jinet system - Legends"
+grid_square: "O-14"
+affiliation:
+  - "Alliance to Restore the Republic - Legends"
+place_names:
+  - "Expansion Region - Legends"
+  - "Brak sector - Legends"
+  - "Jinet system - Legends"
+ruler_names:
+  - "Alliance to Restore the Republic - Legends"
+eras_covered: 0
+generated_by: "cheatsheets.py"
+tags:
+  - cheatsheet
+---
+*Legends* · [Full article](<https://starwars.fandom.com/wiki/Jinet>)
+
+> [!abstract] Location
+> **Grid square:** O-14  
+> **Region:** [Expansion Region - Legends](<https://starwars.fandom.com/wiki/Expansion_Region/Legends>)  
+> **Sector:** [Brak sector - Legends](<https://starwars.fandom.com/wiki/Brak_sector/Legends>)  
+> **System:** [Jinet system - Legends](<https://starwars.fandom.com/wiki/Jinet_system/Legends>)  
+
+> [!info] People & power
+> **Affiliation:** [Alliance to Restore the Republic - Legends](<https://starwars.fandom.com/wiki/Alliance_to_Restore_the_Republic/Legends>)  
+
+## Through the eras
+
+*The article has too little history for an era breakdown; see [Jinet](<https://starwars.fandom.com/wiki/Jinet>).*
+
