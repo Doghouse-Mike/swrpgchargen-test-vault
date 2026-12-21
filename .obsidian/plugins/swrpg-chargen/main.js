@@ -7667,8 +7667,8 @@ function repairParens(s) {
   return depth > 0 ? out + ")".repeat(depth) : out;
 }
 var CAP = { brawn: "Brawn", agility: "Agility", intellect: "Intellect", cunning: "Cunning", willpower: "Willpower", presence: "Presence" };
-var swaText = (s) => s.replace(/(?::[a-z-]+:)+/g, (run) => {
-  const words = (run.match(/[a-z-]+/g) ?? []).map((w) => w.replace(/-/g, " "));
+var swaText = (s) => s.replace(/(?::[a-z0-9-]+:)+/g, (run) => {
+  const words = (run.match(/[a-z0-9-]+/g) ?? []).map((w) => w.replace(/-/g, " "));
   const groups = [];
   for (const w of words) {
     const last = groups[groups.length - 1];
