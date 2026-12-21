@@ -58,6 +58,7 @@ Lando, and an original shopkeeper, Granny Tsoo. Open one and click **Edit in bui
   and export use its JSON format, and the example NPCs marked "based on Star Wars Adversaries" were copied from
   its database. The plugin doesn't ship that database: you import it yourself. The project has no licence, so
   its data stays its authors'.
+- **Memory Cores and Motivators** by Matope ([SWRPG Community forum](https://forum.swrpgcommunity.com/t/memory-cores-and-motivators-a-book-for-droids/34)): the droid options in `Homebrew/Memory Cores and Motivators.md` in the test vault, used by the builder's droid option.
 - **OggDude's Character Generator** and the community dataset by
   [Septaris](https://github.com/Septaris/OggDudes-Custom-Dataset-SW): talent tree connections, Force power and
   signature ability trees, and the character file format.

@@ -6931,7 +6931,7 @@ var Rules = class {
   /** Rank cap for one skill: 5 after creation; 2 during it, or 3 when an upgrade grants ranks in it
    *  (Memory Cores and Motivators: programming ranks stack with career/specialisation ranks to a maximum of 3). */
   skillCap(c, skill) {
-    return c.creationDone ? SKILL_CAP : this.grantedRanks(c, skill) ? CREATION_SKILL_CAP + 1 : CREATION_SKILL_CAP;
+    return c.creationDone ? SKILL_CAP : c.mcam && this.grantedRanks(c, skill) ? CREATION_SKILL_CAP + 1 : CREATION_SKILL_CAP;
   }
   /** Skill ranks granted by upgrades. */
   grantedRanks(c, skill) {
@@ -7242,7 +7242,7 @@ function renderSheet(c, rules, opt) {
   ].join(" \xB7 ");
   out.push(...portraitMd(c));
   out.push(`> [!abstract] ${idLine}`);
-  const meta = [c.player && `**Player:** ${c.player}`, `**Setting:** ${c.game}`, `**XP:** ${xp.total} earned \xB7 ${xp.available} unspent`, `**Credits:** ${c.credits.toLocaleString("en-GB")}`].filter(Boolean);
+  const meta = [c.player && `**Player:** ${c.player}`, `**Setting:** ${c.game}`, c.mcam && "**Homebrew:** Memory Cores and Motivators", `**XP:** ${xp.total} earned \xB7 ${xp.available} unspent`, `**Credits:** ${c.credits.toLocaleString("en-GB")}`].filter(Boolean);
   out.push(`> ${meta.join(" \xB7 ")}`, "");
   out.push("## Characteristics", "");
   out.push(`| ${CHARS.map((k) => L(CHAR_NAME[k], CHAR_NAME[k], true)).join(" | ")} |`);
@@ -7874,6 +7874,7 @@ function parseUpgradeNote(text, ix, source) {
     for (const m of mods.matchAll(/\b(?:\d+\s+)?ranks?\s+(?:each\s+)?in\s+([^.]*)\.?/gi)) {
       const names = [...m[1].matchAll(/\[\[([^\]|]+)(?:\|[^\]]*)?\]\]/g)].map((x) => x[1]);
       const plain2 = names.length ? names : m[1].split(/,\s*(?:and\s+)?|\s+and\s+/).map((x) => x.trim()).filter(Boolean);
+      let all = true;
       for (const n of plain2) {
         const sk = ix.findSkill(n);
         if (sk) {
@@ -7882,8 +7883,9 @@ function parseUpgradeNote(text, ix, source) {
         }
         const t = ix.talent.has(n) ? n : findTalent(ix, n.replace(/ talent$/i, ""));
         if (t) u.talents.push(t);
+        else all = false;
       }
-      rest = rest.replace(m[0], "");
+      if (all) rest = rest.replace(m[0], "");
     }
     u.notes = rest.replace(/\[\[([^\]|]+)\|([^\]]+)\]\]/g, "$2").replace(/\[\[([^\]]+)\]\]/g, "$1").replace(/\s*\.\s*\./g, ".").replace(/^[\s.;,]+|[\s;,]+$/g, "").trim();
     out.push({ source, upgrade: u });
@@ -8591,6 +8593,18 @@ var CharacterView = class extends import_obsidian.ItemView {
       ];
       if (notes.length) this.md(sf, notes.map((x) => `- **Builder:** ${x}`).join("\n"));
     }
+    if (/droid/i.test(c.species)) {
+      const mf = el.createDiv({ cls: "swrpg-card" });
+      const l = mf.createEl("label", { cls: "swrpg-toggle" });
+      const cb = l.createEl("input", { type: "checkbox" });
+      cb.checked = !!c.mcam;
+      l.createSpan({ text: " Include content from Memory Cores and Motivators" });
+      cb.onchange = () => {
+        c.mcam = cb.checked || void 0;
+        this.changed();
+      };
+      mf.createDiv({ cls: "swrpg-muted", text: "A community droid supplement by Matope: locomotion, hardware and programming options bought with starting XP, added under Upgrades (Force & other XP tab). It's homebrew \u2014 get your GM's approval before relying on it." });
+    }
     const cf = this.field(el, "Career");
     const cs = cf.createEl("select");
     cs.createEl("option", { text: "\u2014 choose \u2014", value: "" });
@@ -8941,20 +8955,21 @@ var CharacterView = class extends import_obsidian.ItemView {
     const up = el.createDiv({ cls: "swrpg-spec" });
     const uh = up.createDiv({ cls: "swrpg-spec-head" });
     uh.createEl("h3", { text: "Upgrades" });
-    this.button(uh, "Add from vault\u2026", () => void this.plugin.upgradePresets().then((list) => {
+    if (c.mcam) this.button(uh, "Add from Memory Cores and Motivators\u2026", () => void this.plugin.upgradePresets().then((list) => {
       if (!list.length) {
-        new import_obsidian.Notice("No upgrade notes found (like the wiki's Droid Hardware page: ### NAME, **Modifiers:**, **XP Cost:**).");
+        new import_obsidian.Notice("No \u201CMemory Cores and Motivators\u201D (or \u201CDroid Hardware\u201D) note found in the vault.");
         return;
       }
-      this.pick(list, (p) => `${p.upgrade.name} \u2014 ${p.upgrade.cost} XP \xB7 ${p.source}`, (p) => {
+      this.pick(list, (p) => `${p.upgrade.name} \u2014 ${p.upgrade.cost} XP${Object.keys(p.upgrade.chars).length ? ` \xB7 ${Object.entries(p.upgrade.chars).map(([k, v]) => `${CHAR_ABBR[k]} +${v}`).join(", ")}` : ""}`, (p) => {
         (c.upgrades ??= []).push(structuredClone(p.upgrade));
-      }, "Upgrade\u2026");
-    }));
+      }, "Memory Cores and Motivators option\u2026");
+    }), "mod-cta");
     this.button(uh, "Add upgrade", () => {
       (c.upgrades ??= []).push({ name: "", cost: 25, chars: {}, skills: [], talents: [], notes: "" });
       this.changed();
     });
-    up.createDiv({ cls: "swrpg-muted", text: "Droid hardware and programming (e.g. MCAM), cybernetics, anything bought with XP that grants characteristics, skill ranks or talents. Granted ranks cost no XP; bought ranks go on top." });
+    up.createDiv({ cls: "swrpg-muted", text: "Droid hardware and programming, cybernetics, anything bought with XP that grants characteristics, skill ranks or talents. Granted ranks cost no XP; bought ranks go on top." });
+    if (c.mcam) up.createDiv({ cls: "swrpg-warnings", text: "Memory Cores and Motivators is homebrew \u2014 get your GM's approval. Its options are part of species selection: buy them with starting XP, at creation." });
     for (const u of c.upgrades ?? []) {
       const card = up.createDiv({ cls: "swrpg-card" });
       const row = card.createDiv({ cls: "swrpg-row" });
@@ -10509,17 +10524,13 @@ Not matched:
     const commands = this.app.commands;
     if (!commands.executeCommandById("workspace:export-pdf")) new import_obsidian2.Notice("Couldn't start Obsidian's Export to PDF. Open the sheet and use the \u22EF menu \u2192 Export to PDF.");
   }
-  /** Upgrade presets from rules notes laid out like the wiki's Droid Hardware page. */
+  /** Memory Cores and Motivators options: from a note of that name (the whole book), else the wiki's Droid Hardware page. */
   async upgradePresets() {
     const ix = (await this.rules()).ix;
-    const out = [];
-    const folder = "Rules & Reference/";
-    for (const f of this.app.vault.getMarkdownFiles()) {
-      if (!f.path.startsWith(folder) && !f.path.startsWith((0, import_obsidian2.normalizePath)(this.opts.charactersFolder) + "/")) continue;
-      const text = await this.app.vault.cachedRead(f);
-      if (text.includes("**XP Cost:**") && text.includes("**Modifiers:**")) out.push(...parseUpgradeNote(text, ix, f.basename));
-    }
-    return out.sort((a, b) => a.upgrade.name.localeCompare(b.upgrade.name));
+    const files = this.app.vault.getMarkdownFiles();
+    const f = files.find((x) => x.basename === "Memory Cores and Motivators") ?? files.find((x) => x.basename === "Droid Hardware");
+    if (!f) return [];
+    return parseUpgradeNote(await this.app.vault.cachedRead(f), ix, f.basename);
   }
   async exportSwa(file) {
     const c = readCharacter(await this.app.vault.read(file));
