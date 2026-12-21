@@ -6976,6 +6976,10 @@ var Rules = class {
       const cur = m.get(t);
       m.set(t, { ranks: (cur?.ranks ?? 0) + 1, label: this.ix.talent.get(t)?.display ?? t.replace(/ talent$/, "") });
     }
+    for (const t of c.extraTalents ?? []) {
+      const cur = m.get(t.name);
+      m.set(t.name, { ranks: (cur?.ranks ?? 0) + Math.max(1, t.ranks), label: cur?.label ?? this.ix.talent.get(t.name)?.display ?? t.name.replace(/ talent$/, "") });
+    }
     for (const e of c.specs) {
       const sp = this.ix.spec.get(e.name);
       if (!sp) continue;
@@ -7037,7 +7041,7 @@ var Rules = class {
     let skills = 0;
     for (const name of Object.keys(c.skills)) skills += this.skillXp(c, name, career.has(name));
     const specializations = c.specs.reduce((a, s) => a + s.cost, 0);
-    const talents = c.specs.reduce((a, s) => a + s.talents.reduce((b, i) => b + talentCost(i), 0), 0);
+    const talents = c.specs.reduce((a, s) => a + s.talents.reduce((b, i) => b + talentCost(i), 0), 0) + (c.extraTalents ?? []).reduce((a, t) => a + t.cost, 0);
     const treeXp = (kind) => c.powers.filter((p) => p.kind === kind).reduce((a, p) => a + treeCost(this.powerTree(p.kind, p.name), p.nodes), 0);
     const force = treeXp("force") + c.purchases.filter((p) => p.kind === "force").reduce((a, p) => a + p.cost, 0);
     const signature = treeXp("signature") + c.purchases.filter((p) => p.kind === "signature").reduce((a, p) => a + p.cost, 0);
@@ -7250,6 +7254,7 @@ function renderSheet(c, rules, opt) {
     const nm = ix.attachment.has(a.name) ? L(a.name, a.name, inTable) : a.name;
     return mods.length ? `${nm} [${mods.join("; ")}]` : nm;
   });
+  const oneLine = (x) => x.replace(/\s*\n+\s*/g, " ").trim();
   const tweakText = (i) => (i.tweaks ?? []).map((t) => `${t.source === "Other" ? "Other" : ix.talent.get(t.source)?.display ?? t.source.replace(/ talent$/, "")}: ${TWEAK_LABEL[t.effect]}`);
   const weapons = c.inventory.filter((i) => i.kind === "weapon");
   if (weapons.length) {
@@ -7260,7 +7265,7 @@ function renderSheet(c, rules, opt) {
       const s = ix.findSkill(st.skill);
       const dmg = st.addsBrawn ? rules.char(c, "brawn") + st.damage : st.damage;
       const p = s ? rules.skillPool(c, s) : null;
-      const special = [...st.qualities, ...attText(i, true).map((x) => `+${x}`), ...tweakText(i), ...st.notes.map(unlink2), i.notes].filter(Boolean).join(", ");
+      const special = [...st.qualities, ...attText(i, true).map((x) => `+${x}`), ...tweakText(i), ...st.notes.map(unlink2), oneLine(i.notes)].filter(Boolean).join(", ");
       out.push(`| ${nameOf(i, true)}${i.qty > 1 ? ` \xD7${i.qty}` : ""} | ${s ? LT(s.name, s.display) : cell(st.skill)} | ${dmg}${st.addsBrawn ? ` (Br+${st.damage})` : ""} | ${st.crit ?? "\u2014"} | ${cell(st.range)} | ${cell(special)} | ${p ? dice(p.proficiency, p.ability) : ""} |`);
     }
     out.push("");
@@ -7271,11 +7276,11 @@ function renderSheet(c, rules, opt) {
     out.push("## Armour & gear", "");
     for (const i of armour) {
       const st = itemStats(i, ix);
-      const extra = [...st.qualities, ...attText(i, false), ...tweakText(i), ...st.notes.map(unlink2), i.notes].filter(Boolean);
+      const extra = [...st.qualities, ...attText(i, false), ...tweakText(i), ...st.notes.map(unlink2), oneLine(i.notes)].filter(Boolean);
       out.push(`- ${i.equipped ? "**Worn:** " : ""}${nameOf(i, false)} \u2014 soak ${st.soak}, defence ${st.defense}${extra.length ? `; ${extra.join("; ")}` : ""}`);
     }
     for (const i of gear) {
-      const extra = [...attText(i, false), ...tweakText(i), i.notes].filter(Boolean);
+      const extra = [...attText(i, false), ...tweakText(i), oneLine(i.notes)].filter(Boolean);
       out.push(`- ${nameOf(i, false)}${i.qty > 1 ? ` \xD7${i.qty}` : ""}${extra.length ? ` \u2014 ${extra.join("; ")}` : ""}`);
     }
     out.push("");
@@ -7285,7 +7290,8 @@ function renderSheet(c, rules, opt) {
     out.push("## Talents", "");
     for (const [note, r] of [...ranks].sort((a, b) => a[1].label.localeCompare(b[1].label))) {
       const t = ix.talent.get(note);
-      const head = `- **${t && !t.fromDataset ? L(note, r.label) : r.label}**${r.ranks > 1 || t?.ranked ? ` ${r.ranks}` : ""}${t?.activation ? ` \xB7 *${t.activation}*` : ""}`;
+      const from = (c.extraTalents ?? []).filter((x) => x.name === note && x.source).map((x) => x.source);
+      const head = `- **${t && !t.fromDataset ? L(note, r.label) : r.label}**${r.ranks > 1 || t?.ranked ? ` ${r.ranks}` : ""}${t?.activation ? ` \xB7 *${t.activation}*` : ""}${from.length ? ` \xB7 from ${from.join(", ")}` : ""}`;
       out.push(head);
       if (opt.talentText && t?.description) {
         out.push("");
@@ -7364,7 +7370,7 @@ function renderSheet(c, rules, opt) {
   for (const b of c.xpBonus) out.push(`| ${cell(b.label)} | ${b.amount} |`);
   for (const a of c.xpLog) out.push(`| ${cell([a.date, a.note].filter(Boolean).join(" \u2014 ") || "Award")} | ${a.amount} |`);
   out.push(`| **Total earned** | **${xp.total}** |`, "");
-  out.push(`Spent ${xp.spent}: characteristics ${xp.characteristics}, skills ${xp.skills}, specialisations ${xp.specializations}, talents ${xp.talents}${xp.force ? `, Force ${xp.force}` : ""}${xp.signature ? `, signature ${xp.signature}` : ""}${xp.other ? `, other ${xp.other}` : ""}. **Unspent: ${xp.available}.**`, "");
+  out.push(`Spent ${xp.spent}: characteristics ${xp.characteristics}, skills ${xp.skills}, specialisations ${xp.specializations}, talents ${xp.talents}${(c.extraTalents ?? []).some((t) => t.cost) ? ` (${(c.extraTalents ?? []).reduce((a, t) => a + t.cost, 0)} outside the trees)` : ""}${xp.force ? `, Force ${xp.force}` : ""}${xp.signature ? `, signature ${xp.signature}` : ""}${xp.other ? `, other ${xp.other}` : ""}. **Unspent: ${xp.available}.**`, "");
   return out.join("\n");
 }
 
@@ -7608,7 +7614,7 @@ function renderNpcSheet(c, rules, opt) {
     out.push("");
   }
   const known = (i) => !i.custom && (i.kind === "weapon" ? ix.weapon.has(i.name) : i.kind === "armour" ? ix.armour.has(i.name) : ix.gear.has(i.name));
-  const extrasOf = (i, inTable) => [...i.attachments.map((a) => ix.attachment.has(a.name) ? L(a.name, a.name, inTable) : a.name), ...(i.tweaks ?? []).map((t) => TWEAK_LABEL[t.effect]), i.notes].filter(Boolean);
+  const extrasOf = (i, inTable) => [...i.attachments.map((a) => ix.attachment.has(a.name) ? L(a.name, a.name, inTable) : a.name), ...(i.tweaks ?? []).map((t) => TWEAK_LABEL[t.effect]), i.notes.replace(/\s*\n+\s*/g, " ").trim()].filter(Boolean);
   const weapons = c.inventory.filter((i) => i.kind === "weapon");
   if (weapons.length) {
     out.push("### Weapons", "", "| Weapon | Skill | Damage | Crit | Range | Qualities | Dice |", "|:--|:--|:-:|:-:|:--|:--|:--|");
@@ -8685,6 +8691,33 @@ var CharacterView = class extends import_obsidian.ItemView {
       }
       this.tree(sec, c, r, e, sp);
     });
+    const extra = el.createDiv({ cls: "swrpg-spec" });
+    const eh = extra.createDiv({ cls: "swrpg-spec-head" });
+    eh.createEl("h3", { text: "Talents from outside the trees" });
+    this.button(eh, "Add talent\u2026", () => this.pick(
+      r.ix.c.talents.filter((t) => this.plugin.opts.homebrew || !t.homebrew),
+      (t) => `${t.display}${t.ranked ? " (ranked)" : ""}`,
+      (t) => {
+        (c.extraTalents ??= []).push({ name: t.name, ranks: 1, cost: 0, source: "" });
+      },
+      "Talent\u2026"
+    ));
+    extra.createDiv({ cls: "swrpg-muted", text: "Droid hardware, cybernetics, a GM award\u2026 They count towards ranks and stats like tree talents. Set the XP they cost (0 if free)." });
+    for (const t of c.extraTalents ?? []) {
+      const row = extra.createDiv({ cls: "swrpg-row" });
+      const tal = r.ix.talent.get(t.name);
+      if (tal && !tal.fromDataset) this.link(row, tal.name, tal.display);
+      else this.text(row, t.name, (v) => t.name = v, "Talent");
+      row.createSpan({ cls: "swrpg-muted", text: "ranks" });
+      this.stepper(row, t.ranks, (v) => t.ranks = v, 1, 10);
+      row.createSpan({ cls: "swrpg-muted", text: "XP" });
+      this.num(row, t.cost, (v) => t.cost = v, "swrpg-num tiny");
+      this.text(row, t.source, (v) => t.source = v, "From\u2026 (memory core, cybernetic arm\u2026)").addClass("swrpg-grow");
+      this.button(row, "\u2715", () => {
+        c.extraTalents.splice(c.extraTalents.indexOf(t), 1);
+        this.changed();
+      });
+    }
   }
   tree(sec, c, r, e, sp) {
     const grid = sec.createDiv({ cls: "swrpg-tree" });
@@ -9539,6 +9572,7 @@ function exportOggDude(c, rules) {
   };
   powerExport("force", "ForcePowers", "CharForcePower", "ForceAbilities", "CharForceAbility", rev.forcePowers);
   powerExport("signature", "SigAbilities", "CharSigAbility", "SigAbilityNodes", "CharSigAbilityNode", rev.signatures);
+  for (const t of c.extraTalents ?? []) notes.push(`${rules.ix.talent.get(t.name)?.display ?? t.name}${t.ranks > 1 ? ` ${t.ranks}` : ""} (from ${t.source || "outside the trees"}) isn't exported \u2014 add it in OggDude/RPG Sessions.`);
   for (const p of c.purchases.filter((x) => x.kind !== "other")) notes.push(`${p.name}${p.detail ? ` (${p.detail})` : ""} was priced by hand \u2014 add it in OggDude/RPG Sessions.`);
   const careerSkills = rules.careerSkills(c);
   open(1, "Skills");
