@@ -65,5 +65,12 @@ Lando, and an original shopkeeper, Granny Tsoo. Open one and click **Edit in bui
   signature ability trees, and the character file format.
 - **reSpecialized Project** and **Fires of Resistance** (community homebrew, via their OggDude datasets).
 - **Star Wars RPG (FFG) wiki** on Fandom, the source of the rules vault.
+
+If you find this useful, and can spare the cash:
+
+<a href='https://ko-fi.com/Y8Y41LC22H' target='_blank'><img height='36' style='border:0px;height:36px;' src='https://storage.ko-fi.com/cdn/kofi6.png?v=6' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>
+
+I'll blow it on some combination of bike parts, nerd things, cameras, and music gear. Or food. [Food is good. ](https://www.youtube.com/watch?v=8bpTejGazqk). Alternatively, chuck some money at the poor buggers who's work I have shamelessly ripped off. 
+
 - Star Wars is © Lucasfilm Ltd. The Star Wars Roleplaying Game is published by Fantasy Flight Games / Edge
   Studio. This is an unofficial fan tool, not affiliated with or endorsed by either.
