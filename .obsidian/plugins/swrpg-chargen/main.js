@@ -8153,6 +8153,9 @@ var CharacterView = class extends import_obsidian.ItemView {
     this.button(actions, "Export JSON", () => {
       if (this.file) void this.plugin.exportFile(this.file);
     });
+    if (import_obsidian.Platform.isDesktopApp) this.button(actions, "Export PDF", () => {
+      if (this.file) void this.plugin.exportPdf(this.file);
+    });
     for (const [key, label] of [["homebrew", "Homebrew"], ["respec", "reSpec"]]) {
       const l = actions.createEl("label", { cls: "swrpg-toggle", text: label });
       const cb = l.createEl("input", { type: "checkbox" });
@@ -8449,7 +8452,7 @@ var CharacterView = class extends import_obsidian.ItemView {
     this.button(btns, "Choose from vault\u2026", () => this.pick(this.app.vault.getFiles().filter((x) => IMG.test(x.path)), (x) => x.path, (x) => {
       c.portrait = x.path;
     }, "Image\u2026"));
-    this.button(btns, "Upload\u2026", () => {
+    this.button(btns, "Pick from file system\u2026", () => {
       const input = createEl("input", { attr: { type: "file", accept: "image/*" } });
       input.onchange = async () => {
         const file = input.files?.[0];
@@ -9987,6 +9990,20 @@ var SwrpgPlugin = class extends import_obsidian2.Plugin {
         return true;
       }
     });
+    this.addCommand({
+      id: "export-pdf",
+      name: "Export character sheet to PDF",
+      checkCallback: (checking) => {
+        const view = this.app.workspace.getActiveViewOfType(CharacterView);
+        const file = view?.file ?? this.app.workspace.getActiveFile();
+        if (!import_obsidian2.Platform.isDesktopApp || !file || file.extension !== "md") return false;
+        if (!checking) void (async () => {
+          if (isCharacterNote(await this.app.vault.cachedRead(file))) await this.exportPdf(file);
+          else new import_obsidian2.Notice("That note isn't a builder character.");
+        })();
+        return true;
+      }
+    });
     this.addCommand({ id: "export-npcs-swa", name: "Export all NPCs (Star Wars Adversaries JSON)", callback: () => void this.exportAllSwa() });
     this.addCommand({
       id: "edit-character",
@@ -10299,6 +10316,18 @@ ${JSON.stringify(list)}
 
 Not matched:
 \u2022 ${notes.join("\n\u2022 ")}` : ""}`, notes.length ? 12e3 : 5e3);
+  }
+  /** Open the sheet and hand it to Obsidian's own Export to PDF (desktop only). */
+  async exportPdf(file) {
+    if (!import_obsidian2.Platform.isDesktopApp) {
+      new import_obsidian2.Notice("PDF export needs Obsidian on desktop.");
+      return;
+    }
+    const leaf = this.app.workspace.getLeavesOfType("markdown").find((l) => l.view.file?.path === file.path) ?? this.app.workspace.getLeaf("tab");
+    await leaf.openFile(file, { active: true });
+    this.app.workspace.setActiveLeaf(leaf, { focus: true });
+    const commands = this.app.commands;
+    if (!commands.executeCommandById("workspace:export-pdf")) new import_obsidian2.Notice("Couldn't start Obsidian's Export to PDF. Open the sheet and use the \u22EF menu \u2192 Export to PDF.");
   }
   async exportSwa(file) {
     const c = readCharacter(await this.app.vault.read(file));
