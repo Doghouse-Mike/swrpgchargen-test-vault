@@ -8024,6 +8024,7 @@ var Picker = class extends import_obsidian.FuzzySuggestModal {
     this.label = label;
     this.chosen = chosen;
     this.setPlaceholder(placeholder);
+    this.limit = Math.max(100, items.length);
   }
   items;
   label;
@@ -10901,6 +10902,7 @@ var TemplatePicker = class extends import_obsidian2.FuzzySuggestModal {
     this.list = list;
     this.chosen = chosen;
     this.setPlaceholder("Copy which adversary? (vault notes and imported Star Wars Adversaries)");
+    this.limit = Math.max(100, list.length);
   }
   list;
   chosen;
