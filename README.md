@@ -9,7 +9,7 @@ A copy of the [SWRPG GM Vault](https://github.com/Doghouse-Mike/SWRPG-GM-Vault) 
 2. When Obsidian asks, choose **Trust author and enable plugins**. The builder is the only community
    plugin.
 3. Open a character in `Characters/Revenge crew/` and click **Edit in builder**.
-4. To make your own character, click the ribbon icon (a user with a plus) or run *SWRPG: New character*.
+4. To make your own character, click the ribbon icon (a user with a plus) or run *SWRPG: New character* from the command palette.
 
 ## What's included
 
