@@ -6928,6 +6928,11 @@ var Rules = class {
   upgradeChar(c, k) {
     return (c.upgrades ?? []).reduce((a, u) => a + (u.chars[k] ?? 0), 0);
   }
+  /** Rank cap for one skill: 5 after creation; 2 during it, or 3 when an upgrade grants ranks in it
+   *  (Memory Cores and Motivators: programming ranks stack with career/specialisation ranks to a maximum of 3). */
+  skillCap(c, skill) {
+    return c.creationDone ? SKILL_CAP : this.grantedRanks(c, skill) ? CREATION_SKILL_CAP + 1 : CREATION_SKILL_CAP;
+  }
   /** Skill ranks granted by upgrades. */
   grantedRanks(c, skill) {
     return (c.upgrades ?? []).reduce((a, u) => a + u.skills.filter((s) => s === skill).length, 0);
@@ -7147,7 +7152,8 @@ var Rules = class {
     for (const [name, e] of Object.entries(c.skills)) {
       free += e.free ?? 0;
       const rank = this.skillRank(c, name);
-      if (rank > cap) w.push(`${this.ix.findSkill(name)?.display ?? name} is rank ${rank}; the cap ${c.creationDone ? "" : "at creation "}is ${cap}.`);
+      const capHere = Math.max(cap, this.skillCap(c, name));
+      if (rank > capHere) w.push(`${this.ix.findSkill(name)?.display ?? name} is rank ${rank}; the cap ${c.creationDone ? "" : "at creation "}is ${capHere}.`);
       if ((e.free ?? 0) > 2) w.push(`${this.ix.findSkill(name)?.display ?? name} has ${e.free} free ranks (more than 2 is unusual).`);
     }
     const budget = c.freeCareerRanks + c.freeSpecRanks + c.speciesFreeRanks;
@@ -7844,6 +7850,44 @@ function npcToSwa(c, rules) {
     tags: ["source:SWRPG Character Builder", ...c.species ? [`species:${c.species}`] : []]
   };
   if (n.tactics) out.notes = n.tactics;
+  return out;
+}
+
+// src/upgrades.ts
+var CHAR_WORD2 = { brawn: "brawn", agility: "agility", intellect: "intellect", cunning: "cunning", willpower: "willpower", presence: "presence" };
+var titleCase = (s) => s.toLowerCase().replace(/\b[a-z]/g, (m) => m.toUpperCase());
+function parseUpgradeNote(text, ix, source) {
+  const out = [];
+  const parts = text.split(/^###\s+/m).slice(1);
+  for (const part of parts) {
+    const name = titleCase(part.split("\n")[0].trim());
+    const mods = /\*\*Modifiers:\*\*\s*([^\n]*)/.exec(part)?.[1].replace(/\\\s*$/, "").trim();
+    const cost = /\*\*XP (?:Cost|Change):\*\*\s*(?:Gain\s+)?(-?\d+)/i.exec(part);
+    if (!mods || !cost) continue;
+    const u = { name, cost: /Gain/i.test(cost[0]) ? -Number(cost[1]) : Number(cost[1]), chars: {}, skills: [], talents: [], notes: "" };
+    let rest = mods;
+    for (const m of mods.matchAll(/\b(Brawn|Agility|Intellect|Cunning|Willpower|Presence)\s*\+(\d)/gi)) {
+      const k = CHAR_WORD2[m[1].toLowerCase()];
+      u.chars[k] = (u.chars[k] ?? 0) + Number(m[2]);
+      rest = rest.replace(m[0], "");
+    }
+    for (const m of mods.matchAll(/\b(?:\d+\s+)?ranks?\s+(?:each\s+)?in\s+([^.]*)\.?/gi)) {
+      const names = [...m[1].matchAll(/\[\[([^\]|]+)(?:\|[^\]]*)?\]\]/g)].map((x) => x[1]);
+      const plain2 = names.length ? names : m[1].split(/,\s*(?:and\s+)?|\s+and\s+/).map((x) => x.trim()).filter(Boolean);
+      for (const n of plain2) {
+        const sk = ix.findSkill(n);
+        if (sk) {
+          u.skills.push(sk.name);
+          continue;
+        }
+        const t = ix.talent.has(n) ? n : findTalent(ix, n.replace(/ talent$/i, ""));
+        if (t) u.talents.push(t);
+      }
+      rest = rest.replace(m[0], "");
+    }
+    u.notes = rest.replace(/\[\[([^\]|]+)\|([^\]]+)\]\]/g, "$2").replace(/\[\[([^\]]+)\]\]/g, "$1").replace(/\s*\.\s*\./g, ".").replace(/^[\s.;,]+|[\s;,]+$/g, "").trim();
+    out.push({ source, upgrade: u });
+  }
   return out;
 }
 
@@ -8642,7 +8686,8 @@ var CharacterView = class extends import_obsidian.ItemView {
       for (const s of r.ix.c.skills.filter((x) => x.type === type)) this.skillRow(body, c, r, s, career.has(s.name), cap);
     }
   }
-  skillRow(t, c, r, s, isCareer, cap) {
+  skillRow(t, c, r, s, isCareer, capAll) {
+    const cap = Math.max(capAll, r.skillCap(c, s.name));
     const e = c.skills[s.name] ?? {};
     const edit = (f) => {
       c.skills[s.name] = e;
@@ -8896,6 +8941,15 @@ var CharacterView = class extends import_obsidian.ItemView {
     const up = el.createDiv({ cls: "swrpg-spec" });
     const uh = up.createDiv({ cls: "swrpg-spec-head" });
     uh.createEl("h3", { text: "Upgrades" });
+    this.button(uh, "Add from vault\u2026", () => void this.plugin.upgradePresets().then((list) => {
+      if (!list.length) {
+        new import_obsidian.Notice("No upgrade notes found (like the wiki's Droid Hardware page: ### NAME, **Modifiers:**, **XP Cost:**).");
+        return;
+      }
+      this.pick(list, (p) => `${p.upgrade.name} \u2014 ${p.upgrade.cost} XP \xB7 ${p.source}`, (p) => {
+        (c.upgrades ??= []).push(structuredClone(p.upgrade));
+      }, "Upgrade\u2026");
+    }));
     this.button(uh, "Add upgrade", () => {
       (c.upgrades ??= []).push({ name: "", cost: 25, chars: {}, skills: [], talents: [], notes: "" });
       this.changed();
@@ -10454,6 +10508,18 @@ Not matched:
     this.app.workspace.setActiveLeaf(leaf, { focus: true });
     const commands = this.app.commands;
     if (!commands.executeCommandById("workspace:export-pdf")) new import_obsidian2.Notice("Couldn't start Obsidian's Export to PDF. Open the sheet and use the \u22EF menu \u2192 Export to PDF.");
+  }
+  /** Upgrade presets from rules notes laid out like the wiki's Droid Hardware page. */
+  async upgradePresets() {
+    const ix = (await this.rules()).ix;
+    const out = [];
+    const folder = "Rules & Reference/";
+    for (const f of this.app.vault.getMarkdownFiles()) {
+      if (!f.path.startsWith(folder) && !f.path.startsWith((0, import_obsidian2.normalizePath)(this.opts.charactersFolder) + "/")) continue;
+      const text = await this.app.vault.cachedRead(f);
+      if (text.includes("**XP Cost:**") && text.includes("**Modifiers:**")) out.push(...parseUpgradeNote(text, ix, f.basename));
+    }
+    return out.sort((a, b) => a.upgrade.name.localeCompare(b.upgrade.name));
   }
   async exportSwa(file) {
     const c = readCharacter(await this.app.vault.read(file));
