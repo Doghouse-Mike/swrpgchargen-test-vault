@@ -4,6 +4,8 @@ A copy of the [SWRPG GM Vault](https://github.com/Doghouse-Mike/SWRPG-GM-Vault) 
 [**Luck of the Droid**](https://github.com/Doghouse-Mike/luck-of-the-droid) character builder plugin installed and
 enabled. It's for trying and testing the plugin.
 
+![A character sheet in this vault](https://raw.githubusercontent.com/Doghouse-Mike/swrpgchargen-vault/main/.github/screenshots/07-ed-sheet.webp)
+
 ## Getting started
 
 1. Clone or download this repo and open the folder as a vault in Obsidian (1.13 or later).
@@ -11,6 +13,38 @@ enabled. It's for trying and testing the plugin.
    plugin.
 3. Open a character in `Characters/Revenge crew/` and click **Edit in builder**.
 4. To make your own character, click the ribbon icon (a user with a plus) or run *SWRPG: New character* from the command palette.
+
+## Screenshots
+
+### Building a character
+
+| | |
+|:-:|:-:|
+| [![The builder: portrait, species rules and the Memory Cores and Motivators option for droids.](https://raw.githubusercontent.com/Doghouse-Mike/swrpgchargen-vault/main/.github/screenshots/01-ed-builder-basics.webp)](https://raw.githubusercontent.com/Doghouse-Mike/swrpgchargen-vault/main/.github/screenshots/01-ed-builder-basics.webp)<br>The builder: portrait, species rules and the Memory Cores and Motivators option for droids. | [![Talent trees with their real connections; hovering a talent previews its wiki note.](https://raw.githubusercontent.com/Doghouse-Mike/swrpgchargen-vault/main/.github/screenshots/02-ed-talent-trees-hover-preview.webp)](https://raw.githubusercontent.com/Doghouse-Mike/swrpgchargen-vault/main/.github/screenshots/02-ed-talent-trees-hover-preview.webp)<br>Talent trees with their real connections; hovering a talent previews its wiki note. |
+| [![Characteristics and skills, with the next rank's cost and the dice pool.](https://raw.githubusercontent.com/Doghouse-Mike/swrpgchargen-vault/main/.github/screenshots/03-ed-skills.webp)](https://raw.githubusercontent.com/Doghouse-Mike/swrpgchargen-vault/main/.github/screenshots/03-ed-skills.webp)<br>Characteristics and skills, with the next rank's cost and the dice pool. | [![Upgrades: droid hardware and programming granting characteristics, skill ranks and talents.](https://raw.githubusercontent.com/Doghouse-Mike/swrpgchargen-vault/main/.github/screenshots/04-ed-upgrades-mcam.webp)](https://raw.githubusercontent.com/Doghouse-Mike/swrpgchargen-vault/main/.github/screenshots/04-ed-upgrades-mcam.webp)<br>Upgrades: droid hardware and programming granting characteristics, skill ranks and talents. |
+| [![Picking a Memory Cores and Motivators option.](https://raw.githubusercontent.com/Doghouse-Mike/swrpgchargen-vault/main/.github/screenshots/05-mcam-picker.webp)](https://raw.githubusercontent.com/Doghouse-Mike/swrpgchargen-vault/main/.github/screenshots/05-mcam-picker.webp)<br>Picking a Memory Cores and Motivators option. | [![Gear cards: carried items, custom stats, talent tweaks, attachments and hard points.](https://raw.githubusercontent.com/Doghouse-Mike/swrpgchargen-vault/main/.github/screenshots/06-nira-gear.webp)](https://raw.githubusercontent.com/Doghouse-Mike/swrpgchargen-vault/main/.github/screenshots/06-nira-gear.webp)<br>Gear cards: carried items, custom stats, talent tweaks, attachments and hard points. |
+| [![A Force power tree, box by box.](https://raw.githubusercontent.com/Doghouse-Mike/swrpgchargen-vault/main/.github/screenshots/12-buttons-force-tree.webp)](https://raw.githubusercontent.com/Doghouse-Mike/swrpgchargen-vault/main/.github/screenshots/12-buttons-force-tree.webp)<br>A Force power tree, box by box. | [![The ribbon menu: new player character, new NPC, NPC from a stat block, import.](https://raw.githubusercontent.com/Doghouse-Mike/swrpgchargen-vault/main/.github/screenshots/17-ribbon-menu.webp)](https://raw.githubusercontent.com/Doghouse-Mike/swrpgchargen-vault/main/.github/screenshots/17-ribbon-menu.webp)<br>The ribbon menu: new player character, new NPC, NPC from a stat block, import. |
+
+### The sheets it writes
+
+| | |
+|:-:|:-:|
+| [![A finished character sheet: portrait, summary and an Edit in builder bar.](https://raw.githubusercontent.com/Doghouse-Mike/swrpgchargen-vault/main/.github/screenshots/07-ed-sheet.webp)](https://raw.githubusercontent.com/Doghouse-Mike/swrpgchargen-vault/main/.github/screenshots/07-ed-sheet.webp)<br>A finished character sheet: portrait, summary and an Edit in builder bar. | [![Weapons with dice pools, armour and gear, every rule linked to its wiki note.](https://raw.githubusercontent.com/Doghouse-Mike/swrpgchargen-vault/main/.github/screenshots/08-ed-sheet-weapons-talents.webp)](https://raw.githubusercontent.com/Doghouse-Mike/swrpgchargen-vault/main/.github/screenshots/08-ed-sheet-weapons-talents.webp)<br>Weapons with dice pools, armour and gear, every rule linked to its wiki note. |
+| [![Every link previews its wiki note, and those notes link onwards.](https://raw.githubusercontent.com/Doghouse-Mike/swrpgchargen-vault/main/.github/screenshots/18-nested-link-previews.webp)](https://raw.githubusercontent.com/Doghouse-Mike/swrpgchargen-vault/main/.github/screenshots/18-nested-link-previews.webp)<br>Every link previews its wiki note, and those notes link onwards. |  |
+
+### NPCs
+
+| | |
+|:-:|:-:|
+| [![An NPC stat block (Boba Fett, copied from Star Wars Adversaries).](https://raw.githubusercontent.com/Doghouse-Mike/swrpgchargen-vault/main/.github/screenshots/09-boba-fett-npc.webp)](https://raw.githubusercontent.com/Doghouse-Mike/swrpgchargen-vault/main/.github/screenshots/09-boba-fett-npc.webp)<br>An NPC stat block (Boba Fett, copied from Star Wars Adversaries). | [![Skills, talents and abilities for an original NPC, Granny Tsoo.](https://raw.githubusercontent.com/Doghouse-Mike/swrpgchargen-vault/main/.github/screenshots/10-granny-tsoo-npc.webp)](https://raw.githubusercontent.com/Doghouse-Mike/swrpgchargen-vault/main/.github/screenshots/10-granny-tsoo-npc.webp)<br>Skills, talents and abilities for an original NPC, Granny Tsoo. |
+| [![Copying an NPC from the vault's adversaries or the Star Wars Adversaries library.](https://raw.githubusercontent.com/Doghouse-Mike/swrpgchargen-vault/main/.github/screenshots/11-npc-template-picker.webp)](https://raw.githubusercontent.com/Doghouse-Mike/swrpgchargen-vault/main/.github/screenshots/11-npc-template-picker.webp)<br>Copying an NPC from the vault's adversaries or the Star Wars Adversaries library. |  |
+
+### Bases in the vault
+
+| | |
+|:-:|:-:|
+| [![Bestiary: adversaries and creatures, grouped by minion, rival and nemesis.](https://raw.githubusercontent.com/Doghouse-Mike/swrpgchargen-vault/main/.github/screenshots/13-base-bestiary.webp)](https://raw.githubusercontent.com/Doghouse-Mike/swrpgchargen-vault/main/.github/screenshots/13-base-bestiary.webp)<br>Bestiary: adversaries and creatures, grouped by minion, rival and nemesis. | [![Species: characteristics, thresholds and starting wounds/strain worked out.](https://raw.githubusercontent.com/Doghouse-Mike/swrpgchargen-vault/main/.github/screenshots/14-base-species.webp)](https://raw.githubusercontent.com/Doghouse-Mike/swrpgchargen-vault/main/.github/screenshots/14-base-species.webp)<br>Species: characteristics, thresholds and starting wounds/strain worked out. |
+| [![Planets: the Wookieepedia cheatsheets by grid square, region and system.](https://raw.githubusercontent.com/Doghouse-Mike/swrpgchargen-vault/main/.github/screenshots/15-base-planets.webp)](https://raw.githubusercontent.com/Doghouse-Mike/swrpgchargen-vault/main/.github/screenshots/15-base-planets.webp)<br>Planets: the Wookieepedia cheatsheets by grid square, region and system. |  |
 
 ## What's included
 
