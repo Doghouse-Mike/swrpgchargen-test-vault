@@ -17,8 +17,9 @@ A copy of the [SWRPG GM Vault](https://github.com/Doghouse-Mike/SWRPG-GM-Vault) 
   from the Star Wars RPG (FFG) wiki and Wookieepedia.
   - Specialisation notes carry `tree_links_*` properties: which talent boxes are joined.
   - Species notes carry `chargen_*` properties: free ranks and special rules.
-- **The plugin** (`.obsidian/plugins/swrpg-chargen`), with three OggDude datasets already imported. They
-  add Force power and signature ability trees, plus reSpec and homebrew content:
+- **The plugin** (`.obsidian/plugins/swrpg-chargen`), with three OggDude datasets already imported. Each
+  is a note in `SWRPG datasets/`, so it syncs to phones and tablets like any other note. They add Force
+  power and signature ability trees, plus reSpec and homebrew content:
   - OggDude official data, from
     [Septaris/OggDudes-Custom-Dataset-SW](https://github.com/Septaris/OggDudes-Custom-Dataset-SW).
   - The [reSpecialized Project](https://www.swrpgcommunity.com/homebrew/respecialized-project).
@@ -32,6 +33,8 @@ A copy of the [SWRPG GM Vault](https://github.com/Doghouse-Mike/SWRPG-GM-Vault) 
 
 ## Notes
 
+- **Exports**: on desktop they download. On mobile they're saved into `SWRPG exports/` in the vault;
+  desktop can do the same via a setting.
 - **Editing the sheet**: the generated sheet sits between the **Edit in builder** bar and the "end of
   generated sheet" divider. Edits there are replaced on the next save; the builder asks first.
 - **Your own notes**: write anything that should stay below the divider.

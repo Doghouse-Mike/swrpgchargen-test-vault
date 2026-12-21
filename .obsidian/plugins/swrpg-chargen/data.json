@@ -20,8 +20,11 @@
   "strictTrees": true,
   "deductCredits": true,
   "datasets": [
-    "OggDude official (Septaris).json",
-    "reSpecialized Project.json",
-    "Fires of Resistance.json"
-  ]
+    "OggDude official (Septaris)",
+    "reSpecialized Project",
+    "Fires of Resistance"
+  ],
+  "datasetFolder": "SWRPG datasets",
+  "exportFolder": "SWRPG exports",
+  "exportToVault": false
 }
