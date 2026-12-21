@@ -7197,6 +7197,11 @@ var unlink2 = (s) => s.replace(/\[\[([^\]|]+)\|?([^\]]*)\]\]/g, (_m, a, b) => b 
 function dice(proficiency, ability) {
   return "\u{1F7E1}".repeat(proficiency) + "\u{1F7E2}".repeat(ability) || "\u2014";
 }
+function portraitMd(c, width = 260) {
+  const p = c.portrait?.trim();
+  if (!p) return [];
+  return [/^https?:\/\//i.test(p) ? `![${c.name}|${width}](${p})` : `![[${p}|${width}]]`, ""];
+}
 function renderSheet(c, rules, opt) {
   const ix = rules.ix;
   const L = (target, label = target, inTable = false) => opt.links ? `[[${target}${label !== target ? (inTable ? "\\|" : "|") + label : ""}]]` : label;
@@ -7211,6 +7216,7 @@ function renderSheet(c, rules, opt) {
     career ? L(career.note, career.name) : c.career || "\u2014",
     c.specs.map((s) => ix.spec.get(s.name)?.fromDataset ? s.name : L(s.name)).join(", ") || "\u2014"
   ].join(" \xB7 ");
+  out.push(...portraitMd(c));
   out.push(`> [!abstract] ${idLine}`);
   const meta = [c.player && `**Player:** ${c.player}`, `**Setting:** ${c.game}`, `**XP:** ${xp.total} earned \xB7 ${xp.available} unspent`, `**Credits:** ${c.credits.toLocaleString("en-GB")}`].filter(Boolean);
   out.push(`> ${meta.join(" \xB7 ")}`, "");
@@ -7557,6 +7563,7 @@ function renderNpcSheet(c, rules, opt) {
     minion ? `group of ${n.groupSize}` : "",
     n.template ? `based on ${opt.links && !n.template.startsWith("Star Wars Adversaries:") ? `[[${n.template}|${n.template.split("/").pop()}]]` : n.template.split("/").pop()}` : ""
   ].filter(Boolean);
+  out.push(...portraitMd(c));
   out.push(`> [!abstract] ${id.join(" \xB7 ")}`, "");
   out.push(`| ${CHARS.map((k) => L(CHAR_NAME2[k], CHAR_NAME2[k], true)).join(" | ")} |`, `|${CHARS.map(() => ":-:").join("|")}|`);
   out.push(`| ${CHARS.map((k) => `**${rules.char(c, k)}**`).join(" | ")} |`, "");
@@ -7778,19 +7785,42 @@ ${json}
 var DATA_RE = /```swrpg-data\n([\s\S]*?)\n```\n?|%%\s*swrpg-character\s*\n```json\n([\s\S]*?)\n```\s*\n%%\n?/;
 var SHEET_RE = /(?:```swrpg-edit\nswrpg-sheet:start[^\n]*\n```|<!-- swrpg-sheet:start[^>]*-->|%% swrpg-sheet:start[^\n]*%%)\n([\s\S]*?)(?:```swrpg-end\n[^\n]*\n```|<!-- swrpg-sheet:end -->|%% swrpg-sheet:end %%)\n?/;
 var FM_RE2 = /^---\r?\n([\s\S]*?)\r?\n---\r?\n?/;
-var MANAGED = /* @__PURE__ */ new Set(["swrpg-character", "swrpg-npc", "player", "species", "career", "specializations", "tags"]);
+var MANAGED = /* @__PURE__ */ new Set(["swrpg-character", "swrpg-npc", "portrait", "player", "species", "career", "specializations", "tags"]);
 var MANAGED_NPC = /* @__PURE__ */ new Set([...MANAGED, ...NPC_MANAGED]);
 function isCharacterNote(text) {
   return DATA_RE.test(text);
 }
+function portraitFromFrontmatter(text) {
+  const fm = FM_RE2.exec(text)?.[1];
+  const line = fm ? /^portrait:[ \t]*(.*)$/m.exec(fm) : null;
+  if (!line) return void 0;
+  let v = line[1].trim().replace(/^["']|["']$/g, "").trim();
+  v = v.replace(/^!?\[\[([^\]|]+)(?:\|[^\]]*)?\]\]$/, "$1").replace(/^!?\[[^\]]*\]\(([^)]+)\)$/, "$1");
+  return v;
+}
+function portraitChanged(text) {
+  const fp = portraitFromFrontmatter(text);
+  if (fp === void 0) return false;
+  const m = DATA_RE.exec(text);
+  if (!m) return false;
+  try {
+    return (JSON.parse(m[1] ?? m[2]).portrait ?? "") !== fp;
+  } catch {
+    return false;
+  }
+}
 function readCharacter(text) {
   const m = DATA_RE.exec(text);
   if (!m) return null;
+  let c;
   try {
-    return normalise(JSON.parse(m[1] ?? m[2]));
+    c = normalise(JSON.parse(m[1] ?? m[2]));
   } catch {
     return null;
   }
+  const fp = portraitFromFrontmatter(text);
+  if (fp !== void 0) c.portrait = fp || void 0;
+  return c;
 }
 function hashText(s) {
   let h = 2166136261;
@@ -7818,10 +7848,12 @@ function userFrontmatter(previous, managed = MANAGED) {
 }
 function frontmatter(c, keep, npcLines) {
   const q = (s) => JSON.stringify(s);
-  if (isNpc(c)) return ["---", "swrpg-character: true", "swrpg-npc: true", ...npcLines, "tags:", "  - swrpg/npc", ...keep, "---", ""].join("\n");
+  const portrait = c.portrait ? [`portrait: ${q(/^https?:\/\//i.test(c.portrait) ? c.portrait : `[[${c.portrait}]]`)}`] : [];
+  if (isNpc(c)) return ["---", "swrpg-character: true", "swrpg-npc: true", ...portrait, ...npcLines, "tags:", "  - swrpg/npc", ...keep, "---", ""].join("\n");
   return [
     "---",
     `swrpg-character: true`,
+    ...portrait,
     `player: ${q(c.player)}`,
     `species: ${q(c.species ? `[[${c.species}]]` : "")}`,
     `career: ${q(c.career)}`,
@@ -8187,6 +8219,7 @@ var CharacterView = class extends import_obsidian.ItemView {
   }
   npcProfile(el, c, n, r) {
     const ix = r.ix;
+    this.portraitField(el, c);
     const top = el.createDiv({ cls: "swrpg-grid2" });
     const tf = this.field(top, "Adversary type").createEl("select");
     for (const t of ADVERSARY_TYPES) tf.createEl("option", { text: t, value: t });
@@ -8359,8 +8392,48 @@ var CharacterView = class extends import_obsidian.ItemView {
     this.text(this.field(el, "Appearance"), c.description.features, (v) => c.description.features = v, "", true);
     this.text(this.field(el, "Background"), c.description.background, (v) => c.description.background = v, "", true);
   }
+  /** Portrait: a vault image, an uploaded file (saved as an attachment) or a URL. */
+  portraitField(el, c) {
+    const f = this.field(el, "Portrait");
+    const row = f.createDiv({ cls: "swrpg-portrait-row" });
+    const p = c.portrait?.trim();
+    if (p) {
+      const src = /^https?:\/\//i.test(p) ? p : (() => {
+        const file = this.app.vault.getFileByPath(p);
+        return file ? this.app.vault.getResourcePath(file) : "";
+      })();
+      if (src) row.createEl("img", { cls: "swrpg-portrait", attr: { src, alt: c.name } });
+      else row.createSpan({ cls: "swrpg-warnings", text: `Image not found: ${p}` });
+    }
+    const btns = row.createDiv({ cls: "swrpg-row" });
+    const IMG = /\.(png|jpe?g|webp|gif|avif|svg)$/i;
+    this.button(btns, "Choose from vault\u2026", () => this.pick(this.app.vault.getFiles().filter((x) => IMG.test(x.path)), (x) => x.path, (x) => {
+      c.portrait = x.path;
+    }, "Image\u2026"));
+    this.button(btns, "Upload\u2026", () => {
+      const input = createEl("input", { attr: { type: "file", accept: "image/*" } });
+      input.onchange = async () => {
+        const file = input.files?.[0];
+        if (!file || !this.file) return;
+        const path = await this.app.fileManager.getAvailablePathForAttachment(`${c.name} portrait.${file.name.split(".").pop() ?? "png"}`, this.file.path);
+        const saved = await this.app.vault.createBinary(path, await file.arrayBuffer());
+        c.portrait = saved.path;
+        this.changed();
+      };
+      input.click();
+    });
+    this.text(btns, /^https?:/i.test(p ?? "") ? p : "", (v) => {
+      if (v.trim()) c.portrait = v.trim();
+    }, "\u2026or paste an image URL");
+    if (p) this.button(btns, "Remove", () => {
+      c.portrait = void 0;
+      this.changed();
+    });
+    f.createDiv({ cls: "swrpg-muted", text: "Shown at the top of the sheet and kept on every save. Also the note's `portrait` property, so you can set it there or use it in a Bases card view." });
+  }
   basics(el, c, r) {
     const ix = r.ix;
+    this.portraitField(el, c);
     const grid = el.createDiv({ cls: "swrpg-grid2" });
     this.text(this.field(grid, "Player"), c.player, (v) => c.player = v);
     const g = this.field(grid, "Setting").createEl("select");
@@ -9942,6 +10015,11 @@ var SwrpgPlugin = class extends import_obsidian2.Plugin {
     this.registerEvent(this.app.vault.on("create", (f) => stale(f.path)));
     this.registerEvent(this.app.vault.on("delete", (f) => stale(f.path)));
     this.app.workspace.onLayoutReady(() => void this.migrateDatasets());
+    this.registerEvent(this.app.metadataCache.on("changed", (file, data) => {
+      if (file.extension !== "md" || this.lastWritten.get(file.path) === data || !portraitChanged(data)) return;
+      const c = readCharacter(data);
+      if (c) void this.saveCharacter(file, c);
+    }));
     this.registerMarkdownCodeBlockProcessor("swrpg-adversaries", (src, el) => {
       try {
         const list = JSON.parse(src);
