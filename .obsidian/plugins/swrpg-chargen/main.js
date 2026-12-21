@@ -6598,6 +6598,7 @@ var Index = class {
 };
 
 // src/model.ts
+var ADVERSARY_TYPES = ["Minion", "Rival", "Nemesis"];
 function newCharacter(name = "New Character") {
   return {
     format: "swrpg-chargen",
@@ -6633,6 +6634,31 @@ function newCharacter(name = "New Character") {
     description: { gender: "", age: "", height: "", build: "", hair: "", eyes: "", features: "", background: "" }
   };
 }
+function newNpcData() {
+  return {
+    type: "Rival",
+    chars: { brawn: 2, agility: 2, intellect: 2, cunning: 2, willpower: 2, presence: 2 },
+    skills: {},
+    talents: [],
+    abilities: [],
+    soak: null,
+    wounds: null,
+    strain: null,
+    defMelee: null,
+    defRanged: null,
+    groupSize: 3,
+    template: "",
+    tactics: ""
+  };
+}
+function newNpc(name = "New NPC", type = "Rival") {
+  const c = newCharacter(name);
+  c.kind = "npc";
+  c.credits = 0;
+  c.npc = { ...newNpcData(), type };
+  return c;
+}
+var isNpc = (c) => c.kind === "npc" && !!c.npc;
 function normalise(raw) {
   const base = newCharacter();
   if (!raw || typeof raw !== "object") return base;
@@ -6649,9 +6675,11 @@ function normalise(raw) {
     if (legacyCustom) item.custom = true;
     return item;
   });
+  const npc = r.kind === "npc" ? { ...newNpcData(), ...r.npc ?? {}, chars: { ...newNpcData().chars, ...r.npc?.chars ?? {} } } : void 0;
   return {
     ...base,
     ...r,
+    ...npc ? { npc } : {},
     inventory,
     bonuses: { ...base.bonuses, ...r.bonuses ?? {} },
     description: { ...base.description, ...r.description ?? {} },
@@ -6893,6 +6921,7 @@ var Rules = class {
     return this.species(c)?.chars[k] ?? 2;
   }
   char(c, k) {
+    if (isNpc(c)) return c.npc.chars[k] ?? 1;
     return this.baseChar(c, k) + (c.charBuys[k] ?? 0) + (c.charBonus[k] ?? 0) + this.dedication(c, k);
   }
   /** Dedication ranks whose chosen characteristic is k. */
@@ -6918,6 +6947,10 @@ var Rules = class {
     return specCostFor(c.specs.length + 1, this.isInCareer(c, spec));
   }
   skillRank(c, name) {
+    if (isNpc(c)) {
+      if (!(name in c.npc.skills)) return 0;
+      return c.npc.type === "Minion" ? Math.max(0, Math.min(SKILL_CAP, c.npc.groupSize - 1)) : c.npc.skills[name];
+    }
     const e = c.skills[name];
     return (e?.free ?? 0) + (e?.bought ?? 0);
   }
@@ -6931,6 +6964,13 @@ var Rules = class {
   /** Ranks per talent note across every tree (ranked talents stack). */
   talentRanks(c) {
     const m = /* @__PURE__ */ new Map();
+    if (isNpc(c)) {
+      for (const t of c.npc.talents) {
+        const cur = m.get(t.name);
+        m.set(t.name, { ranks: (cur?.ranks ?? 0) + Math.max(1, t.ranks), label: this.ix.talent.get(t.name)?.display ?? t.name.replace(/ talent$/, "") });
+      }
+      return m;
+    }
     for (const t of this.species(c)?.freeTalents ?? []) {
       if (t.includes("|")) continue;
       const cur = m.get(t);
@@ -7021,6 +7061,21 @@ var Rules = class {
       const e = itemStats(i, this.ix).encumbrance ?? 0;
       enc += Math.max(0, e - (i.kind === "armour" && i.equipped ? 3 : 0)) * (i.qty || 1);
     }
+    if (isNpc(c)) {
+      const n = c.npc;
+      return {
+        wounds: n.wounds ?? (n.type === "Minion" ? br + 3 : (sp?.wound ?? 10) + br + 2 * r("Toughened talent")),
+        strain: n.type === "Nemesis" ? n.strain ?? (sp?.strain ?? 10) + wil + r("Grit talent") : 0,
+        soak: n.soak ?? br + armourSoak + r("Enduring talent"),
+        defMelee: n.defMelee ?? armourDef + r("Defensive talent"),
+        defRanged: n.defRanged ?? armourDef + r("Defensive talent"),
+        encumbrance: enc,
+        encThreshold: 5 + br,
+        forceRating: r("Force Rating talent") + c.forceRatingBase,
+        obligation: 0,
+        duty: 0
+      };
+    }
     return {
       wounds: (sp?.wound ?? 10) + br + 2 * r("Toughened talent") + c.bonuses.wounds,
       strain: (sp?.strain ?? 10) + wil + r("Grit talent") + c.bonuses.strain,
@@ -7041,7 +7096,22 @@ var Rules = class {
   skillPool(c, s) {
     return this.pool(this.char(c, s.char), this.skillRank(c, s.name));
   }
+  /** NPCs: only the checks that still apply without XP. */
+  npcWarnings(c) {
+    const w = [];
+    const n = c.npc;
+    if (c.species && !this.species(c)) w.push(`Species "${c.species}" isn't in the vault.`);
+    for (const k of CHARS) if ((n.chars[k] ?? 0) < 1 || (n.chars[k] ?? 0) > 7) w.push(`${k} is ${n.chars[k]}; adversaries run 1\u20137.`);
+    if (n.type === "Minion" && n.talents.some((t) => t.name === "Adversary talent")) w.push("Minions don't usually get Adversary.");
+    for (const t of n.talents) if (!this.ix.talent.has(t.name) && / talent$/.test(t.name)) w.push(`Talent "${t.name}" isn't in the vault.`);
+    for (const i of c.inventory) {
+      const st = itemStats(i, this.ix);
+      if (st.hardPoints != null && hardPointsUsed(i, this.ix) > st.hardPoints) w.push(`${i.name}: attachments use more hard points than it has.`);
+    }
+    return w;
+  }
   warnings(c) {
+    if (isNpc(c)) return this.npcWarnings(c);
     const w = [];
     const xp = this.xpBreakdown(c);
     if (!c.species) w.push("No species chosen.");
@@ -7292,6 +7362,412 @@ function renderSheet(c, rules, opt) {
   return out.join("\n");
 }
 
+// src/npc.ts
+var CHAR_NAME2 = { brawn: "Brawn", agility: "Agility", intellect: "Intellect", cunning: "Cunning", willpower: "Willpower", presence: "Presence" };
+function splitTop(s) {
+  const out = [];
+  let depth = 0, cur = "";
+  for (const ch of s) {
+    if (ch === "(" || ch === "[") depth++;
+    if (ch === ")" || ch === "]") depth = Math.max(0, depth - 1);
+    if (ch === "," && depth === 0) {
+      out.push(cur.trim());
+      cur = "";
+      continue;
+    }
+    cur += ch;
+  }
+  if (cur.trim()) out.push(cur.trim());
+  return out;
+}
+function nameAndDetails(s) {
+  const t = s.trim();
+  if (!t.endsWith(")")) return [t, ""];
+  let depth = 0;
+  for (let i = t.length - 1; i >= 0; i--) {
+    if (t[i] === ")") depth++;
+    if (t[i] === "(") {
+      depth--;
+      if (depth === 0) return [t.slice(0, i).trim(), t.slice(i + 1, -1).trim()];
+    }
+  }
+  return [t, ""];
+}
+var plain = (s) => unlink2(s).replace(/\[\^[^\]]+\]/g, "").replace(/\\([[\]])/g, "$1").replace(/\*\*/g, "").trim();
+var sentenceCase = (s) => s ? s[0].toUpperCase() + s.slice(1) : s;
+function shortText(description, max = 220) {
+  const paras = description.split(/\n\s*\n/).filter((p) => p.trim() && !p.split("\n").every((l) => /^\s*(- |#|Source:|```|\[\^)/.test(l) || !l.trim()));
+  const para = plain(paras[0] ?? "").replace(/\s+/g, " ");
+  if (para.length <= max) return para;
+  const cut = para.slice(0, max);
+  const stop = cut.lastIndexOf(". ");
+  return stop > 60 ? cut.slice(0, stop + 1) : `${cut.replace(/\s+\S*$/, "")}\u2026`;
+}
+function talentSection(ix, label) {
+  const m = /^(.*?)\s*\((Improved|Supreme)\)$/i.exec(label) ?? /^(Improved|Supreme)\s+(.*)$/i.exec(label);
+  if (!m) return void 0;
+  const [base, tier] = /^(Improved|Supreme)$/i.test(m[1]) ? [m[2], m[1]] : [m[1], m[2]];
+  const note = findTalent(ix, base);
+  return note ? `${note}#${tier[0].toUpperCase()}${tier.slice(1).toLowerCase()}` : void 0;
+}
+function findTalent(ix, name) {
+  const n = name.trim();
+  if (ix.talent.has(n)) return n;
+  if (ix.talent.has(`${n} talent`)) return `${n} talent`;
+  const lower = n.toLowerCase();
+  return ix.c.talents.find((t) => t.display.toLowerCase() === lower || t.name.toLowerCase() === `${lower} talent`)?.name;
+}
+var ciFind = (list, name) => {
+  const l = name.toLowerCase().replace(/^built-in\s+/, "");
+  return list.find((x) => x.name.toLowerCase() === l);
+};
+function itemFromText(entry, ix) {
+  const [rawName, rawDetails] = nameAndDetails(plain(entry));
+  const name = sentenceCase(rawName.replace(/\.$/, ""));
+  const details = rawDetails;
+  const base = { qty: 1, equipped: true, attachments: [], notes: "" };
+  const w = ciFind(ix.c.weapons, name);
+  if (w) return { ...base, kind: "weapon", name: w.name };
+  const a = ciFind(ix.c.armour, name);
+  if (a) return { ...base, kind: "armour", name: a.name };
+  const g = ciFind(ix.c.gear, name);
+  if (g) return { ...base, kind: "gear", name: g.name, equipped: true };
+  const dmg = /Damage\s*\+?(\d+)/i.exec(details);
+  if (dmg) {
+    const parts = details.split(";").map((p) => p.trim());
+    const range = /Range\s*\[?([A-Za-z]+)\]?/i.exec(details)?.[1] ?? "Engaged";
+    const crit = /Crit(?:ical)?\s*(\d+)/i.exec(details);
+    const special = parts.filter((p) => !/^(Damage|Crit|Range)/i.test(p) && p !== parts[0]).join(", ");
+    return {
+      ...base,
+      kind: "weapon",
+      custom: true,
+      name,
+      stats: { skill: parts[0] ?? "", damage: Number(dmg[1]), addsBrawn: /Damage\s*\+/i.test(details), crit: crit ? Number(crit[1]) : void 0, range, special, encumbrance: 0, hardPoints: 0 }
+    };
+  }
+  const soak = /\+(\d+)\s*soak/i.exec(details), def = /\+(\d+)\s*defen[cs]e/i.exec(details);
+  if (soak || def) return { ...base, kind: "armour", custom: true, name, stats: { soak: Number(soak?.[1] ?? 0), defense: Number(def?.[1] ?? 0), encumbrance: 0, hardPoints: 0 } };
+  return { ...base, kind: "gear", custom: true, name, notes: details, stats: { encumbrance: 0 } };
+}
+function bodyLine(body, label) {
+  const m = new RegExp(`^\\*\\*${label.source}:\\*\\*\\s*(.*)$`, "mi").exec(body);
+  return m ? m[1].replace(/\\$/, "").replace(/\.$/, "").trim() : "";
+}
+function npcFromAdversary(src, ix) {
+  const fm = src.fm;
+  const type = ADVERSARY_TYPES.find((t) => t.toLowerCase() === (typeof fm.adversary_type === "string" ? fm.adversary_type : "").toLowerCase()) ?? "Rival";
+  const c = newNpc(src.name, type);
+  const n = c.npc;
+  n.template = src.path.replace(/\.md$/, "");
+  for (const k of CHARS) if (typeof fm[k] === "number") n.chars[k] = fm[k];
+  const num2 = (k) => typeof fm[k] === "number" ? fm[k] : null;
+  n.soak = num2("soak");
+  n.wounds = num2("wound_threshold");
+  n.strain = type === "Nemesis" ? num2("strain_threshold") : null;
+  n.defMelee = num2("melee_defense");
+  n.defRanged = num2("ranged_defense");
+  const list = (k) => Array.isArray(fm[k]) ? fm[k].map(String) : [];
+  const notes = [];
+  for (const s of list("skills")) {
+    const m = /^(.*?)\s+(\d+)$/.exec(s.trim());
+    const skill = ix.findSkill(m ? m[1] : s);
+    if (skill) n.skills[skill.name] = m ? Number(m[2]) : 0;
+    else notes.push(`Skill "${s}" isn't in the vault.`);
+  }
+  const talentText = /* @__PURE__ */ new Map();
+  for (const e of splitTop(bodyLine(src.body, /Talents/))) {
+    const [head, text] = nameAndDetails(plain(e));
+    talentText.set(head.replace(/\s+\d+$/, "").toLowerCase(), text);
+  }
+  for (const t of list("talents")) {
+    const m = /^(.*?)\s+(\d+)$/.exec(t.trim());
+    const label = m ? m[1] : t.trim();
+    const note = findTalent(ix, label);
+    const link = note ? void 0 : talentSection(ix, label);
+    n.talents.push({ name: note ?? label, ranks: m ? Number(m[2]) : 1, text: talentText.get(label.toLowerCase()) || void 0, ...link ? { link } : {} });
+  }
+  const abilityText = /* @__PURE__ */ new Map();
+  for (const e of splitTop(bodyLine(src.body, /Abilities/))) {
+    const [head, text] = nameAndDetails(plain(e));
+    abilityText.set(head.toLowerCase(), text);
+  }
+  const abilities = list("abilities").length ? list("abilities") : [...abilityText.keys()].map(sentenceCase);
+  for (const a of abilities) n.abilities.push({ name: a, text: abilityText.get(a.toLowerCase()) ?? "" });
+  const eq = splitTop(bodyLine(src.body, /Equipment/));
+  for (const e of eq.length ? eq : list("equipment")) c.inventory.push(itemFromText(e, ix));
+  if (notes.length) c.speciesNotes = notes.join(" ");
+  return c;
+}
+function npcFromCharacter(pc, rules, type = "Nemesis") {
+  const c = newNpc(pc.name, type);
+  const n = c.npc;
+  const d = rules.derived(pc);
+  for (const k of CHARS) n.chars[k] = rules.char(pc, k);
+  for (const s of rules.ix.c.skills) {
+    const r = rules.skillRank(pc, s.name);
+    if (r) n.skills[s.name] = r;
+  }
+  for (const [note, t] of rules.talentRanks(pc)) n.talents.push({ name: note, ranks: t.ranks });
+  n.wounds = d.wounds;
+  n.strain = d.strain;
+  n.soak = d.soak;
+  n.defMelee = d.defMelee;
+  n.defRanged = d.defRanged;
+  c.species = pc.species;
+  c.forceRatingBase = d.forceRating - rules.ranksOf(pc, "Force Rating talent");
+  c.inventory = structuredClone(pc.inventory);
+  c.credits = pc.credits;
+  c.description = { ...pc.description };
+  c.motivations = structuredClone(pc.motivations);
+  return c;
+}
+function npcFrontmatter(c, rules) {
+  if (!isNpc(c)) return [];
+  const q = (s) => JSON.stringify(s);
+  const n = c.npc, d = rules.derived(c);
+  const arr = (k, xs) => xs.length ? [`${k}:`, ...xs.map((x) => `  - ${q(x)}`)] : [`${k}: []`];
+  const skill = (s) => rules.ix.findSkill(s)?.display ?? s;
+  return [
+    `adversary_type: ${q(n.type)}`,
+    `species: ${q(c.species ? `[[${c.species}]]` : "")}`,
+    ...CHARS.map((k) => `${k}: ${rules.char(c, k)}`),
+    `soak: ${d.soak}`,
+    `wound_threshold: ${d.wounds}`,
+    ...n.type === "Nemesis" ? [`strain_threshold: ${d.strain}`] : [],
+    `melee_defense: ${d.defMelee}`,
+    `ranged_defense: ${d.defRanged}`,
+    ...arr("skills", Object.entries(n.skills).map(([s, r]) => n.type === "Minion" ? skill(s) : `${skill(s)} ${r}`)),
+    ...arr("talents", n.talents.map((t) => `${rules.ix.talent.get(t.name)?.display ?? t.name.replace(/ talent$/, "")}${t.ranks > 1 || rules.ix.talent.get(t.name)?.ranked ? ` ${t.ranks}` : ""}`)),
+    ...arr("abilities", n.abilities.map((a) => a.name)),
+    ...arr("equipment", c.inventory.map((i) => i.name))
+  ];
+}
+var NPC_MANAGED = ["adversary_type", "species", ...CHARS, "soak", "wound_threshold", "strain_threshold", "melee_defense", "ranged_defense", "skills", "talents", "abilities", "equipment"];
+function renderNpcSheet(c, rules, opt) {
+  if (!isNpc(c)) return "";
+  const ix = rules.ix, n = c.npc;
+  const L = (target, label = target, inTable = false) => opt.links ? `[[${target}${label !== target ? (inTable ? "\\|" : "|") + label : ""}]]` : label;
+  const d = rules.derived(c);
+  const out = [];
+  const minion = n.type === "Minion";
+  const id = [
+    `**${n.type}**`,
+    c.species ? ix.species.has(c.species) ? L(c.species) : c.species : "",
+    minion ? `group of ${n.groupSize}` : "",
+    n.template ? `based on ${opt.links && !n.template.startsWith("Star Wars Adversaries:") ? `[[${n.template}|${n.template.split("/").pop()}]]` : n.template.split("/").pop()}` : ""
+  ].filter(Boolean);
+  out.push(`> [!abstract] ${id.join(" \xB7 ")}`, "");
+  out.push(`| ${CHARS.map((k) => L(CHAR_NAME2[k], CHAR_NAME2[k], true)).join(" | ")} |`, `|${CHARS.map(() => ":-:").join("|")}|`);
+  out.push(`| ${CHARS.map((k) => `**${rules.char(c, k)}**`).join(" | ")} |`, "");
+  const statHead = ["Soak", minion ? "Wounds (each)" : "Wound threshold", ...n.type === "Nemesis" ? ["Strain threshold"] : [], "Defence (M / R)", ...d.forceRating ? ["Force rating"] : []];
+  const statVals = [d.soak, minion ? `${d.wounds} (group ${d.wounds * n.groupSize})` : d.wounds, ...n.type === "Nemesis" ? [d.strain] : [], `${d.defMelee} / ${d.defRanged}`, ...d.forceRating ? [d.forceRating] : []];
+  out.push(`| ${statHead.join(" | ")} |`, `|${statHead.map(() => ":-:").join("|")}|`, `| ${statVals.join(" | ")} |`, "");
+  const skills = Object.keys(n.skills).map((name) => ix.findSkill(name)).filter((s) => !!s).sort((a, b) => a.display.localeCompare(b.display));
+  const skillText = skills.map((s) => {
+    const p = rules.skillPool(c, s);
+    return `${L(s.name, s.display)}${minion ? "" : ` ${n.skills[s.name]}`} (${CHAR_ABBR[s.char]}) ${dice(p.proficiency, p.ability)}`;
+  });
+  const lines = [];
+  lines.push(minion ? `**Skills (group only):** ${skillText.join(", ") || "None"}${skills.length ? ` \u2014 pools for a group of ${n.groupSize}; each minion lost lowers the rank by 1.` : ""}` : `**Skills:** ${skillText.join(", ") || "None"}.`);
+  const talents = n.talents.map((t) => {
+    const tal = ix.talent.get(t.name);
+    const label = tal?.display ?? t.name.replace(/ talent$/, "");
+    const head = `${tal && !tal.fromDataset ? L(t.name, label) : t.link ? L(t.link, label) : label}${t.ranks > 1 || tal?.ranked ? ` ${t.ranks}` : ""}`;
+    const text = t.text || (opt.talentText && tal?.description ? shortText(tal.description) : "");
+    return text ? `${head} (${text.replace(/\.$/, "")})` : head;
+  });
+  lines.push(`**Talents:** ${talents.join(", ") || "None"}.`);
+  lines.push(`**Abilities:** ${n.abilities.map((a) => a.text ? `${a.name} (${a.text.replace(/\.$/, "")})` : a.name).join(", ") || "None"}.`);
+  const itemText = (i) => {
+    const st = itemStats(i, ix);
+    const known = !i.custom && (i.kind === "weapon" ? ix.weapon.has(i.name) : i.kind === "armour" ? ix.armour.has(i.name) : ix.gear.has(i.name));
+    const nm = `${known ? L(i.name) : i.name}${i.qty > 1 ? ` \xD7${i.qty}` : ""}`;
+    const extras = [...i.attachments.map((a) => ix.attachment.has(a.name) ? L(a.name) : a.name), ...(i.tweaks ?? []).map((t) => TWEAK_LABEL[t.effect]), i.notes].filter(Boolean);
+    if (i.kind === "weapon") {
+      const s = ix.findSkill(st.skill);
+      const dmg = st.addsBrawn ? rules.char(c, "brawn") + st.damage : st.damage;
+      const p = s ? rules.skillPool(c, s) : null;
+      const parts = [s ? L(s.name, s.display) : st.skill, `Damage ${dmg}`, `Critical ${st.crit ?? "\u2014"}`, `Range [${st.range}]`, ...st.qualities, ...extras].filter(Boolean);
+      return `${nm} (${parts.join("; ")})${p ? ` ${dice(p.proficiency, p.ability)}` : ""}`;
+    }
+    if (i.kind === "armour") return `${nm} (+${st.soak} soak, +${st.defense} defence${extras.length ? `; ${extras.join("; ")}` : ""})`;
+    return extras.length ? `${nm} (${extras.join("; ")})` : nm;
+  };
+  lines.push(`**Equipment:** ${c.inventory.map(itemText).join(", ") || "None"}.`);
+  out.push(lines.join("\\\n"), "");
+  if (n.tactics) out.push("## Tactics", "", n.tactics, "");
+  for (const m of c.motivations) out.push(`- **${m.kind}:** ${m.name}${m.notes ? ` \u2014 ${m.notes}` : ""}`);
+  if (c.motivations.length) out.push("");
+  const sp = rules.species(c);
+  if (sp?.abilities && opt.talentText) out.push(`## Species abilities (${L(c.species)})`, "", opt.links ? sp.abilities : unlink2(sp.abilities), "");
+  const desc = c.description;
+  const looks = ["gender", "age", "height", "build", "hair", "eyes"].filter((k) => desc[k]).map((k) => `**${k[0].toUpperCase() + k.slice(1)}:** ${desc[k]}`);
+  if (looks.length || desc.features || desc.background) {
+    out.push("## Description", "");
+    if (looks.length) out.push(looks.join(" \xB7 "), "");
+    if (desc.features) out.push(desc.features, "");
+    if (desc.background) out.push(desc.background, "");
+  }
+  return out.join("\n");
+}
+
+// src/swa.ts
+function repairParens(s) {
+  let out = "", depth = 0, lastComma = -1;
+  for (const ch of s) {
+    if (ch === "(") {
+      if (depth > 0 && lastComma >= 0) {
+        out = `${out.slice(0, lastComma)})${out.slice(lastComma)}`;
+        depth--;
+      }
+      depth++;
+      lastComma = -1;
+    } else if (ch === ")") depth = Math.max(0, depth - 1);
+    else if (ch === "," && depth > 0) lastComma = out.length;
+    out += ch;
+  }
+  return depth > 0 ? out + ")".repeat(depth) : out;
+}
+var CAP = { brawn: "Brawn", agility: "Agility", intellect: "Intellect", cunning: "Cunning", willpower: "Willpower", presence: "Presence" };
+var swaText = (s) => s.replace(/(?::[a-z-]+:)+/g, (run) => `*${(run.match(/[a-z-]+/g) ?? []).map((w) => w.replace(/-/g, " ")).join(" ")}*`);
+var fromSwaSkill = (s) => s.replace(/^(.*?):\s*(.+)$/, "$1 ($2)");
+var toSwaSkill = (s) => s.replace(/^(.*?)\s*\((.+)\)$/, "$1: $2");
+function edits(a, b) {
+  const d = Array.from({ length: b.length + 1 }, (_, i) => i);
+  for (let i = 1; i <= a.length; i++) {
+    let prev = d[0];
+    d[0] = i;
+    for (let j = 1; j <= b.length; j++) {
+      const t = d[j];
+      d[j] = Math.min(d[j] + 1, d[j - 1] + 1, prev + (a[i - 1] === b[j - 1] ? 0 : 1));
+      prev = t;
+    }
+  }
+  return d[b.length];
+}
+var CHAR_WORD = /\s*\((Brawn|Agility|Intellect|Cunning|Willpower|Presence)\)$/i;
+var ALIAS2 = { negotiate: "Negotiation", "pilot: space": "Piloting: Space", "pilot: planetary": "Piloting: Planetary", surveillance: "Perception" };
+function findSwaSkill(ix, raw) {
+  const base = raw.replace(CHAR_WORD, "").trim();
+  const name = ALIAS2[base.toLowerCase()] ?? base;
+  const hit = ix.findSkill(fromSwaSkill(name));
+  if (hit) return hit;
+  const norm2 = (x) => x.toLowerCase().replace(/[^a-z]+/g, "");
+  const want = norm2(fromSwaSkill(name).replace(/^knowledge \((.*)\)$/i, "$1"));
+  let best = null;
+  for (const s of ix.c.skills) {
+    const dist = Math.min(edits(want, norm2(s.display)), edits(want, norm2(s.display.replace(/^knowledge \((.*)\)$/i, "$1"))));
+    if (dist <= 2 && (!best || dist < best.d)) best = { s, d: dist };
+  }
+  return best?.s;
+}
+function isSwaList(x) {
+  return Array.isArray(x) && x.length > 0 && x.every((a) => !!a && typeof a === "object" && "name" in a && "characteristics" in a);
+}
+function npcFromSwa(a, ix) {
+  const type = ADVERSARY_TYPES.find((t) => t.toLowerCase() === String(a.type).toLowerCase()) ?? "Rival";
+  const c = newNpc(a.name, type);
+  const n = c.npc;
+  const notes = [];
+  for (const k of CHARS) {
+    const v = a.characteristics?.[CAP[k]];
+    if (typeof v === "number") n.chars[k] = v;
+  }
+  const d = a.derived ?? {};
+  n.soak = d.soak ?? null;
+  n.wounds = d.wounds ?? null;
+  n.strain = type === "Nemesis" ? d.strain ?? null : null;
+  n.defMelee = d.defence?.[0] ?? null;
+  n.defRanged = d.defence?.[1] ?? null;
+  const skills = Array.isArray(a.skills) ? a.skills.map((s) => [s, 0]) : Object.entries(a.skills ?? {});
+  for (const [s, r] of skills) {
+    const sk = findSwaSkill(ix, s);
+    if (sk) n.skills[sk.name] = r;
+    else notes.push(`Skill "${s}" isn't in the vault.`);
+  }
+  for (const raw of a.talents ?? []) {
+    const t = typeof raw === "string" ? raw : raw.name;
+    const m = /^(.*?)\s+(\d+)$/.exec(t.trim());
+    const label = (m ? m[1] : t).trim();
+    const note = findTalent(ix, label);
+    const link = note ? void 0 : talentSection(ix, label);
+    n.talents.push({ name: note ?? label, ranks: m ? Number(m[2]) : 1, ...link ? { link } : {}, ...typeof raw === "string" ? {} : { text: swaText(raw.description ?? "") } });
+  }
+  for (const ab of a.abilities ?? []) n.abilities.push(typeof ab === "string" ? { name: ab, text: "" } : { name: ab.name, text: swaText(ab.description ?? "") });
+  for (const w of a.weapons ?? []) {
+    if (typeof w === "string") {
+      c.inventory.push(itemFromText(w, ix));
+      continue;
+    }
+    const vault = ix.c.weapons.find((x) => x.name.toLowerCase() === w.name.toLowerCase());
+    if (vault) {
+      c.inventory.push({ kind: "weapon", name: vault.name, qty: 1, equipped: true, attachments: [], notes: w.notes ?? "" });
+      continue;
+    }
+    c.inventory.push({
+      kind: "weapon",
+      custom: true,
+      name: w.name,
+      qty: 1,
+      equipped: true,
+      attachments: [],
+      notes: w.notes ? swaText(w.notes) : "",
+      stats: {
+        skill: w.skill ? fromSwaSkill(w.skill) : "",
+        damage: w["plus-damage"] ?? w.damage ?? 0,
+        addsBrawn: w["plus-damage"] != null,
+        crit: w.critical,
+        range: w.range ?? "Engaged",
+        special: (w.qualities ?? []).join(", "),
+        encumbrance: 0,
+        hardPoints: 0
+      }
+    });
+  }
+  for (const g of splitTop(repairParens(swaText(a.gear ?? "")))) c.inventory.push(itemFromText(g, ix));
+  const tags = (a.tags ?? []).filter((t) => !t.startsWith("source:"));
+  const species = tags.find((t) => t.startsWith("species:"))?.slice(8);
+  if (species && ix.species.has(species)) c.species = species;
+  n.tactics = [a.description, a.notes].filter(Boolean).map((s) => swaText(s)).join("\n\n");
+  n.template = `Star Wars Adversaries: ${a.name}`;
+  return { character: c, notes };
+}
+function npcToSwa(c, rules) {
+  if (!isNpc(c)) throw new Error(`${c.name} isn't an NPC.`);
+  const n = c.npc, ix = rules.ix, d = rules.derived(c);
+  const disp = (s) => toSwaSkill(ix.findSkill(s)?.display ?? s);
+  const weapons = c.inventory.filter((i) => i.kind === "weapon").map((i) => {
+    const st = itemStats(i, ix);
+    const w = { name: i.name, skill: toSwaSkill(ix.findSkill(st.skill)?.display ?? st.skill), range: st.range, qualities: st.qualities };
+    if (st.addsBrawn) w["plus-damage"] = st.damage;
+    else w.damage = st.damage;
+    if (st.crit != null) w.critical = st.crit;
+    if (i.notes) w.notes = i.notes;
+    return w;
+  });
+  const gear = c.inventory.filter((i) => i.kind !== "weapon").map((i) => {
+    if (i.kind !== "armour") return i.qty > 1 ? `${i.name} \xD7${i.qty}` : i.name;
+    const st = itemStats(i, ix);
+    const parts = [st.soak ? `+${st.soak} Soak` : "", st.defense ? `+${st.defense} Defence` : ""].filter(Boolean);
+    return parts.length ? `${i.name} (${parts.join(", ")})` : i.name;
+  });
+  const out = {
+    name: c.name,
+    type: n.type,
+    characteristics: Object.fromEntries(CHARS.map((k) => [CAP[k], rules.char(c, k)])),
+    derived: { soak: d.soak, wounds: d.wounds, ...n.type === "Nemesis" ? { strain: d.strain } : {}, defence: [d.defMelee, d.defRanged] },
+    skills: n.type === "Minion" ? Object.keys(n.skills).map(disp) : Object.fromEntries(Object.entries(n.skills).map(([s, r]) => [disp(s), r])),
+    talents: n.talents.map((t) => t.text && !ix.talent.has(t.name) ? { name: t.name, description: t.text } : `${ix.talent.get(t.name)?.display ?? t.name.replace(/ talent$/, "")}${t.ranks > 1 || ix.talent.get(t.name)?.ranked ? ` ${t.ranks}` : ""}`),
+    abilities: n.abilities.map((a) => a.text ? { name: a.name, description: a.text } : a.name),
+    weapons,
+    gear: gear.join(", "),
+    tags: ["source:SWRPG Character Builder", ...c.species ? [`species:${c.species}`] : []]
+  };
+  if (n.tactics) out.notes = n.tactics;
+  return out;
+}
+
 // src/store.ts
 var SHEET_START = "```swrpg-edit\nswrpg-sheet:start \u2014 generated by SWRPG Character Builder. Edits between this bar and the end marker are overwritten.\n```";
 var SHEET_END = "```swrpg-end\nswrpg-sheet:end \u2014 your own notes can go below this line.\n```";
@@ -7302,7 +7778,8 @@ ${json}
 var DATA_RE = /```swrpg-data\n([\s\S]*?)\n```\n?|%%\s*swrpg-character\s*\n```json\n([\s\S]*?)\n```\s*\n%%\n?/;
 var SHEET_RE = /(?:```swrpg-edit\nswrpg-sheet:start[^\n]*\n```|<!-- swrpg-sheet:start[^>]*-->|%% swrpg-sheet:start[^\n]*%%)\n([\s\S]*?)(?:```swrpg-end\n[^\n]*\n```|<!-- swrpg-sheet:end -->|%% swrpg-sheet:end %%)\n?/;
 var FM_RE2 = /^---\r?\n([\s\S]*?)\r?\n---\r?\n?/;
-var MANAGED = /* @__PURE__ */ new Set(["swrpg-character", "player", "species", "career", "specializations", "tags"]);
+var MANAGED = /* @__PURE__ */ new Set(["swrpg-character", "swrpg-npc", "player", "species", "career", "specializations", "tags"]);
+var MANAGED_NPC = /* @__PURE__ */ new Set([...MANAGED, ...NPC_MANAGED]);
 function isCharacterNote(text) {
   return DATA_RE.test(text);
 }
@@ -7329,7 +7806,7 @@ function sheetEdited(text) {
   if (!c?.sheetHash || !m) return false;
   return hashText(m[1].trim()) !== c.sheetHash;
 }
-function userFrontmatter(previous) {
+function userFrontmatter(previous, managed = MANAGED) {
   const m = FM_RE2.exec(previous);
   if (!m) return [];
   const entries = [];
@@ -7337,10 +7814,11 @@ function userFrontmatter(previous) {
     if (/^[^\s#-][^:]*:/.test(line)) entries.push([line]);
     else if (entries.length) entries[entries.length - 1].push(line);
   }
-  return entries.filter((e) => !MANAGED.has(e[0].split(":")[0].trim())).map((e) => e.join("\n"));
+  return entries.filter((e) => !managed.has(e[0].split(":")[0].trim())).map((e) => e.join("\n"));
 }
-function frontmatter(c, keep) {
+function frontmatter(c, keep, npcLines) {
   const q = (s) => JSON.stringify(s);
+  if (isNpc(c)) return ["---", "swrpg-character: true", "swrpg-npc: true", ...npcLines, "tags:", "  - swrpg/npc", ...keep, "---", ""].join("\n");
   return [
     "---",
     `swrpg-character: true`,
@@ -7356,7 +7834,7 @@ function frontmatter(c, keep) {
     ""
   ].join("\n");
 }
-function writeCharacter(c, sheet, previous = "") {
+function writeCharacter(c, sheet, previous = "", npcLines = []) {
   const inner = `
 ${sheet.trim()}
 `;
@@ -7366,11 +7844,11 @@ ${sheet.trim()}
 ${inner}
 ${SHEET_END}
 `;
-  if (!previous || !isCharacterNote(previous)) return `${frontmatter(c, [])}${block}
+  if (!previous || !isCharacterNote(previous)) return `${frontmatter(c, [], npcLines)}${block}
 ${data}`;
   let rest = previous.replace(FM_RE2, "").replace(DATA_RE, "");
   rest = SHEET_RE.test(rest) ? rest.replace(SHEET_RE, () => block) : block + rest;
-  return `${frontmatter(c, userFrontmatter(previous))}${rest.trimEnd()}
+  return `${frontmatter(c, userFrontmatter(previous, isNpc(c) ? MANAGED_NPC : MANAGED), npcLines)}${rest.trimEnd()}
 
 ${data}`;
 }
@@ -7387,7 +7865,8 @@ var TABS = [
   ["story", "Story"],
   ["xp", "XP"]
 ];
-var CHAR_NAME2 = { brawn: "Brawn", agility: "Agility", intellect: "Intellect", cunning: "Cunning", willpower: "Willpower", presence: "Presence" };
+var NPC_TABS = [["profile", "Profile"], ["npcskills", "Skills"], ["npctalents", "Talents & abilities"], ["gear", "Gear"], ["npcnotes", "Tactics & notes"]];
+var CHAR_NAME3 = { brawn: "Brawn", agility: "Agility", intellect: "Intellect", cunning: "Cunning", willpower: "Willpower", presence: "Presence" };
 var Picker = class extends import_obsidian.FuzzySuggestModal {
   constructor(view, items, label, chosen, placeholder) {
     super(view.app);
@@ -7597,6 +8076,9 @@ var CharacterView = class extends import_obsidian.ItemView {
     this.button(actions, "Open sheet", () => {
       if (this.file) void this.app.workspace.getLeaf("split").openFile(this.file);
     });
+    const npc = isNpc(c);
+    if (npc && !NPC_TABS.some(([id]) => id === this.tab)) this.tab = "profile";
+    if (!npc && !TABS.some(([id]) => id === this.tab)) this.tab = "basics";
     this.button(actions, "Export JSON", () => {
       if (this.file) void this.plugin.exportFile(this.file);
     });
@@ -7612,7 +8094,10 @@ var CharacterView = class extends import_obsidian.ItemView {
         this.render();
       };
     }
-    this.button(actions, "Export OggDude XML", () => {
+    if (npc) this.button(actions, "Export Star Wars Adversaries JSON", () => {
+      if (this.file) void this.plugin.exportSwa(this.file);
+    });
+    else this.button(actions, "Export OggDude XML", () => {
       if (this.file) void this.plugin.exportOggDude(this.file);
     });
     const strip = root.createDiv({ cls: "swrpg-strip" });
@@ -7621,11 +8106,14 @@ var CharacterView = class extends import_obsidian.ItemView {
       s.createDiv({ text: String(value), cls: "swrpg-stat-value" });
       s.createDiv({ text: label, cls: "swrpg-stat-label" });
     };
-    stat("XP unspent", xp.available, xp.available < 0 ? "is-bad" : "is-xp");
-    stat("XP earned", xp.total);
+    if (npc) stat("Type", c.npc.type, "is-xp");
+    else {
+      stat("XP unspent", xp.available, xp.available < 0 ? "is-bad" : "is-xp");
+      stat("XP earned", xp.total);
+    }
     for (const k of CHARS) stat(CHAR_ABBR[k], r.char(c, k));
-    stat("Wounds", d.wounds);
-    stat("Strain", d.strain);
+    stat(npc && c.npc.type === "Minion" ? "Wounds each" : "Wounds", d.wounds);
+    if (!npc || c.npc.type === "Nemesis") stat("Strain", d.strain);
     stat("Soak", d.soak);
     stat("Def M/R", `${d.defMelee}/${d.defRanged}`);
     stat("Enc", `${d.encumbrance}/${d.encThreshold}`, d.encumbrance > d.encThreshold ? "is-bad" : "");
@@ -7639,7 +8127,7 @@ var CharacterView = class extends import_obsidian.ItemView {
       for (const w of warns) ul.createEl("li", { text: w });
     }
     const tabs = root.createDiv({ cls: "swrpg-tabs" });
-    for (const [id, label] of TABS) {
+    for (const [id, label] of npc ? NPC_TABS : TABS) {
       const t = tabs.createEl("button", { text: label, cls: id === this.tab ? "is-active" : "" });
       t.onclick = () => {
         this.tab = id;
@@ -7669,8 +8157,207 @@ var CharacterView = class extends import_obsidian.ItemView {
       case "xp":
         this.xpTab(body, c, r);
         break;
+      case "profile":
+        this.npcProfile(body, c, c.npc, r);
+        break;
+      case "npcskills":
+        this.npcSkills(body, c, c.npc, r);
+        break;
+      case "npctalents":
+        this.npcTalents(body, c, c.npc, r);
+        break;
+      case "npcnotes":
+        this.npcNotes(body, c, c.npc);
+        break;
     }
     root.scrollTop = scroll;
+  }
+  // ---------- NPCs ----------
+  /** A number input where blank means "work it out". */
+  override(parent, label, value, auto, set2) {
+    const f = this.field(parent, label);
+    const i = f.createEl("input", { type: "number", cls: "swrpg-num" });
+    i.value = value == null ? "" : String(value);
+    i.placeholder = `${auto} (auto)`;
+    i.onchange = () => {
+      set2(i.value.trim() === "" ? null : Number(i.value));
+      this.changed();
+    };
+    f.createSpan({ cls: "swrpg-muted", text: value == null ? " worked out" : ` set (auto would be ${auto})` });
+  }
+  npcProfile(el, c, n, r) {
+    const ix = r.ix;
+    const top = el.createDiv({ cls: "swrpg-grid2" });
+    const tf = this.field(top, "Adversary type").createEl("select");
+    for (const t of ADVERSARY_TYPES) tf.createEl("option", { text: t, value: t });
+    tf.value = n.type;
+    tf.onchange = () => {
+      n.type = tf.value;
+      this.changed();
+    };
+    if (n.type === "Minion") this.stepper(this.field(top, "Minions in the group"), n.groupSize, (v) => n.groupSize = v, 1, 20);
+    el.createDiv({ cls: "swrpg-muted", text: n.type === "Minion" ? "Minions: no strain (strain damage becomes wounds), no individual skill ranks \u2014 a group's skill rank is one less than its size, and Critical Injuries defeat a minion outright." : n.type === "Rival" ? "Rivals: no strain threshold (strain damage becomes wounds), and they're defeated at their wound threshold or by any Critical Injury the GM chooses." : "Nemeses: full characters, with a strain threshold and Critical Injuries like a player character's." });
+    const sf = this.field(el, "Species (optional)");
+    const row = sf.createDiv({ cls: "swrpg-row" });
+    const sp = r.species(c);
+    if (sp) this.link(row, sp.name);
+    else row.createSpan({ text: c.species || "None", cls: "swrpg-muted" });
+    this.button(row, sp ? "Change" : "Choose species", () => this.pick(
+      ix.c.species.filter((s) => this.plugin.opts.homebrew || !s.homebrew),
+      (s) => `${s.name} \u2014 ${CHARS.map((k) => s.chars[k]).join("/")} \xB7 WT ${s.wound} \xB7 ST ${s.strain}`,
+      (s) => {
+        c.species = s.name;
+      },
+      "Species\u2026"
+    ));
+    if (sp) {
+      this.button(row, "Use species characteristics", () => {
+        for (const k of CHARS) n.chars[k] = sp.chars[k];
+        this.changed();
+      });
+      if (sp.abilities) this.button(row, "Add species abilities", () => {
+        for (const para of sp.abilities.split(/\n+/).map((x) => x.replace(/^[-*]\s*/, "").trim()).filter(Boolean)) {
+          const m = /^\*\*([^*]+?):?\*\*:?\s*(.*)$/.exec(para);
+          n.abilities.push(m ? { name: m[1].replace(/:$/, ""), text: m[2] } : { name: para.slice(0, 40), text: para });
+        }
+        this.changed();
+      });
+    }
+    if (c.speciesNotes) el.createDiv({ cls: "swrpg-warnings", text: c.speciesNotes });
+    el.createEl("h3", { text: "Characteristics" });
+    const chars = el.createDiv({ cls: "swrpg-chars" });
+    for (const k of CHARS) {
+      const box = chars.createDiv({ cls: "swrpg-char" });
+      this.link(box, CHAR_NAME3[k]);
+      this.stepper(box, n.chars[k], (v) => n.chars[k] = v, 1, 7);
+    }
+    el.createEl("h3", { text: "Stat block" });
+    el.createDiv({ cls: "swrpg-muted", text: "Leave a box blank to work it out from characteristics, armour and talents (player-character formulas; minions: Brawn + 3 wounds each). Published adversaries often differ, so type the number to fix it." });
+    const auto = r.derived({ ...c, npc: { ...n, soak: null, wounds: null, strain: null, defMelee: null, defRanged: null } });
+    const g = el.createDiv({ cls: "swrpg-grid3" });
+    this.override(g, "Soak", n.soak, auto.soak, (v) => n.soak = v);
+    this.override(g, n.type === "Minion" ? "Wounds (each)" : "Wound threshold", n.wounds, auto.wounds, (v) => n.wounds = v);
+    if (n.type === "Nemesis") this.override(g, "Strain threshold", n.strain, auto.strain, (v) => n.strain = v);
+    this.override(g, "Melee defence", n.defMelee, auto.defMelee, (v) => n.defMelee = v);
+    this.override(g, "Ranged defence", n.defRanged, auto.defRanged, (v) => n.defRanged = v);
+    this.num(this.field(g, "Force rating"), c.forceRatingBase, (v) => c.forceRatingBase = v);
+    if (n.template) el.createDiv({ cls: "swrpg-muted", text: `Copied from ${n.template}.` });
+  }
+  npcSkills(el, c, n, r) {
+    const minion = n.type === "Minion";
+    el.createDiv({ cls: "swrpg-muted", text: minion ? `Tick the group's skills. A group of ${n.groupSize} rolls them at rank ${Math.min(5, n.groupSize - 1)}.` : "Set ranks directly \u2014 adversaries don't pay XP." });
+    const t = el.createEl("table", { cls: "swrpg-skills" });
+    const cg = t.createEl("colgroup");
+    for (const w of ["auto", "4em", "9em", "8em"]) cg.createEl("col").style.width = w;
+    for (const type of ["General", "Combat", "Knowledge"]) {
+      const gr = t.createEl("tr", { cls: "swrpg-skill-group" });
+      gr.createEl("th", { text: `${type} skills`, attr: { colspan: "4" } });
+      for (const s of r.ix.c.skills.filter((x) => x.type === type)) {
+        const tr = t.createEl("tr");
+        const has = s.name in n.skills;
+        const nm = tr.createEl("td");
+        this.link(nm, s.name, s.display);
+        tr.createEl("td", { text: CHAR_ABBR[s.char] }).addClass("swrpg-muted");
+        const rk = tr.createEl("td");
+        if (minion) {
+          const cb = rk.createEl("input", { type: "checkbox" });
+          cb.checked = has;
+          cb.onchange = () => {
+            if (cb.checked) n.skills[s.name] = 0;
+            else delete n.skills[s.name];
+            this.changed();
+          };
+        } else this.stepper(rk, n.skills[s.name] ?? 0, (v) => {
+          if (v > 0) n.skills[s.name] = v;
+          else delete n.skills[s.name];
+        }, 0, 5);
+        const p = r.skillPool(c, s);
+        tr.createEl("td", { text: has || !minion ? dice(p.proficiency, p.ability) : "" });
+      }
+    }
+  }
+  npcTalents(el, c, n, r) {
+    const ix = r.ix;
+    const top = el.createDiv({ cls: "swrpg-row" });
+    top.createEl("strong", { text: "Talents" });
+    this.button(top, "Add talent\u2026", () => this.pick(
+      ix.c.talents.filter((t) => this.plugin.opts.homebrew || !t.homebrew),
+      (t) => `${t.display}${t.ranked ? " (ranked)" : ""}${t.activation ? ` \u2014 ${t.activation}` : ""}`,
+      (t) => {
+        const cur = n.talents.find((x) => x.name === t.name);
+        if (cur) cur.ranks++;
+        else n.talents.push({ name: t.name, ranks: 1 });
+      },
+      "Talent\u2026"
+    ));
+    this.button(top, "Custom talent", () => {
+      n.talents.push({ name: "New talent", ranks: 1, text: "" });
+      this.changed();
+    });
+    if (!n.talents.some((t) => t.name === "Adversary talent") && n.type !== "Minion")
+      this.button(top, "Add Adversary", () => {
+        n.talents.push({ name: "Adversary talent", ranks: 1 });
+        this.changed();
+      });
+    for (const t of n.talents) {
+      const tal = ix.talent.get(t.name);
+      const card = el.createDiv({ cls: "swrpg-card" });
+      const row = card.createDiv({ cls: "swrpg-row" });
+      if (tal) this.link(row, tal.name, tal.display);
+      else this.text(row, t.name, (v) => t.name = v, "Talent name");
+      this.stepper(row, t.ranks, (v) => t.ranks = v, 1, 10);
+      this.button(row, "\u2715", () => {
+        n.talents.splice(n.talents.indexOf(t), 1);
+        this.changed();
+      });
+      this.text(card, t.text ?? "", (v) => t.text = v || void 0, tal ? "Stat-block wording (blank = first sentence of the talent's rules)" : "What it does").addClass("swrpg-grow");
+    }
+    const ab = el.createDiv({ cls: "swrpg-row" });
+    ab.createEl("strong", { text: "Abilities" });
+    this.button(ab, "Add ability", () => {
+      n.abilities.push({ name: "", text: "" });
+      this.changed();
+    });
+    for (const [label, a] of [["Silhouette 0", { name: "Silhouette 0", text: "" }], ["Droid", { name: "Droid", text: "does not need to breathe, eat, or drink and can survive in vacuum and underwater; immune to poisons and toxins" }]])
+      if (!n.abilities.some((x) => x.name === a.name)) this.button(ab, `+ ${label}`, () => {
+        n.abilities.push({ ...a });
+        this.changed();
+      });
+    for (const a of n.abilities) {
+      const card = el.createDiv({ cls: "swrpg-card" });
+      const row = card.createDiv({ cls: "swrpg-row" });
+      this.text(row, a.name, (v) => a.name = v, "Ability name");
+      this.button(row, "\u2715", () => {
+        n.abilities.splice(n.abilities.indexOf(a), 1);
+        this.changed();
+      });
+      this.text(card, a.text, (v) => a.text = v, "What it does", true);
+    }
+  }
+  npcNotes(el, c, n) {
+    this.text(this.field(el, "Tactics & GM notes"), n.tactics, (v) => n.tactics = v, "How they fight, what they want, when they flee\u2026", true);
+    const mot = el.createDiv({ cls: "swrpg-card" });
+    const mo = mot.createDiv({ cls: "swrpg-row" });
+    mo.createEl("strong", { text: "Motivations" });
+    this.button(mo, "Add", () => {
+      c.motivations.push({ kind: "Motivation", name: "", notes: "" });
+      this.changed();
+    });
+    for (const m of c.motivations) {
+      const row = mot.createDiv({ cls: "swrpg-row" });
+      this.text(row, m.kind, (v) => m.kind = v, "Ambition / Cause / Belief\u2026");
+      this.text(row, m.name, (v) => m.name = v, "Specific");
+      this.text(row, m.notes, (v) => m.notes = v, "Notes").addClass("swrpg-grow");
+      this.button(row, "\u2715", () => {
+        c.motivations.splice(c.motivations.indexOf(m), 1);
+        this.changed();
+      });
+    }
+    const d = el.createDiv({ cls: "swrpg-grid3" });
+    for (const k of ["gender", "age", "height", "build", "hair", "eyes"])
+      this.text(this.field(d, k[0].toUpperCase() + k.slice(1)), c.description[k], (v) => c.description[k] = v);
+    this.text(this.field(el, "Appearance"), c.description.features, (v) => c.description.features = v, "", true);
+    this.text(this.field(el, "Background"), c.description.background, (v) => c.description.background = v, "", true);
   }
   basics(el, c, r) {
     const ix = r.ix;
@@ -7777,7 +8464,7 @@ var CharacterView = class extends import_obsidian.ItemView {
     for (const k of CHARS) {
       const box = cg.createDiv({ cls: "swrpg-char" });
       box.createDiv({ text: String(r.char(c, k)), cls: "swrpg-char-value" });
-      box.createDiv({ text: CHAR_NAME2[k], cls: "swrpg-char-label" });
+      box.createDiv({ text: CHAR_NAME3[k], cls: "swrpg-char-label" });
       const base = r.baseChar(c, k), buys = c.charBuys[k] ?? 0;
       const s = this.stepper(box, buys, (v) => c.charBuys[k] = v, 0, c.creationDone ? buys : CREATION_CHAR_CAP - base);
       s.title = "Ranks bought with XP at creation";
@@ -7910,7 +8597,7 @@ var CharacterView = class extends import_obsidian.ItemView {
         if (owned && cell2.talent === "Dedication talent") {
           const s = box.createEl("select");
           s.createEl("option", { text: "choose\u2026", value: "" });
-          for (const k of CHARS) s.createEl("option", { text: CHAR_NAME2[k], value: k });
+          for (const k of CHARS) s.createEl("option", { text: CHAR_NAME3[k], value: k });
           s.value = e.choices?.[i] ?? "";
           s.onclick = (ev) => ev.stopPropagation();
           s.onchange = () => {
@@ -9142,6 +9829,8 @@ function mergePacks(base, packs) {
 var DEFAULTS = {
   folders: { ...DEFAULT_FOLDERS },
   charactersFolder: "Characters",
+  npcFolder: "Characters/NPCs",
+  adversaryFolder: "Adversaries & Creatures",
   links: true,
   talentText: true,
   homebrew: false,
@@ -9154,6 +9843,7 @@ var DEFAULTS = {
   exportToVault: false
 };
 var PACK = "compendium.json";
+var SWA_NOTE = "Star Wars Adversaries";
 var SwrpgPlugin = class extends import_obsidian2.Plugin {
   opts;
   compendium = null;
@@ -9169,8 +9859,23 @@ var SwrpgPlugin = class extends import_obsidian2.Plugin {
     this.registerView(VIEW_TYPE, (leaf) => new CharacterView(leaf, this));
     this.registerHoverLinkSource(VIEW_TYPE, { display: "SWRPG Character Builder", defaultMod: false });
     this.addSettingTab(new SwrpgSettingTab(this.app, this));
-    this.addRibbonIcon("user-round-plus", "SWRPG: open character builder", () => this.openForActiveOrNew());
-    this.addCommand({ id: "new-character", name: "New character", callback: () => this.newCharacterPrompt() });
+    this.addRibbonIcon("user-round-plus", "SWRPG: character builder", (evt) => void this.ribbonMenu(evt));
+    this.addCommand({ id: "new-character", name: "New player character", callback: () => this.newCharacterPrompt() });
+    this.addCommand({ id: "new-npc", name: "New NPC (adversary)", callback: () => this.newNpcPrompt() });
+    this.addCommand({ id: "new-npc-from-template", name: "New NPC from an adversary stat block\u2026", callback: () => void this.npcFromTemplatePrompt() });
+    this.addCommand({
+      id: "npc-from-character",
+      name: "Make an NPC copy of this character",
+      checkCallback: (checking) => {
+        const f = this.app.workspace.getActiveFile();
+        const view = this.app.workspace.getActiveViewOfType(CharacterView);
+        const file = view?.file ?? f;
+        if (!file || file.extension !== "md") return false;
+        if (!checking) void this.npcFromCharacterFile(file);
+        return true;
+      }
+    });
+    this.addCommand({ id: "export-npcs-swa", name: "Export all NPCs (Star Wars Adversaries JSON)", callback: () => void this.exportAllSwa() });
     this.addCommand({
       id: "edit-character",
       name: "Edit current character in builder",
@@ -9237,6 +9942,14 @@ var SwrpgPlugin = class extends import_obsidian2.Plugin {
     this.registerEvent(this.app.vault.on("create", (f) => stale(f.path)));
     this.registerEvent(this.app.vault.on("delete", (f) => stale(f.path)));
     this.app.workspace.onLayoutReady(() => void this.migrateDatasets());
+    this.registerMarkdownCodeBlockProcessor("swrpg-adversaries", (src, el) => {
+      try {
+        const list = JSON.parse(src);
+        el.createDiv({ cls: "swrpg-editbar", text: `Star Wars Adversaries library: ${list.length} adversaries, offered by \u201CNew NPC from an adversary stat block\u201D. Delete this note to remove it.` });
+      } catch {
+        el.createDiv({ text: "Star Wars Adversaries library (unreadable)" });
+      }
+    });
     this.registerMarkdownCodeBlockProcessor("swrpg-dataset", (src, el) => {
       try {
         const p = JSON.parse(src);
@@ -9309,9 +10022,9 @@ var SwrpgPlugin = class extends import_obsidian2.Plugin {
       if (!await this.conflictAsk) return false;
     }
     const rules = await this.rules();
-    const sheet = renderSheet(c, rules, { links: this.linksOn(), talentText: this.opts.talentText });
+    const { sheet, npcLines } = this.sheetFor(c, rules);
     let written = "";
-    await this.app.vault.process(file, (prev) => written = writeCharacter(c, sheet, prev));
+    await this.app.vault.process(file, (prev) => written = writeCharacter(c, sheet, prev, npcLines));
     this.lastWritten.set(file.path, written);
     return true;
   }
@@ -9325,14 +10038,18 @@ var SwrpgPlugin = class extends import_obsidian2.Plugin {
     }
     return (0, import_obsidian2.normalizePath)(`${dir}${base} rev ${Date.now()}.md`);
   }
+  sheetFor(c, rules) {
+    const opt = { links: this.linksOn(), talentText: this.opts.talentText };
+    return isNpc(c) ? { sheet: renderNpcSheet(c, rules, opt), npcLines: npcFrontmatter(c, rules) } : { sheet: renderSheet(c, rules, opt), npcLines: [] };
+  }
   async createCharacterFile(c) {
-    const folder = (0, import_obsidian2.normalizePath)(this.opts.charactersFolder);
+    const folder = (0, import_obsidian2.normalizePath)(isNpc(c) ? this.opts.npcFolder || "Characters/NPCs" : this.opts.charactersFolder);
     if (!this.app.vault.getAbstractFileByPath(folder)) await this.app.vault.createFolder(folder);
     let path = (0, import_obsidian2.normalizePath)(`${folder}/${c.name.replace(/[\\/:*?"<>|#^[\]]/g, "")}.md`);
     for (let n = 2; this.app.vault.getAbstractFileByPath(path); n++) path = (0, import_obsidian2.normalizePath)(`${folder}/${c.name} ${n}.md`);
     const rules = await this.rules();
-    const sheet = renderSheet(c, rules, { links: this.linksOn(), talentText: this.opts.talentText });
-    return this.app.vault.create(path, writeCharacter(c, sheet));
+    const { sheet, npcLines } = this.sheetFor(c, rules);
+    return this.app.vault.create(path, writeCharacter(c, sheet, "", npcLines));
   }
   async openView(file) {
     const existing = this.app.workspace.getLeavesOfType(VIEW_TYPE).find((l) => l.view.file?.path === file.path);
@@ -9350,6 +10067,146 @@ var SwrpgPlugin = class extends import_obsidian2.Plugin {
     if (f && f.extension === "md" && isCharacterNote(await this.app.vault.cachedRead(f))) return this.openView(f);
     this.newCharacterPrompt();
   }
+  async ribbonMenu(evt) {
+    const m = new import_obsidian2.Menu();
+    const f = this.app.workspace.getActiveFile();
+    if (f && f.extension === "md" && isCharacterNote(await this.app.vault.cachedRead(f)))
+      m.addItem((i) => i.setTitle(`Edit \u201C${f.basename}\u201D in the builder`).setIcon("swords").onClick(() => void this.openView(f)));
+    m.addItem((i) => i.setTitle("New player character").setIcon("user-round-plus").onClick(() => this.newCharacterPrompt()));
+    m.addItem((i) => i.setTitle("New NPC (adversary)").setIcon("skull").onClick(() => this.newNpcPrompt()));
+    m.addItem((i) => i.setTitle("New NPC from an adversary stat block\u2026").setIcon("copy").onClick(() => void this.npcFromTemplatePrompt()));
+    m.addSeparator();
+    m.addItem((i) => i.setTitle("Import character or NPCs\u2026").setIcon("import").onClick(() => this.importPrompt()));
+    m.showAtMouseEvent(evt);
+  }
+  newNpcPrompt() {
+    new NewNpcModal(this.app, async (name, type) => {
+      const file = await this.createCharacterFile(newNpc(name || "New NPC", type));
+      await this.openView(file);
+    }).open();
+  }
+  /** Vault adversary notes (by their adversary_type property) plus any imported Star Wars Adversaries library. */
+  async templates() {
+    const out = [];
+    const folder = (0, import_obsidian2.normalizePath)(this.opts.adversaryFolder) + "/";
+    for (const f of this.app.vault.getMarkdownFiles()) {
+      if (!f.path.startsWith(folder)) continue;
+      const fm = this.app.metadataCache.getFileCache(f)?.frontmatter;
+      if (!fm?.adversary_type) continue;
+      out.push({ label: `${f.basename} \u2014 ${String(fm.adversary_type)} \xB7 vault`, note: { name: f.basename, path: f.path, fm, body: "" } });
+    }
+    for (const a of await this.loadSwaLibrary()) {
+      const book = (a.tags ?? []).find((t) => t.startsWith("book:"))?.slice(5);
+      const src = (a.tags ?? []).find((t) => t.startsWith("source:"))?.slice(7);
+      out.push({ label: `${a.name} \u2014 ${a.type} \xB7 Star Wars Adversaries${book ? ` (${book})` : ""}${src && src !== "Official" ? ` \xB7 ${src}` : ""}`, swa: a });
+    }
+    return out.sort((a, b) => a.label.localeCompare(b.label));
+  }
+  async npcFromTemplatePrompt() {
+    const list = await this.templates();
+    if (!list.length) {
+      new import_obsidian2.Notice(`No adversary notes found in \u201C${this.opts.adversaryFolder}\u201D, and no Star Wars Adversaries file imported.`);
+      return;
+    }
+    new TemplatePicker(this.app, list, async (t) => {
+      const rules = await this.rules();
+      let c, notes = [];
+      if (t.note) {
+        const f = this.app.vault.getFileByPath(t.note.path);
+        const body = f ? (await this.app.vault.cachedRead(f)).replace(/^---\n[\s\S]*?\n---\n/, "") : "";
+        c = npcFromAdversary({ ...t.note, body }, rules.ix);
+      } else ({ character: c, notes } = npcFromSwa(t.swa, rules.ix));
+      const file = await this.createCharacterFile(c);
+      await this.openView(file);
+      if (notes.length) new import_obsidian2.Notice(`Copied ${c.name}. Not matched:
+\u2022 ${notes.join("\n\u2022 ")}`, 1e4);
+    }).open();
+  }
+  async npcFromCharacterFile(file) {
+    const pc = readCharacter(await this.app.vault.read(file));
+    if (!pc) {
+      new import_obsidian2.Notice("That note isn't a builder character.");
+      return;
+    }
+    if (isNpc(pc)) {
+      new import_obsidian2.Notice(`${pc.name} is already an NPC.`);
+      return;
+    }
+    const c = npcFromCharacter(pc, await this.rules());
+    const out = await this.createCharacterFile(c);
+    await this.openView(out);
+    new import_obsidian2.Notice(`Made \u201C${out.basename}\u201D, a nemesis with ${pc.name}'s numbers. Change its type on the Profile tab.`);
+  }
+  async loadSwaLibrary() {
+    const f = this.app.vault.getFileByPath(this.datasetPath(SWA_NOTE));
+    if (!f) return [];
+    const m = /```swrpg-adversaries\n([\s\S]*?)\n```/.exec(await this.app.vault.cachedRead(f));
+    try {
+      return m ? JSON.parse(m[1]) : [];
+    } catch {
+      return [];
+    }
+  }
+  /** A Star Wars Adversaries file: a handful become NPC notes; a big one (their whole database) becomes the template library. */
+  async importSwa(list) {
+    if (list.length > 12) {
+      const folder = (0, import_obsidian2.normalizePath)(this.opts.datasetFolder);
+      if (!this.app.vault.getFolderByPath(folder)) await this.app.vault.createFolder(folder);
+      const text = `---
+tags:
+  - swrpg/dataset
+---
+Adversaries imported from a Star Wars Adversaries (swa.stoogoff.com) file, for **New NPC from an adversary stat block**.
+
+\`\`\`swrpg-adversaries
+${JSON.stringify(list)}
+\`\`\`
+`;
+      const path = this.datasetPath(SWA_NOTE);
+      const existing = this.app.vault.getFileByPath(path);
+      if (existing) await this.app.vault.process(existing, () => text);
+      else await this.app.vault.create(path, text);
+      new import_obsidian2.Notice(`Saved ${list.length} adversaries as NPC templates (${path}). Use \u201CNew NPC from an adversary stat block\u201D to copy one.`, 8e3);
+      return;
+    }
+    const rules = await this.rules();
+    let last = null;
+    const notes = [];
+    for (const a of list) {
+      const r = npcFromSwa(a, rules.ix);
+      last = await this.createCharacterFile(r.character);
+      notes.push(...r.notes.map((x) => `${a.name}: ${x}`));
+    }
+    if (last) await this.openView(last);
+    new import_obsidian2.Notice(`Imported ${list.length} NPC${list.length > 1 ? "s" : ""} into ${this.opts.npcFolder}.${notes.length ? `
+
+Not matched:
+\u2022 ${notes.join("\n\u2022 ")}` : ""}`, notes.length ? 12e3 : 5e3);
+  }
+  async exportSwa(file) {
+    const c = readCharacter(await this.app.vault.read(file));
+    if (!c || !isNpc(c)) {
+      new import_obsidian2.Notice("That note isn't a builder NPC.");
+      return;
+    }
+    await this.saveExport(`${c.name}.swa.json`, JSON.stringify([npcToSwa(c, await this.rules())], null, 1), "application/json");
+  }
+  async exportAllSwa() {
+    const rules = await this.rules();
+    const out = [];
+    for (const f of this.app.vault.getMarkdownFiles()) {
+      const text = await this.app.vault.cachedRead(f);
+      if (!isCharacterNote(text)) continue;
+      const c = readCharacter(text);
+      if (c && isNpc(c)) out.push(npcToSwa(c, rules));
+    }
+    if (!out.length) {
+      new import_obsidian2.Notice("No builder NPCs in this vault yet.");
+      return;
+    }
+    await this.saveExport("swrpg-npcs.swa.json", JSON.stringify(out, null, 1), "application/json");
+    new import_obsidian2.Notice(`Exported ${out.length} NPCs. In Star Wars Adversaries, use Import to load them.`);
+  }
   newCharacterPrompt() {
     new TextPrompt(this.app, "New character", "Name", async (name) => {
       const file = await this.createCharacterFile(newCharacter(name || "New Character"));
@@ -9362,8 +10219,16 @@ var SwrpgPlugin = class extends import_obsidian2.Plugin {
       const f = input.files?.[0];
       if (!f) return;
       try {
+        const text = await f.text();
+        if (text.trimStart().startsWith("[")) {
+          const list = JSON.parse(text);
+          if (isSwaList(list)) {
+            await this.importSwa(list);
+            return;
+          }
+        }
         const rules = await this.rules();
-        const { character, notes } = importAny(await f.text(), rules);
+        const { character, notes } = importAny(text, rules);
         const file = await this.createCharacterFile(character);
         await this.openView(file);
         new import_obsidian2.Notice(`Imported ${character.name}.${notes.length ? `
@@ -9401,6 +10266,10 @@ ${notes.length} things need checking \u2014 see the builder's warnings.` : ""}`)
     const c = readCharacter(await this.app.vault.read(file));
     if (!c) {
       new import_obsidian2.Notice("That note isn't a builder character.");
+      return;
+    }
+    if (isNpc(c)) {
+      new import_obsidian2.Notice("OggDude's format is for player characters. Export NPCs as Star Wars Adversaries JSON instead.");
       return;
     }
     const { xml, notes } = exportOggDude(c, await this.rules());
@@ -9647,6 +10516,55 @@ var TextPrompt = class extends import_obsidian2.Modal {
     this.contentEl.empty();
   }
 };
+var NewNpcModal = class extends import_obsidian2.Modal {
+  constructor(app, done) {
+    super(app);
+    this.done = done;
+  }
+  done;
+  onOpen() {
+    this.titleEl.setText("New NPC");
+    let name = "", type = "Rival";
+    const go = () => {
+      this.close();
+      void this.done(name.trim(), type);
+    };
+    new import_obsidian2.Setting(this.contentEl).setName("Name").addText((t) => {
+      t.onChange((v) => name = v);
+      t.inputEl.addEventListener("keydown", (e) => {
+        if (e.key === "Enter") go();
+      });
+      window.setTimeout(() => t.inputEl.focus(), 0);
+    });
+    new import_obsidian2.Setting(this.contentEl).setName("Type").setDesc("Minions come in groups; rivals are named mooks; nemeses are full characters with strain.").addDropdown((d) => {
+      for (const t of ADVERSARY_TYPES) d.addOption(t, t);
+      d.setValue(type).onChange((v) => type = v);
+    });
+    new import_obsidian2.Setting(this.contentEl).addButton((b) => b.setButtonText("Create").setCta().onClick(go));
+  }
+  onClose() {
+    this.contentEl.empty();
+  }
+};
+var TemplatePicker = class extends import_obsidian2.FuzzySuggestModal {
+  constructor(app, list, chosen) {
+    super(app);
+    this.list = list;
+    this.chosen = chosen;
+    this.setPlaceholder("Copy which adversary? (vault notes and imported Star Wars Adversaries)");
+  }
+  list;
+  chosen;
+  getItems() {
+    return this.list;
+  }
+  getItemText(t) {
+    return t.label;
+  }
+  onChooseItem(t) {
+    void this.chosen(t);
+  }
+};
 var SwrpgSettingTab = class extends import_obsidian2.PluginSettingTab {
   constructor(app, plugin) {
     super(app, plugin);
@@ -9659,6 +10577,14 @@ var SwrpgSettingTab = class extends import_obsidian2.PluginSettingTab {
     el.empty();
     new import_obsidian2.Setting(el).setName("Characters folder").setDesc("Where new character notes are created.").addText((t) => t.setValue(s.charactersFolder).onChange(async (v) => {
       s.charactersFolder = v || "Characters";
+      await this.plugin.saveSettings();
+    }));
+    new import_obsidian2.Setting(el).setName("NPC folder").setDesc("Where new NPC (adversary) notes are created.").addText((t) => t.setValue(s.npcFolder).onChange(async (v) => {
+      s.npcFolder = v || "Characters/NPCs";
+      await this.plugin.saveSettings();
+    }));
+    new import_obsidian2.Setting(el).setName("Adversary notes folder").setDesc("Notes here with an adversary_type property are offered as templates for new NPCs.").addText((t) => t.setValue(s.adversaryFolder).onChange(async (v) => {
+      s.adversaryFolder = v || "Adversaries & Creatures";
       await this.plugin.saveSettings();
     }));
     new import_obsidian2.Setting(el).setName("Link to rules notes").setDesc("Skills, talents, gear and so on link to their wiki notes. Turn off for sheets you'll share outside this vault.").addToggle((t) => t.setValue(s.links).onChange(async (v) => {
@@ -9689,7 +10615,7 @@ var SwrpgSettingTab = class extends import_obsidian2.PluginSettingTab {
     for (const file of s.datasets) {
       new import_obsidian2.Setting(el).setName(file).addButton((b) => destructive(b.setButtonText("Remove")).onClick(async () => {
         await this.plugin.removePack(file);
-        this.display();
+        this.update();
       }));
     }
     const imp = new import_obsidian2.Setting(el).setName("Import a dataset").addButton((b) => b.setButtonText("From .zip").onClick(() => this.plugin.importDatasetPrompt(false)));

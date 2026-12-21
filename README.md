@@ -42,3 +42,11 @@ A copy of the [SWRPG GM Vault](https://github.com/Doghouse-Mike/SWRPG-GM-Vault) 
 Wiki text is CC BY-SA 3.0; see LICENSE. The datasets are the work of their authors and are included
 only for testing. This is an unofficial fan project, not affiliated with Lucasfilm, Disney, Fantasy
 Flight Games, Edge Studio, Fandom or Obsidian.
+
+## Example NPCs
+
+`Characters/NPCs/` holds 14 NPCs built with the plugin's NPC (adversary) mode: common enemies (sandtroopers,
+a stormtrooper sergeant, pirates, a swoop ganger, a Hutt crime lord, B1 battle droids…), Darth Vader, Boba Fett,
+Lando, and an original shopkeeper, Granny Tsoo. Open one and click **Edit in builder**, or use the ribbon icon's
+**New NPC** options. To copy from the full Star Wars Adversaries database (swa.stoogoff.com), import its
+`adversaries.json` with **Import character or NPCs**.
