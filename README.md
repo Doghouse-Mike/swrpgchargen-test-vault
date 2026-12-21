@@ -1,7 +1,8 @@
-# SWRPG Character Builder: test vault
+# Luck of the Droid: test vault
 
 A copy of the [SWRPG GM Vault](https://github.com/Doghouse-Mike/SWRPG-GM-Vault) with the
-**SWRPG Character Builder** plugin installed and enabled. It's for testing the plugin.
+[**Luck of the Droid**](https://github.com/Doghouse-Mike/luck-of-the-droid) character builder plugin installed and
+enabled. It's for trying and testing the plugin.
 
 ## Getting started
 
@@ -17,7 +18,7 @@ A copy of the [SWRPG GM Vault](https://github.com/Doghouse-Mike/SWRPG-GM-Vault) 
   from the Star Wars RPG (FFG) wiki and Wookieepedia.
   - Specialisation notes carry `tree_links_*` properties: which talent boxes are joined.
   - Species notes carry `chargen_*` properties: free ranks and special rules.
-- **The plugin** (`.obsidian/plugins/swrpg-chargen`), with three OggDude datasets already imported. Each
+- **The plugin** (`.obsidian/plugins/luck-of-the-droid`), with three OggDude datasets already imported. Each
   is a note in `SWRPG datasets/`, so it syncs to phones and tablets like any other note. They add Force
   power and signature ability trees, plus reSpec and homebrew content:
   - OggDude official data, from

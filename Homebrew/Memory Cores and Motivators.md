@@ -16,7 +16,7 @@ tags:
 
 These additional options are part of species selection, and **only starting XP may be spent this way**. Multiple options may be selected from the Hardware and Programming categories. Standard [[Droid]] species rules from the *Edge of the Empire* or *Age of Rebellion* Core Rulebooks still apply.
 
-In the SWRPG Character Builder, turn on **Include content from Memory Cores and Motivators** on a droid's Basics tab; the options below then appear under **Upgrades → Add from Memory Cores and Motivators…**.
+In the [Luck of the Droid](https://github.com/Doghouse-Mike/luck-of-the-droid) character builder, turn on **Include content from Memory Cores and Motivators** on a droid's Basics tab; the options below then appear under **Upgrades → Add from Memory Cores and Motivators…**.
 
 ## Locomotion
 
