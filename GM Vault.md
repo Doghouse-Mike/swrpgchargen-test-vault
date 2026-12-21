@@ -5,7 +5,7 @@ The rules and gear of the [[Star Wars RPG (FFG) Wiki|Star Wars RPG (FFG) wiki]] 
 
 ## At the table
 
-- **Game**: [[Star Wars RPG (FFG) Wiki|main page]], species, careers and specializations, talents, Force powers, equipment, vehicles, adversaries and creatures. Bases: [[Armoury.base|Armoury]], [[Vehicles.base|Vehicles]], [[Bestiary.base|Bestiary]], [[Talents.base|Talents]].
+- **Game**: [[Star Wars RPG (FFG) Wiki|main page]], species, careers and specializations, talents, Force powers, equipment, vehicles, adversaries and creatures. Bases: [[Armoury.base|Armoury]], [[Vehicles.base|Vehicles]], [[Bestiary.base|Bestiary]], [[Species.base|Species]], [[Talents.base|Talents]].
 - **Planets**: a cheatsheet for every well-documented planet (location, world, people and power, trade, and a breakdown per era), in `Lore/Cheatsheets`. Base: [[Planets.base|Planets]], sortable by region, grid square and trade.
 - **Lore**: Wookieepedia's Canon planet and species articles, in `Lore/`. Base: [[Lore species.base|Lore species]].
 

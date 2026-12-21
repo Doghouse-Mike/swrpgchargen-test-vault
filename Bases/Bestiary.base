@@ -1,19 +1,7 @@
-formulas:
-  start_wounds: if(wound_threshold, wound_threshold + brawn, "")
-  start_strain: if(strain_threshold, strain_threshold + willpower, "")
+# Adversaries and creatures, by characteristics. Playable species are in the Species base.
 properties:
-  starting_xp:
-    displayName: Start XP
-  special_abilities:
-    displayName: Special abilities
-  extra_abilities:
-    displayName: Other abilities
   adversary_type:
     displayName: Type
-  formula.start_wounds:
-    displayName: Wounds (with Br)
-  formula.start_strain:
-    displayName: Strain (with Will)
   wound_threshold:
     displayName: Wounds
   strain_threshold:
@@ -24,34 +12,13 @@ properties:
     displayName: R.Def
 views:
   - type: table
-    name: Species
-    filters:
-      and:
-        - file.inFolder("Species")
-        - homebrew != true
-    order:
-      - file.name
-      - brawn
-      - agility
-      - intellect
-      - cunning
-      - willpower
-      - presence
-      - wound_threshold
-      - strain_threshold
-      - formula.start_wounds
-      - formula.start_strain
-      - starting_xp
-      - special_abilities
-      - extra_abilities
-  - type: table
     name: Adversaries & creatures
     filters:
       and:
-        - file.inFolder("Adversaries & Creatures")
-        - homebrew != true
+        - 'file.inFolder("Adversaries & Creatures")'
+        - 'homebrew != true'
     groupBy:
-      property: adversary_type
+      property: note.adversary_type
       direction: ASC
     order:
       - file.name
@@ -74,11 +41,11 @@ views:
       - property: wound_threshold
         direction: DESC
   - type: table
-    name: Homebrew
+    name: Homebrew creatures
     filters:
       and:
-        - stat_block == "creature"
-        - homebrew == true
+        - 'stat_block == "creature"'
+        - 'homebrew == true'
     order:
       - file.name
       - brawn
