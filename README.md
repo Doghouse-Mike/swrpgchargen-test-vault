@@ -50,3 +50,18 @@ a stormtrooper sergeant, pirates, a swoop ganger, a Hutt crime lord, B1 battle d
 Lando, and an original shopkeeper, Granny Tsoo. Open one and click **Edit in builder**, or use the ribbon icon's
 **New NPC** options. To copy from the full Star Wars Adversaries database (swa.stoogoff.com), import its
 `adversaries.json` with **Import character or NPCs**.
+
+## Credits
+
+- **Star Wars Adversaries** ([swa.stoogoff.com](https://swa.stoogoff.com),
+  [source](https://github.com/stoogoff/sw-adversaries)) by Stoo Goff, nlx3647 and SkyJedi. The NPC import
+  and export use its JSON format, and the example NPCs marked "based on Star Wars Adversaries" were copied from
+  its database. The plugin doesn't ship that database: you import it yourself. The project has no licence, so
+  its data stays its authors'.
+- **OggDude's Character Generator** and the community dataset by
+  [Septaris](https://github.com/Septaris/OggDudes-Custom-Dataset-SW): talent tree connections, Force power and
+  signature ability trees, and the character file format.
+- **reSpecialized Project** and **Fires of Resistance** (community homebrew, via their OggDude datasets).
+- **Star Wars RPG (FFG) wiki** on Fandom, the source of the rules vault.
+- Star Wars is © Lucasfilm Ltd. The Star Wars Roleplaying Game is published by Fantasy Flight Games / Edge
+  Studio. This is an unofficial fan tool, not affiliated with or endorsed by either.
