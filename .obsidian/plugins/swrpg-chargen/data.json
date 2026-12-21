@@ -1,0 +1,27 @@
+{
+  "folders": {
+    "skills": "Skills",
+    "species": "Species",
+    "careers": "Categories",
+    "specs": "Careers & Specializations",
+    "talents": "Talents",
+    "forcePowers": "Force Powers",
+    "signatures": "Signature Abilities",
+    "weapons": "Equipment/Weapons",
+    "armour": "Equipment/Armour",
+    "gear": "Equipment/Gear",
+    "attachments": "Equipment/Attachments"
+  },
+  "charactersFolder": "Characters",
+  "links": true,
+  "talentText": true,
+  "homebrew": false,
+  "respec": false,
+  "strictTrees": true,
+  "deductCredits": true,
+  "datasets": [
+    "OggDude official (Septaris).json",
+    "reSpecialized Project.json",
+    "Fires of Resistance.json"
+  ]
+}

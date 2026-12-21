@@ -1,2 +1,4 @@
-.obsidian/
+# per-user Obsidian state (the plugin and its config are committed on purpose)
+.obsidian/workspace*.json
+.obsidian/cache
 .trash/
