@@ -1,8 +1,8 @@
 ---
 title: "Aing-Tii"
 source: "https://starwars.fandom.com/wiki/Aing-Tii"
-revision: 14953394
-archived: 2026-12-02
+revision: 15897813
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Sentient species"
@@ -25,7 +25,7 @@ The **Aing-Tii** were a [sentient](<https://starwars.fandom.com/wiki/Sentience>)
 
 ## Behind the scenes
 
-In the new *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [canon](<https://starwars.fandom.com/wiki/Canon>), the Aing-Tii were first mentioned in the [2019](<https://starwars.fandom.com/wiki/2019>) reference book *[Star Wars: The Rise of Skywalker: The Visual Dictionary](<https://starwars.fandom.com/wiki/Star_Wars:_The_Rise_of_Skywalker:_The_Visual_Dictionary>)*, written by [Pablo Hidalgo](<https://starwars.fandom.com/wiki/Pablo_Hidalgo>).[^TROS-VD-1] In the [*Star Wars* Legends](<https://starwars.fandom.com/wiki/Star_Wars_Legends>) continuity, the [Aing-Tii](<https://starwars.fandom.com/wiki/Aing-Tii/Legends>) first appeared in the story "[Galaxy's Edge](<https://starwars.fandom.com/wiki/Galaxy's_Edge>)," published by [West End Games](<https://starwars.fandom.com/wiki/West_End_Games>) in [1996](<https://starwars.fandom.com/wiki/1996>) as part of *[The Kathol Outback](<https://starwars.fandom.com/wiki/The_Kathol_Outback>)*, a supplement for *[Star Wars: The Roleplaying Game](<https://starwars.fandom.com/wiki/Star_Wars:_The_Roleplaying_Game>)*.[^Galaxy-s-Edge-2]
+In the current *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [canon](<https://starwars.fandom.com/wiki/Canon>), the Aing-Tii were mentioned in the [2019](<https://starwars.fandom.com/wiki/2019>) reference book *[Star Wars: The Rise of Skywalker: The Visual Dictionary](<https://starwars.fandom.com/wiki/Star_Wars:_The_Rise_of_Skywalker:_The_Visual_Dictionary>)*, written by [Pablo Hidalgo](<https://starwars.fandom.com/wiki/Pablo_Hidalgo>).[^TROS-VD-1] In the [*Star Wars* Legends](<https://starwars.fandom.com/wiki/Star_Wars_Legends>) continuity, the [Aing-Tii](<https://starwars.fandom.com/wiki/Aing-Tii/Legends>) [species](<https://starwars.fandom.com/wiki/Species/Legends>) first appeared in the story "[Galaxy's Edge](<https://starwars.fandom.com/wiki/Galaxy's_Edge>)," published by [West End Games](<https://starwars.fandom.com/wiki/West_End_Games>) in [1996](<https://starwars.fandom.com/wiki/1996>) as part of *[The Kathol Outback](<https://starwars.fandom.com/wiki/The_Kathol_Outback>)*, a supplement for *[Star Wars: The Roleplaying Game](<https://starwars.fandom.com/wiki/Star_Wars:_The_Roleplaying_Game>)*. The story included an illustration of species drawn by [Tim Eldred](<https://starwars.fandom.com/wiki/Tim_Eldred>).[^Galaxy-s-Edge-2]
 
 ## Sources
 

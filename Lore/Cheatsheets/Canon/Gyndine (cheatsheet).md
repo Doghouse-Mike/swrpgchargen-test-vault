@@ -51,7 +51,7 @@ tags:
 > **Affiliation:** [Galactic Republic](<https://starwars.fandom.com/wiki/Galactic_Republic>), [Galactic Empire](<https://starwars.fandom.com/wiki/Galactic_Empire>), [New Republic](<https://starwars.fandom.com/wiki/New_Republic>)  
 
 > [!tip] Trade & places
-> **Points of interest:** [Bin Essada's offices](<https://starwars.fandom.com/wiki/Bin_Essada's_offices>), Gyndine shipyards  
+> **Points of interest:** [Bin Essada's offices](<https://starwars.fandom.com/wiki/Bin_Essada's_offices>), [Gyndine shipyards (2)](<https://starwars.fandom.com/wiki/Gyndine_shipyards>)  
 
 ## Through the eras
 

@@ -4,8 +4,8 @@ aliases:
   - "Space slug"
   - "Space slugs"
 source: "https://starwars.fandom.com/wiki/Exogorth"
-revision: 15795175
-archived: 2026-12-02
+revision: 15905222
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Gastropod sentient species"
@@ -78,7 +78,7 @@ The species was described and known already for more than a billion years; Sy-O,
 
 ## Exogorths in the galaxy
 
-> "*I once had to enter an exogorth to retrieve some dumbed contraband. That was unpleasant.*"\
+> "*I once had to enter an exogorth to retrieve some dumped contraband. That was unpleasant.*"\
 > "*A what?*"\
 > "*A 900 meter space slug. I was very glad to not have olfactory receptors that day.*"
 >
@@ -166,4 +166,4 @@ In other languages
 - [português](https://starwars.fandom.com/pt/wiki/Exogorth)
 
 - Related categories:
-- Exogorths
+- [Exogorths](<https://starwars.fandom.com/wiki/Category:Exogorths>)

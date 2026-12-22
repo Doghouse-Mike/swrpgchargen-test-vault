@@ -1,8 +1,8 @@
 ---
 title: "Pelikki"
 source: "https://starwars.fandom.com/wiki/Pelikki"
-revision: 15049681
-archived: 2026-12-02
+revision: 15890484
+archived: 2026-12-21
 categories:
   - "Category - Aquatic creatures"
   - "Category - Birds"
@@ -116,3 +116,4 @@ In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Pelikki)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%9A%E3%83%AA%E3%83%83%E3%82%AD)
+- [polski](https://www.ossus.pl/biblioteka/Pelikki)

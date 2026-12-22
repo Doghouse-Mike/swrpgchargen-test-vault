@@ -1,8 +1,8 @@
 ---
 title: "Unidentified moon (Moonbender Colony)"
 source: "https://starwars.fandom.com/wiki/Unidentified_moon_(Moonbender_Colony)"
-revision: 15506887
-archived: 2026-12-02
+revision: 15892557
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Moons in the Outer Rim Territories"

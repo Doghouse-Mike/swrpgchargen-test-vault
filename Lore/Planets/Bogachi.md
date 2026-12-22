@@ -1,8 +1,8 @@
 ---
 title: "Bogachi"
 source: "https://starwars.fandom.com/wiki/Bogachi"
-revision: 15579939
-archived: 2026-12-02
+revision: 15906393
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Terrestrial astronomical objects"
@@ -12,6 +12,8 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|planet] Bogachi
+> ![UnidentifiedBogachiTown-YJA-BellandtheBand|250](https://static.wikia.nocookie.net/starwars/images/3/3d/UnidentifiedBogachiTown-YJA-BellandtheBand.png/revision/latest/scale-to-width-down/800)
+>
 > | | |
 > |---|---|
 > | **Societal information** | |

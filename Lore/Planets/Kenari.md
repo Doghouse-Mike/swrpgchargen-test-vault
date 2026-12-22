@@ -1,8 +1,8 @@
 ---
 title: "Kenari"
 source: "https://starwars.fandom.com/wiki/Kenari"
-revision: 15831387
-archived: 2026-12-02
+revision: 15891690
+archived: 2026-12-21
 categories:
   - "Category - Arboreal planets"
   - "Category - Canon articles"
@@ -74,7 +74,7 @@ tags:
 > ―Maarva Andor, to Cassian Andor
 >
 
-**Kenari** was a [forested](<https://starwars.fandom.com/wiki/Forest>) [planet](<https://starwars.fandom.com/wiki/Planet>) located in [Mid Rim Territories](<https://starwars.fandom.com/wiki/Mid_Rim_Territories>)' [Perkell sector](<https://starwars.fandom.com/wiki/Perkell_sector>). It was devastated by commercial [mining](<https://starwars.fandom.com/wiki/Mining>) operations by the [Galactic Republic](<https://starwars.fandom.com/wiki/Galactic_Republic>) that left tribes of orphaned children the only survivors. Kenari was the [homeworld](<https://starwars.fandom.com/wiki/Homeworld>) of [Cassian Jeron Andor](<https://starwars.fandom.com/wiki/Cassian_Jeron_Andor>), originally named Kassa. Continued mining efforts from the [Galactic Empire](<https://starwars.fandom.com/wiki/Galactic_Empire>) caused a mining disaster believed to have [killed](<https://starwars.fandom.com/wiki/Death>) all present, prompting the world's abandonment and prohibition.
+**Kenari** was a [forested](<https://starwars.fandom.com/wiki/Forest>) [planet](<https://starwars.fandom.com/wiki/Planet>) located in [Mid Rim Territories](<https://starwars.fandom.com/wiki/Mid_Rim_Territories>)' [Perkell sector](<https://starwars.fandom.com/wiki/Perkell_sector>). It was devastated by commercial [mining](<https://starwars.fandom.com/wiki/Mining>) operations by the [Galactic Republic](<https://starwars.fandom.com/wiki/Galactic_Republic>) that left tribes of orphaned children the only survivors. Kenari was the [homeworld](<https://starwars.fandom.com/wiki/Homeworld>) of [Cassian Jeron Andor](<https://starwars.fandom.com/wiki/Cassian_Jeron_Andor>), originally named Kassa. Continued mining efforts from the [Galactic Empire](<https://starwars.fandom.com/wiki/Galactic_Empire>) caused a [mining disaster](<https://starwars.fandom.com/wiki/Kenari_mining_disaster>) believed to have [killed](<https://starwars.fandom.com/wiki/Death>) all present, prompting the world's abandonment and prohibition.
 
 ## Description
 
@@ -130,8 +130,8 @@ Prior to the [Clone Wars](<https://starwars.fandom.com/wiki/Clone_Wars>),[^Recko
 ### Kassa's long adventure
 
 > "*Maybe we should quit while we're ahead.*"\
-> "*Are you listening? It's safe. Whatever it was, it's burned off. Just get your mask off.'"\
-> "*Time, not gas. We said 20 minutes tops.*"*
+> "*Are you listening? It's safe. Whatever it was, it's burned off. Just get your mask off.*"\
+> "*Time, not gas. We said 20 minutes tops.*"
 >
 > ―Clem and Maarva Andor
 >
@@ -163,7 +163,7 @@ Climbing into the transport corsair, Kassa explored its hallways and found more 
 > ―A [Pre-Mor officer](<https://starwars.fandom.com/wiki/Unidentified_Pre-Mor_officer_2>), to [Deputy Inspector](<https://starwars.fandom.com/wiki/Deputy_Inspector>) [Syril Karn](<https://starwars.fandom.com/wiki/Syril_Karn>)
 >
 
-Kassa was adopted by the Andors,[^Andor103-9] taking the name Cassian Jeron Andor[^ROUVG-13] and growing up on the planet [[Ferrix]].[^Guide-20] All records that Maarva submitted on Cassian stated that he was from the[^Andor102-7] planet[^ROUVG-13] [[Fest]].[^Andor102-7] The Republic [transitioned](<https://starwars.fandom.com/wiki/Proclamation_of_the_New_Order>) into the [Galactic Empire](<https://starwars.fandom.com/wiki/Galactic_Empire>) in [19 BBY](<https://starwars.fandom.com/wiki/19_BBY>), and the new government believed more resources could be found Kenari. The Empire resumed the mining of the world until that work triggered a major mining disaster,[^Encyclopedia-5] which was believed to have killed all present.[^Andor107-21] The world was abandoned after the disaster and was labeled toxic. Placed under Imperial Prohibition, no one was allowed to land on the planet's surface. Kenari at that time was considered a fairly obscure planet that not many were aware of.[^Andor102-7]
+Kassa was adopted by the Andors,[^Andor103-9] taking the name Cassian Jeron Andor[^ROUVG-13] and growing up on the planet [[Ferrix]].[^Guide-20] All records that Maarva submitted on Cassian stated that he was from the[^Andor102-7] planet[^ROUVG-13] [[Fest]].[^Andor102-7] The Republic [transitioned](<https://starwars.fandom.com/wiki/Proclamation_of_the_New_Order>) into the [Galactic Empire](<https://starwars.fandom.com/wiki/Galactic_Empire>) in [19 BBY](<https://starwars.fandom.com/wiki/19_BBY>), and the new government believed more resources could be found Kenari. The Empire resumed the mining of the world until that work triggered a [major mining disaster](<https://starwars.fandom.com/wiki/Kenari_mining_disaster>),[^Encyclopedia-5] which was believed to have killed all present.[^Andor107-21] The world was abandoned after the disaster and was labeled toxic. Placed under Imperial Prohibition, no one was allowed to land on the planet's surface. Kenari at that time was considered a fairly obscure planet that not many were aware of.[^Andor102-7]
 
 Cassian felt guilty for years for abandoning Kerri at the village and began a [search](<https://starwars.fandom.com/wiki/Search_for_Kerri>) for his sister[^220-On-Program-16] in the hope that she survived the disaster on Kenari.[^Andor107-21] After an incident during his search in [5 BBY](<https://starwars.fandom.com/wiki/5_BBY>),[^Andor101-6] he became a fugitive of the [Consolidated Holdings of Preox-Morlana Corporation](<https://starwars.fandom.com/wiki/Consolidated_Holdings_of_Preox-Morlana_Corporation>)[^Andor102-7] and then the Empire.[^Andor108-22] In the process, Maarva spoke to him about his search for Kerri, urging him to stop blaming himself for what had happened as it had been out of his control and to let go of the quest to find her.[^Announcement-10] Following Maarva's death, Andor would join the ranks of the growing rebellion against the Empire,[^Rix-Road-23] going on to be a [captain](<https://starwars.fandom.com/wiki/Captain>) in the [Rebel Alliance](<https://starwars.fandom.com/wiki/Alliance_to_Restore_the_Republic>). Before heading onto a [mission](<https://starwars.fandom.com/wiki/Mission_to_the_Ring_of_Kafrene>)[^Andor212-24] that would begin his last efforts against the Empire and his eventual death,[^Rogue-25] Cassian dreamed about Kerri on Kenari.[^Andor212-24]
 
@@ -273,4 +273,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Kenari)
 
 - Related categories:
-- Kenari locations
+- [Kenari locations](<https://starwars.fandom.com/wiki/Category:Kenari_locations>)

@@ -1,8 +1,8 @@
 ---
 title: "Fae"
 source: "https://starwars.fandom.com/wiki/Fae"
-revision: 15645624
-archived: 2026-12-02
+revision: 15897578
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Mythological creatures"
@@ -10,7 +10,7 @@ designation: "Sentient"
 homeworld:
   - "[[Batuu]]"
 diet:
-  - "fruits"
+  - "Fruits"
 skin_color:
   - "Green"
 continuity: "Canon"
@@ -30,14 +30,14 @@ tags:
 > | Distinctions | • Four wings[^Silent-Circle-1]<br>• Horns[^Silent-Circle-1] |
 > | **Sociocultural characteristics** | |
 > | Point of origin | [[Batuu]][^Silent-Circle-1] |
-> | Diet | [fruits](<https://starwars.fandom.com/wiki/Fruit>)[^Silent-Circle-1] |
+> | Diet | [Fruits](<https://starwars.fandom.com/wiki/Fruit>)[^Silent-Circle-1] |
 
 > "*The fae lived in perfect harmony with the trees and fed on their fruits, spreading their seeds far and wide across the land.*"
 >
 > ―[The Silent Circle](<https://starwars.fandom.com/wiki/The_Silent_Circle>)
 >
 
-The **fae** were an ancient [[Species|species]]. The myth "[The Silent Circle](<https://starwars.fandom.com/wiki/The_Silent_Circle>)" tells the story of how the [[Tree (The Silent Circle)|trees]], the fae and the [[Beast (The Silent Circle)|beasts]] once lived in harmony on [[Batuu]].[^Silent-Circle-1]
+The **fae** were an ancient [[Species|species]] from [[Batuu]]. According to the myth "[The Silent Circle](<https://starwars.fandom.com/wiki/The_Silent_Circle>)," the fae, the [[Tree (The Silent Circle)|trees]], and the [[Beast (The Silent Circle)|beasts]] once lived in harmony on the planet.[^Silent-Circle-1]
 
 ## Biology and appearance
 
@@ -46,11 +46,11 @@ The **fae** were an ancient [[Species|species]]. The myth "[The Silent Circle](<
 > ―[The Silent Circle](<https://starwars.fandom.com/wiki/The_Silent_Circle>)
 >
 
-The fae had four wings and [green](<https://starwars.fandom.com/wiki/Color>) skin.[^Silent-Circle-1]
+Members of the species had four wings and [green](<https://starwars.fandom.com/wiki/Color>) skin.[^Silent-Circle-1]
 
 ## Behind the scenes
 
-The fae first appeared in the short story [The Silent Circle](<https://starwars.fandom.com/wiki/The_Silent_Circle_(short_story)>),[^Silent-Circle-1] published on [October 7](<https://starwars.fandom.com/wiki/October_7>), [2020](<https://starwars.fandom.com/wiki/2020>)[^Shop-Disney-2] in the *[Star Wars: Galaxy's Edge](<https://starwars.fandom.com/wiki/Star_Wars:_Galaxy's_Edge>)-exclusive edition of the book* [Myths & Fables](<https://starwars.fandom.com/wiki/Myths_&_Fables>), written by [George Mann](<https://starwars.fandom.com/wiki/George_Mann>). The art of the story, that included a picture of the fae, was illustrated by [Grant Griffin](<https://starwars.fandom.com/wiki/Grant_Griffin>).[^Silent-Circle-1]
+The fae first appeared in "[The Silent Circle](<https://starwars.fandom.com/wiki/The_Silent_Circle_(short_story)>),"[^Silent-Circle-1] a short story written by [George Mann](<https://starwars.fandom.com/wiki/George_Mann>) and illustrated by [Grant Griffin](<https://starwars.fandom.com/wiki/Grant_Griffin>).[^Silent-Circle-1] It was published on [October 7](<https://starwars.fandom.com/wiki/October_7>), [2020](<https://starwars.fandom.com/wiki/2020>)[^Shop-Disney-2] in the *[Star Wars: Galaxy's Edge](<https://starwars.fandom.com/wiki/Star_Wars:_Galaxy's_Edge>)*-exclusive edition of *[Myths & Fables](<https://starwars.fandom.com/wiki/Myths_&_Fables>)*.[^Silent-Circle-1]
 
 ## Appearances
 

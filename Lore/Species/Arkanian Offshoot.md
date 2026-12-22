@@ -1,8 +1,8 @@
 ---
 title: "Arkanian Offshoot"
 source: "https://starwars.fandom.com/wiki/Arkanian_Offshoot"
-revision: 15530493
-archived: 2026-12-02
+revision: 15902366
+archived: 2026-12-21
 categories:
   - "Category - Arkanian culture"
   - "Category - Canon articles"

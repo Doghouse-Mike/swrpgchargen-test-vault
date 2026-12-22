@@ -1,8 +1,8 @@
 ---
 title: "Koru Neimoidia"
 source: "https://starwars.fandom.com/wiki/Koru_Neimoidia"
-revision: 15482112
-archived: 2026-12-02
+revision: 15893819
+archived: 2026-12-21
 categories:
   - "Category - Astronomical objects in the Colonies"
   - "Category - Astronomical objects in the Slice"

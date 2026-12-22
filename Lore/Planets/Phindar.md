@@ -1,8 +1,8 @@
 ---
 title: "Phindar"
 source: "https://starwars.fandom.com/wiki/Phindar"
-revision: 15817564
-archived: 2026-12-02
+revision: 15898172
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Demetras sector locations"
@@ -91,4 +91,5 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Phindar)
 - [français](https://starwars.fandom.com/fr/wiki/Phindar)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%95%E3%82%A3%E3%83%B3%E3%83%80%E3%83%BC)
+- [polski](https://www.ossus.pl/biblioteka/Phindar)
 - [Türkçe](https://starwarsturkiye.com/wiki/Phindar)

@@ -3,8 +3,8 @@ title: "Klatooinian"
 aliases:
   - "Klatoonian"
 source: "https://starwars.fandom.com/wiki/Klatooinian"
-revision: 15712448
-archived: 2026-12-02
+revision: 15897090
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Hutt Space sentient species"
@@ -105,6 +105,9 @@ In [34 ABY](<https://starwars.fandom.com/wiki/34_ABY>),[^Date-21] the Klatooinia
 - ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
 
    "[The Coruscant Rescue](<https://starwars.fandom.com/wiki/The_Coruscant_Rescue>)" — [*LEGO Star Wars* 119](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_119>)
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[The Bounty on Boba](<https://starwars.fandom.com/wiki/The_Bounty_on_Boba>)" — [*LEGO Star Wars* 142](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_142>)
 
 ## Sources
 
@@ -140,7 +143,7 @@ In [34 ABY](<https://starwars.fandom.com/wiki/34_ABY>),[^Date-21] the Klatooinia
 [^Date-21]: *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)*
 [^Bolza-Grool-22]: [Bolza Grool](https://www.starwars.com/databank/bolza-grool) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20191128150748/https://www.starwars.com/databank/bolza-grool))
 [^Recruit-23]: ![SWResistanceLogo|51](https://static.wikia.nocookie.net/starwars/images/0/03/SWResistanceLogo.jpg/revision/latest/scale-to-width-down/800) *[Star Wars Resistance](<https://starwars.fandom.com/wiki/Star_Wars_Resistance>)* — "[The Recruit](<https://starwars.fandom.com/wiki/The_Recruit>)"
-[^blog-24]: [*Star Wars: A New Dawn*](https://www.farawaypress.com/fiction/books/swanewdawn.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20150324024543/https://www.farawaypress.com/fiction/books/swanewdawn.html))
+[^blog-24]: [*Star Wars: A New Dawn*](https://www.farawaypress.com/fiction/books/swanewdawn.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20150324024543/https://www.farawaypress.com/fiction/books/swanewdawn.html))
 [^A-New-Dawn-25]: [*A New Dawn*](<https://starwars.fandom.com/wiki/A_New_Dawn_(novel)>)
 
 In other languages
@@ -151,4 +154,4 @@ In other languages
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AF%E3%83%A9%E3%83%88%E3%82%A5%E3%82%A4%E3%83%8B%E3%82%A2%E3%83%B3)
 
 - Related categories:
-- Klatooinians
+- [Klatooinians](<https://starwars.fandom.com/wiki/Category:Klatooinians>)

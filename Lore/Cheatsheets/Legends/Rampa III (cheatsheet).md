@@ -9,7 +9,7 @@ system:
   - "Rampa system - Legends"
 grid_square: "S-4"
 trade_routes:
-  - "Rampa Rapids"
+  - "Rampa Rapids - Legends"
 climate:
   - "Arid"
 terrain:
@@ -25,7 +25,7 @@ place_names:
   - "Corporate Sector - Legends"
   - "Rampa system - Legends"
 route_names:
-  - "Rampa Rapids"
+  - "Rampa Rapids - Legends"
 ruler_names:
   - "Corporate Sector Authority - Legends"
   - "Rampa Skywatch"
@@ -46,7 +46,7 @@ tags:
 > **Region:** [Outer Rim Territories - Legends](<https://starwars.fandom.com/wiki/Outer_Rim_Territories/Legends>)  
 > **Sector:** [Corporate Sector - Legends](<https://starwars.fandom.com/wiki/Corporate_Sector/Legends>)  
 > **System:** [Rampa system - Legends](<https://starwars.fandom.com/wiki/Rampa_system/Legends>)  
-> **Trade routes:** [Rampa Rapids](<https://starwars.fandom.com/wiki/Rampa_Rapids>)  
+> **Trade routes:** [Rampa Rapids - Legends](<https://starwars.fandom.com/wiki/Rampa_Rapids/Legends>)  
 
 > [!note] World
 > **Climate:** Arid  

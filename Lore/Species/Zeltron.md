@@ -1,8 +1,8 @@
 ---
 title: "Zeltron"
 source: "https://starwars.fandom.com/wiki/Zeltron"
-revision: 15725535
-archived: 2026-12-03
+revision: 15893753
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Sentient species"
@@ -73,7 +73,7 @@ Zeltrons were first created by [Mary Jo Duffy](<https://starwars.fandom.com/wiki
 [^Join-the-Resistance-5]: *[Join the Resistance](<https://starwars.fandom.com/wiki/Join_the_Resistance>)*
 [^Attack-on-Starkiller-Base-6]: *[Join the Resistance: Attack on Starkiller Base](<https://starwars.fandom.com/wiki/Join_the_Resistance:_Attack_on_Starkiller_Base>)*
 [^Escape-from-Vodran-7]: *[Join the Resistance: Escape from Vodran](<https://starwars.fandom.com/wiki/Join_the_Resistance:_Escape_from_Vodran>)*
-[^blog-8]: [Star Wars: A New Dawn](https://www.farawaypress.com/fiction/books/swanewdawn.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20150324024543/https://www.farawaypress.com/fiction/books/swanewdawn.html))
+[^blog-8]: [Star Wars: A New Dawn](https://www.farawaypress.com/fiction/books/swanewdawn.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20150324024543/https://www.farawaypress.com/fiction/books/swanewdawn.html))
 [^SW70-9]: [*Star Wars* (1977) 70](<https://starwars.fandom.com/wiki/Star_Wars_(1977)_70>)
 
 In other languages
@@ -83,4 +83,4 @@ In other languages
 - [français](https://starwars.fandom.com/fr/wiki/Zeltron)
 
 - Related categories:
-- Zeltrons
+- [Zeltrons](<https://starwars.fandom.com/wiki/Category:Zeltrons>)

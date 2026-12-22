@@ -1,8 +1,8 @@
 ---
 title: "Indoumodo"
 source: "https://starwars.fandom.com/wiki/Indoumodo"
-revision: 15711359
-archived: 2026-12-02
+revision: 15898170
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Jungle planets"
@@ -102,7 +102,8 @@ In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Indoumodo)
 - [français](https://starwars.fandom.com/fr/wiki/Indoumodo)
+- [polski](https://www.ossus.pl/biblioteka/Indoumodo)
 
 - Related categories:
-- Indoumodo locations
-- Plants of Indoumodo
+- [Indoumodo locations](<https://starwars.fandom.com/wiki/Category:Indoumodo_locations>)
+- [Plants of Indoumodo](<https://starwars.fandom.com/wiki/Category:Plants_of_Indoumodo>)

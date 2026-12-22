@@ -31,7 +31,7 @@ tags:
 
 > [!note] World
 > **Atmosphere:** Breathable  
-> **Fauna:** [[Arthropod]], [Snail](<https://starwars.fandom.com/wiki/Snail>)  
+> **Fauna:** [[Crab]], [[Arthropod]], [[Salamander]], [Snail](<https://starwars.fandom.com/wiki/Snail>)  
 
 > [!info] People & power
 > **Affiliation:** [Sith](<https://starwars.fandom.com/wiki/Sith>)  

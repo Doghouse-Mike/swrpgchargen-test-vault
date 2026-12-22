@@ -1,13 +1,15 @@
 ---
 title: "Miridio IV"
 source: "https://starwars.fandom.com/wiki/Miridio_IV"
-revision: 15876025
-archived: 2026-12-02
+revision: 15898098
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Terrestrial astronomical objects"
 class:
   - "Terrestrial"
+points_of_interest:
+  - "Antolus Base"
 continuity: "Canon"
 kind: "Planets"
 tags:
@@ -18,14 +20,14 @@ tags:
 > |---|---|
 > | **Physical information** | |
 > | Class | Terrestrial[^Pathfinders-6-1] |
-> | Points of interest | Antolus Base[^Pathfinders-6-1] |
+> | Points of interest | [Antolus Base](<https://starwars.fandom.com/wiki/Antolus_Base>)[^Pathfinders-6-1] |
 
 > "*Masters Temesh, Fonnick, and Nitani? There's an urgent call. Pirates have raided the Antolus Base on Miridio IV. They're requesting urgent assistance.*"
 >
-> ―A [Jedi](<https://starwars.fandom.com/wiki/Jedi>) reporting the raid on Miridio IV
+> ―A Jedi reporting the raid on Miridio IV
 >
 
-**Miridio IV** was a terrestrial astronomical object that was the site of the Antolus Base during the [High Republic Era](<https://starwars.fandom.com/wiki/High_Republic_Era>).[^Pathfinders-6-1] Around [362 BBY](<https://starwars.fandom.com/wiki/362_BBY>),[^Date-2] the Antolus Base was raided by [[Pirate|pirates]] and an [urgent call](<https://starwars.fandom.com/wiki/Distress_signal>) was sent to the [Jedi temple](<https://starwars.fandom.com/wiki/Batuu_Jedi_temple>) on[^Pathfinders-6-1] the [Outer Rim](<https://starwars.fandom.com/wiki/Outer_Rim_Territories>) [planet](<https://starwars.fandom.com/wiki/Planet>)[^Encyclopedia-3] [[Batuu]] requiring urgent assistance. A [Jedi](<https://starwars.fandom.com/wiki/Unidentified_Jedi_(Batuu)>) then reported the call to three [Jedi Masters](<https://starwars.fandom.com/wiki/Jedi_Master>)—the [[Human|human]] [Rooper Nitani](<https://starwars.fandom.com/wiki/Rooper_Nitani>), the [[Twi'lek]][^Pathfinders-6-1] [Vix Fonnick](<https://starwars.fandom.com/wiki/Vix_Fonnick>),[^Pathfinders-2-4] and the [[Mirialan]] [Temesh](<https://starwars.fandom.com/wiki/Temesh>)—with Nitani suggesting they answer the call. Fonnick, Temesh, and Temesh's [[Padawan]]—the human [Anula](<https://starwars.fandom.com/wiki/Anula>)—then all agreed with Nitani.[^Pathfinders-6-1]
+**Miridio IV** was a terrestrial astronomical object that was the site of the [Antolus Base](<https://starwars.fandom.com/wiki/Antolus_Base>) during the [High Republic Era](<https://starwars.fandom.com/wiki/High_Republic_Era>).[^Pathfinders-6-1] Around [362 BBY](<https://starwars.fandom.com/wiki/362_BBY>),[^Date-2] the Antolus Base was [raided](<https://starwars.fandom.com/wiki/Raid_on_the_Antolus_Base>) by [[Pirate|pirates]] and a [call](<https://starwars.fandom.com/wiki/Distress_signal>) was sent to the [Jedi temple](<https://starwars.fandom.com/wiki/Batuu_Jedi_temple>) on[^Pathfinders-6-1] the [Outer Rim](<https://starwars.fandom.com/wiki/Outer_Rim_Territories>) [planet](<https://starwars.fandom.com/wiki/Planet>)[^Encyclopedia-3] [[Batuu]] requiring urgent assistance. A [Jedi](<https://starwars.fandom.com/wiki/Unidentified_Jedi_(Batuu)>) then reported the call to three [Jedi Masters](<https://starwars.fandom.com/wiki/Jedi_Master>)—the [[Human|human]] [Rooper Nitani](<https://starwars.fandom.com/wiki/Rooper_Nitani>), the [[Twi'lek]][^Pathfinders-6-1] [Vix Fonnick](<https://starwars.fandom.com/wiki/Vix_Fonnick>),[^Pathfinders-2-4] and the [[Mirialan]] [Temesh](<https://starwars.fandom.com/wiki/Temesh>)—with Nitani suggesting they answer the call. Fonnick, Temesh, and Temesh's [[Padawan]]—the human [Anula](<https://starwars.fandom.com/wiki/Anula>)—then all agreed with Nitani.[^Pathfinders-6-1]
 
 ## Behind the scenes
 

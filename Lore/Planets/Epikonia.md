@@ -1,8 +1,8 @@
 ---
 title: "Epikonia"
 source: "https://starwars.fandom.com/wiki/Epikonia"
-revision: 15812153
-archived: 2026-12-02
+revision: 15895580
+archived: 2026-12-21
 categories:
   - "Category - Arboreal planets"
   - "Category - Canon articles"
@@ -29,7 +29,8 @@ terrain:
   - "Urban"
 other_species:
   - "Humans"
-  - "RodiansBarbadelans"
+  - "Rodians"
+  - "Barbadelans"
 affiliation:
   - "Scourge"
 continuity: "Canon"
@@ -53,7 +54,7 @@ tags:
 > | Atmosphere | [Breathable](<https://starwars.fandom.com/wiki/Atmosphere>)[^Star-Wars-40-3] |
 > | Terrain | • [Forests](<https://starwars.fandom.com/wiki/Forest>)[^Star-Wars-40-3]<br>• Grasslands[^Dark-Droids-4-4]<br>• Urban[^Star-Wars-40-3] |
 > | **Societal information** | |
-> | Other species | [[Human\|Humans]][^Star-Wars-40-3]<br>[[Rodian\|Rodians]][^Star-Wars-40-3][[Barbadelan\|Barbadelans]][^Star-Wars-40-3] |
+> | Other species | • [[Human\|Humans]][^Star-Wars-40-3]<br>• [[Rodian\|Rodians]][^Star-Wars-40-3]<br>• [[Barbadelan\|Barbadelans]][^Star-Wars-40-3] |
 > | Major cities | Unidentified city[^Star-Wars-40-3] |
 > | Affiliation | [Scourge](<https://starwars.fandom.com/wiki/Scourge>)[^Dark-Droids-4-4] |
 

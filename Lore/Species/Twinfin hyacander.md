@@ -1,8 +1,8 @@
 ---
 title: "Twinfin hyacander"
 source: "https://starwars.fandom.com/wiki/Twinfin_hyacander"
-revision: 14952890
-archived: 2026-12-03
+revision: 15887283
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Creatures of Ahch-To"

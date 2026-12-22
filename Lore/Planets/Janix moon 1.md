@@ -1,8 +1,8 @@
 ---
 title: "Janix moon 1"
 source: "https://starwars.fandom.com/wiki/Janix_moon_1"
-revision: 15711723
-archived: 2026-12-02
+revision: 15889374
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Janix locations"
@@ -10,7 +10,7 @@ categories:
 region:
   - "Mid Rim Territories"
 system:
-  - "Janix's star system"
+  - "Janix star system"
 terrain:
   - "Jungles"
   - "Rock pillars"
@@ -28,7 +28,7 @@ tags:
 > |---|---|
 > | **Astrographical information** | |
 > | Region | [Mid Rim Territories](<https://starwars.fandom.com/wiki/Mid_Rim_Territories>)[^Shadow-of-Maul-1-1] |
-> | System | [Janix's star system](<https://starwars.fandom.com/wiki/Janix's_star_system>)[^Shadow-of-Maul-1-1] |
+> | System | [Janix star system](<https://starwars.fandom.com/wiki/Janix_star_system>)[^Shadow-of-Maul-1-1] |
 > | **Physical information** | |
 > | Terrain | • [Jungles](<https://starwars.fandom.com/wiki/Jungle>)[^MSL2-2]<br>• Rock pillars[^MSL2-2] |
 > | **Societal information** | |

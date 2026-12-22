@@ -1,8 +1,8 @@
 ---
 title: "Rishi"
 source: "https://starwars.fandom.com/wiki/Rishi"
-revision: 15834669
-archived: 2026-12-02
+revision: 15890444
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Galactic Republic planets"
@@ -99,6 +99,7 @@ Rishi first appeared in the new *[Star Wars](<https://starwars.fandom.com/wiki/S
 - [Where in the Galaxy Are the Worlds of *Rogue One*?](<https://starwars.fandom.com/wiki/Where_in_the_Galaxy_Are_the_Worlds_of_Rogue_One?>) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([article](https://www.starwars.com/news/where-in-the-galaxy-are-the-worlds-of-rogue-one)) ([backup link](https://web.archive.org/web/20191010040646/https://www.starwars.com/news/where-in-the-galaxy-are-the-worlds-of-rogue-one))
 - *[Star Wars: The Visual Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars:_The_Visual_Encyclopedia>)*
 - *[Star Wars: Galaxy's Edge: Traveler's Guide to Batuu](<https://starwars.fandom.com/wiki/Star_Wars:_Galaxy's_Edge:_Traveler's_Guide_to_Batuu>)*
+- *[Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars:_Character_Encyclopedia_-_Join_the_Battle!>)*
 - *[Star Wars Droids Guide to a Galaxy Far, Far Away](<https://starwars.fandom.com/wiki/Star_Wars_Droids_Guide_to_a_Galaxy_Far,_Far_Away>)*
 - "[Mustafar and Other Planets in the Outer Rim](<https://starwars.fandom.com/wiki/Mustafar_and_Other_Planets_in_the_Outer_Rim>)" — *[Star Wars Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_(series)>)*
 - [*Star Wars* Galaxy Map poster](<https://starwars.fandom.com/wiki/Star_Wars_Galaxy_Map_(poster)>) (also [published on StarWars.com](https://web.archive.org/web/20220528154744/https://www.starwars.com/news/swca-2022-lucasfilm-publishing-behind-the-page-panel)) (Appears as point(s) on [galactic](<https://starwars.fandom.com/wiki/The_galaxy>) map(s))
@@ -131,4 +132,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Rishi)
 
 - Related categories:
-- Rishi locations
+- [Rishi locations](<https://starwars.fandom.com/wiki/Category:Rishi_locations>)

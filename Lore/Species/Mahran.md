@@ -1,8 +1,8 @@
 ---
 title: "Mahran"
 source: "https://starwars.fandom.com/wiki/Mahran"
-revision: 15816256
-archived: 2026-12-02
+revision: 15895697
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Extinct sentient species"
@@ -21,7 +21,7 @@ tags:
 > | **Biological classification** | |
 > | Designation | [Sentient](<https://starwars.fandom.com/wiki/Sentience>)[^Dark-Disciple-1] |
 > | **Physical characteristics** | |
-> | Distinctions | • Four-fingered [[Limb\|hands]][^Dark-Disciple-1]<br>• Vulpine ears[^Dark-Disciple-1]<br>• Keen sense of smell[^Dark-Disciple-1]<br>• [venomous](<https://starwars.fandom.com/wiki/Poison>) stinger[^Dark-Disciple-1] |
+> | Distinctions | • Four-fingered [[Limb\|hands]][^Dark-Disciple-1]<br>• Vulpine ears[^Dark-Disciple-1]<br>• Keen sense of smell[^Dark-Disciple-1]<br>• [Venomous](<https://starwars.fandom.com/wiki/Poison>) stinger[^Dark-Disciple-1] |
 > | **Sociocultural characteristics** | |
 > | Point of origin | [[Mahranee]][^Dark-Disciple-1] |
 
@@ -52,4 +52,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Mahrano)
 
 - Related categories:
-- Mahran
+- [Mahran](<https://starwars.fandom.com/wiki/Category:Mahran>)

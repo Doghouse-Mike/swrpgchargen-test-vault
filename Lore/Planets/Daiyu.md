@@ -1,8 +1,8 @@
 ---
 title: "Daiyu"
 source: "https://starwars.fandom.com/wiki/Daiyu"
-revision: 15811403
-archived: 2026-12-02
+revision: 15885948
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Galactic Empire planets"
@@ -102,7 +102,7 @@ Around [33 BBY](<https://starwars.fandom.com/wiki/33_BBY>)[^33-BBY-10], [Vigor S
 
 In [9 BBY](<https://starwars.fandom.com/wiki/9_BBY>),[^KenobiDate-12] [Third Sister](<https://starwars.fandom.com/wiki/Reva_Sevander>) of the [Inquisitorius](<https://starwars.fandom.com/wiki/Inquisitorius>) devised a plan to lure [Jedi Master](<https://starwars.fandom.com/wiki/Jedi_Master>) [Obi-Wan Kenobi](<https://starwars.fandom.com/wiki/Obi-Wan_Kenobi>) out of hiding by learning of his relationship with [[Senator]] [Bail Organa](<https://starwars.fandom.com/wiki/Bail_Prestor_Organa>). The Third Sister had [Vect Nokru](<https://starwars.fandom.com/wiki/Vect_Nokru>) and his [gang](<https://starwars.fandom.com/wiki/Black_Mask>) [kidnap](<https://starwars.fandom.com/wiki/Ambush_on_Alderaan>) Organa's daughter [Leia](<https://starwars.fandom.com/wiki/Leia_Skywalker_Organa_Solo>).[^Part-I-13] Kenobi tracked the gang to Daiyu, where [con artist](<https://starwars.fandom.com/wiki/Con_artist>) [Haja Estree](<https://starwars.fandom.com/wiki/Haja_Estree>) helped him locate Leia in a cell in the back of a spice laboratory. Despite a hefty bounty placed on his head by the Third Sister and the intervention of the [Fifth Brother](<https://starwars.fandom.com/wiki/Fifth_Brother>), [Fourth Sister](<https://starwars.fandom.com/wiki/Fourth_Sister>), and [Grand Inquisitor](<https://starwars.fandom.com/wiki/Grand_Inquisitor>), Kenobi managed to escape the planet with Leia.[^Part-II-5]
 
-Sometime after [5 ABY](<https://starwars.fandom.com/wiki/5_ABY>),[^Date-14] agents of the [New Republic's](<https://starwars.fandom.com/wiki/New_Republic>) [Department of Artifacts and Archival Goods Retrieval](<https://starwars.fandom.com/wiki/Department_of_Artifacts_and_Archival_Goods_Retrieval>) tracked artifact dealer [Baff Baksheen](<https://starwars.fandom.com/wiki/Baff_Baksheen>) — and the Luovian Gauntlet he had been attempting to sell — to Daiyu. After two teams of D.A.G.G.R. agents went missing while investigating Baksheen, the Department sent [Chelli Lona Aphra](<https://starwars.fandom.com/wiki/Chelli_Lona_Aphra>) and [Luke Skywalker](<https://starwars.fandom.com/wiki/Luke_Skywalker>) to retrieve the gauntlet. The two confronted Baksheen in a cantina in Daiyu City. During the ensuing scuffle, the gauntlet bonded itself to Skywalker's mechanical hand and began to emit dangerous energies. However, Aphra was able to remove the gauntlet, which the two of them returned safely to the D.A.G.G.R.'s custody.[^Doctor-Aphra-1-15]
+Sometime after [5 ABY](<https://starwars.fandom.com/wiki/5_ABY>),[^Date-14] agents of the [New Republic's](<https://starwars.fandom.com/wiki/New_Republic>) [Department of Artifacts and Archival Goods Retrieval](<https://starwars.fandom.com/wiki/Department_of_Artifacts_and_Archival_Goods_Retrieval>) tracked artifact dealer [Baff Baksheen](<https://starwars.fandom.com/wiki/Baff_Baksheen>) — and the Luovian Gauntlet he had been attempting to sell — to Daiyu. After two teams of D.A.A.G.R. agents went missing while investigating Baksheen, the Department sent [Chelli Lona Aphra](<https://starwars.fandom.com/wiki/Chelli_Lona_Aphra>) and [Luke Skywalker](<https://starwars.fandom.com/wiki/Luke_Skywalker>) to retrieve the gauntlet. The two confronted Baksheen in a cantina in Daiyu City. During the ensuing scuffle, the gauntlet bonded itself to Skywalker's mechanical hand and began to emit dangerous energies. However, Aphra was able to remove the gauntlet, which the two of them returned safely to the D.A.A.G.R.'s custody.[^Doctor-Aphra-1-15]
 
 ## Behind the scenes
 

@@ -1,8 +1,8 @@
 ---
 title: "Tsaokallus"
 source: "https://starwars.fandom.com/wiki/Tsaokallus"
-revision: 15834690
-archived: 2026-12-02
+revision: 15889308
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Galactic Republic planets"
@@ -19,6 +19,8 @@ sector:
 system:
   - "Tsaokallus system"
 grid_square: "R-8"
+trade_routes:
+  - "Perlemian Trade Route"
 class:
   - "Terrestrial"
 other_species:
@@ -38,6 +40,7 @@ tags:
 > | Sector | [Talcene sector](<https://starwars.fandom.com/wiki/Talcene_sector>)[^Appendix-3] |
 > | System | [Tsaokallus system](<https://starwars.fandom.com/wiki/Tsaokallus_system>)[^Appendix-3] |
 > | Grid square | [R-8](<https://starwars.fandom.com/wiki/Standard_Galactic_Grid>)[^Appendix-3] |
+> | Trade routes | [Perlemian Trade Route](<https://starwars.fandom.com/wiki/Perlemian_Trade_Route>)[^MOF-1] |
 > | **Physical information** | |
 > | Class | Terrestrial[^MOF-1] |
 > | **Societal information** | |
@@ -50,7 +53,7 @@ tags:
 > ―Bail Organa and Haki Zeophrine
 >
 
-**Tsaokallus** was a [planet](<https://starwars.fandom.com/wiki/Planet>) located in the [Mid Rim Territories](<https://starwars.fandom.com/wiki/Mid_Rim_Territories>) that was the [homeworld](<https://starwars.fandom.com/wiki/Homeworld>) of the [[Heptooinian]] [spy](<https://starwars.fandom.com/wiki/Spy>) [Haki Zeophrine](<https://starwars.fandom.com/wiki/Haki_Zeophrine>). It was located along the [Perlemian Trade Route](<https://starwars.fandom.com/wiki/Perlemian_Trade_Route>), a few parsecs off [[Metalorn]].[^MOF-1]
+**Tsaokallus** was a [planet](<https://starwars.fandom.com/wiki/Planet>) located in the [Mid Rim Territories](<https://starwars.fandom.com/wiki/Mid_Rim_Territories>) that was the [homeworld](<https://starwars.fandom.com/wiki/Homeworld>) of the [[Heptooinian]] [spy](<https://starwars.fandom.com/wiki/Spy>) [Haki Zeophrine](<https://starwars.fandom.com/wiki/Haki_Zeophrine>). It was located along the [Perlemian Trade Route](<https://starwars.fandom.com/wiki/Perlemian_Trade_Route>), a few [parsecs](<https://starwars.fandom.com/wiki/Parsec>) off [[Metalorn]].[^MOF-1]
 
 ## Appearances
 

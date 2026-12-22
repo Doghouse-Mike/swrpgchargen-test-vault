@@ -100,7 +100,7 @@ tags:
 > **Atmosphere:** Breathable  
 > **Climate:** Temperate  
 > **Terrain:** Forests, Jungles, Oceans, Industrial urban  
-> **Fauna:** [[Bay squid]], [[Bluevev glider]], [[Corellian gluttonbug]], [[Corellian hound]], [[Corellian sand panther]], [[Garsmelt]], [[Needlegawp]], Pulsar skate and 4 more  
+> **Fauna:** [[Bay squid]], [[Bluevev glider]], [[Corellian gluttonbug]], [[Corellian hound]], [[Corellian sand panther]], [[Garsmelt]], [[Needlegawp]], [[Pulsar skate (2)]] and 4 more  
 > **Flora:** [Tree](<https://starwars.fandom.com/wiki/Tree>)  
 
 > [!info] People & power
@@ -113,7 +113,7 @@ tags:
 > [!tip] Trade & places
 > **Exports:** Starships  
 > **Major cities:** [Coronet City](<https://starwars.fandom.com/wiki/Coronet_City>), [Capital](<https://starwars.fandom.com/wiki/Capital>), [Kor Vella](<https://starwars.fandom.com/wiki/Kor_Vella>), [Tyrena](<https://starwars.fandom.com/wiki/Tyrena>), [Bela Vistal](<https://starwars.fandom.com/wiki/Bela_Vistal>), [Doaba Guerfel](<https://starwars.fandom.com/wiki/Doaba_Guerfel>)  
-> **Points of interest:** [Bottoms](<https://starwars.fandom.com/wiki/Bottoms>), [Gilded Descent Casino](<https://starwars.fandom.com/wiki/Gilded_Descent_Casino>), Imperial training center, [Navigation institute](<https://starwars.fandom.com/wiki/Navigation_institute>), [Santhe Shipyards](<https://starwars.fandom.com/wiki/Santhe_Shipyards>), [Facility 301G](<https://starwars.fandom.com/wiki/Facility_301G>), [Unbroken Clan Palace](<https://starwars.fandom.com/wiki/Unbroken_Clan_Palace>), [YT-Series Warranty and Repair Shipyard B33](<https://starwars.fandom.com/wiki/YT-Series_Warranty_and_Repair_Shipyard_B33>)  
+> **Points of interest:** [Bottoms](<https://starwars.fandom.com/wiki/Bottoms>), [Gilded Descent Casino](<https://starwars.fandom.com/wiki/Gilded_Descent_Casino>), [Imperial training center (2)](<https://starwars.fandom.com/wiki/Imperial_training_center>), [Navigation institute](<https://starwars.fandom.com/wiki/Navigation_institute>), [Santhe Shipyards](<https://starwars.fandom.com/wiki/Santhe_Shipyards>), [Facility 301G](<https://starwars.fandom.com/wiki/Facility_301G>), [Unbroken Clan Palace](<https://starwars.fandom.com/wiki/Unbroken_Clan_Palace>), [YT-Series Warranty and Repair Shipyard B33](<https://starwars.fandom.com/wiki/YT-Series_Warranty_and_Repair_Shipyard_B33>)  
 
 ## Through the eras
 

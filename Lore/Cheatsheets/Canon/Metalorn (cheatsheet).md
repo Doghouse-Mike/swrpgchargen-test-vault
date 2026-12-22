@@ -10,6 +10,8 @@ sector:
 system:
   - "Metalorn system"
 grid_square: "R-8"
+terrain:
+  - "Trash, scrap"
 affiliation:
   - "Techno Union"
   - "Confederacy of Independent Systems"
@@ -45,6 +47,7 @@ tags:
 
 > [!note] World
 > **Class:** Terrestrial  
+> **Terrain:** Trash, scrap  
 
 > [!info] People & power
 > **Other species:** Skakoans  

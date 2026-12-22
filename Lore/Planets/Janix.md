@@ -1,8 +1,8 @@
 ---
 title: "Janix"
 source: "https://starwars.fandom.com/wiki/Janix"
-revision: 15827147
-archived: 2026-12-02
+revision: 15889357
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Galactic Empire planets"
@@ -10,7 +10,7 @@ categories:
 region:
   - "Mid Rim Territories"
 system:
-  - "Janix's star system"
+  - "Janix star system"
 moons:
   - "At least 2"
   - "A moon"
@@ -60,7 +60,7 @@ tags:
 > |---|---|
 > | **Astrographical information** | |
 > | Region | [Mid Rim Territories](<https://starwars.fandom.com/wiki/Mid_Rim_Territories>)[^Shadow-of-Maul-1-1] |
-> | System | [Janix's star system](<https://starwars.fandom.com/wiki/Janix's_star_system>)[^Shadow-of-Maul-1-1] |
+> | System | [Janix star system](<https://starwars.fandom.com/wiki/Janix_star_system>)[^Shadow-of-Maul-1-1] |
 > | Moons | • At least 2[^MSL2-2]<br>• A [[Janix moon 1\|moon]][^MSL2-2]<br>• A moon[^MSL2-2] |
 > | **Physical information** | |
 > | Terrain | • [Mountains](<https://starwars.fandom.com/wiki/Mountain>)[^Teaser-Trailer-3]<br>• [Jungles](<https://starwars.fandom.com/wiki/Jungle>)[^Welcome-to-Janix-4] |
@@ -176,4 +176,4 @@ In other languages
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%B8%E3%83%A3%E3%83%8B%E3%83%83%E3%82%AF%E3%82%B9)
 
 - Related categories:
-- Janix locations
+- [Janix locations](<https://starwars.fandom.com/wiki/Category:Janix_locations>)

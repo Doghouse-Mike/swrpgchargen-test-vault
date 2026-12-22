@@ -3,8 +3,8 @@ title: "Hays Minor"
 aliases:
   - "Haysian"
 source: "https://starwars.fandom.com/wiki/Hays_Minor"
-revision: 15814464
-archived: 2026-12-02
+revision: 15892150
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - First Order planets"
@@ -65,7 +65,7 @@ tags:
 > | Other species | [[Human\|Humans]][^Age-of-Resistance-5] |
 > | Demonym | Haysian[^Cobalt-Squadron-3] |
 > | Major cities | • [Orwan Port](<https://starwars.fandom.com/wiki/Orwan_Port>)[^Bomber-Command-1]<br>• [Sebris Alpha](<https://starwars.fandom.com/wiki/Sebris_Alpha>)[^Bomber-Command-1]<br>• [Sebris Beta](<https://starwars.fandom.com/wiki/Sebris_Beta>)[^Bomber-Command-1]<br>• [Sebris Gamma](<https://starwars.fandom.com/wiki/Sebris_Gamma>)[^Bomber-Command-1] |
-> | Major exports | [Crystalline](<https://starwars.fandom.com/wiki/Crystal>) [ore](<https://starwars.fandom.com/wiki/Ore>)[^Bomber-Command-1]<br>[Haysian smelt](<https://starwars.fandom.com/wiki/Haysian_smelt>) |
+> | Major exports | • [Crystalline](<https://starwars.fandom.com/wiki/Crystal>) [ore](<https://starwars.fandom.com/wiki/Ore>)[^Bomber-Command-1]<br>• [Haysian smelt](<https://starwars.fandom.com/wiki/Haysian_smelt>) |
 > | Affiliation | [First Order](<https://starwars.fandom.com/wiki/First_Order>)[^Cobalt-Squadron-3] |
 
 **Hays Minor** was a [planet](<https://starwars.fandom.com/wiki/Planet>) in the [Otomok system](<https://starwars.fandom.com/wiki/Otomok_system>) that was the [homeworld](<https://starwars.fandom.com/wiki/Homeworld>) of [Rose](<https://starwars.fandom.com/wiki/Rose_Tico>) and [Paige Tico](<https://starwars.fandom.com/wiki/Paige_Tico>).[^Cobalt-Squadron-3] Prior to the pair joining the [Resistance](<https://starwars.fandom.com/wiki/Resistance>), the [First Order](<https://starwars.fandom.com/wiki/First_Order>) used the world to test weapons after stripping it of its [Haysian smelt](<https://starwars.fandom.com/wiki/Haysian_smelt>) and also stole [children](<https://starwars.fandom.com/wiki/Youngling>) to become [stormtroopers](<https://starwars.fandom.com/wiki/First_Order_stormtrooper>).[^TLJVD-6] After the First Order's arrival, the once quiet and unspoiled planet became dark and polluted.[^Age-of-Resistance-5]
@@ -126,4 +126,4 @@ In other languages
 - [português](https://starwars.fandom.com/pt/wiki/Hays_Minor)
 
 - Related categories:
-- Hays Minor locations
+- [Hays Minor locations](<https://starwars.fandom.com/wiki/Category:Hays_Minor_locations>)

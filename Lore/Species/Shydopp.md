@@ -1,8 +1,8 @@
 ---
 title: "Shydopp"
 source: "https://starwars.fandom.com/wiki/Shydopp"
-revision: 15568033
-archived: 2026-12-03
+revision: 15898465
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Outer Rim Territories sentient species"
@@ -30,7 +30,12 @@ tags:
 > | **Sociocultural characteristics** | |
 > | Point of origin | [[Morak]][^MVG-2] |
 
-**Shydopps** were a [sentient](<https://starwars.fandom.com/wiki/Sentience>) [[Species|species]] from the [planet](<https://starwars.fandom.com/wiki/Planet>) [[Morak]].[^MVG-2] After the fall of the [Empire](<https://starwars.fandom.com/wiki/Galactic_Empire>), [Shydopp pirates](<https://starwars.fandom.com/wiki/Shydopp_pirates>) attacked shipments of [rhydonium](<https://starwars.fandom.com/wiki/Rhydonium>) being delivered to an [Imperial remnant](<https://starwars.fandom.com/wiki/Morak_Imperial_remnants>), as well as [Din Djarin](<https://starwars.fandom.com/wiki/Din_Djarin>) and [Migs Mayfeld](<https://starwars.fandom.com/wiki/Migs_Mayfeld>), who were disguised as members of the remnant.[^Chapter-15-The-Believer-1] The Shydopp [Vorg Alsum](<https://starwars.fandom.com/wiki/Vorg_Alsum>) was a [prisoner](<https://starwars.fandom.com/wiki/Prisoner>) of the [New Republic](<https://starwars.fandom.com/wiki/New_Republic>).[^Chapter-14-3] Another Shydopp served as a [fighter](<https://starwars.fandom.com/wiki/Starfighter>) [[Pilot|pilot]] in [Gorian Shard](<https://starwars.fandom.com/wiki/Gorian_Shard>)'s [crew](<https://starwars.fandom.com/wiki/Gorian_Shard's_pirate_crew>).[^Chapter-17-4]
+> "*Like this one time, a crew of Shydopp pirates came to my stand and ordered a big batch of this cheesy, golden roasted veg. They loved it so much that they left me a treasure map as a tip! Now I just gotta figure out how to get to Morak.*"
+>
+> ―[Hugo Durant](<https://starwars.fandom.com/wiki/Hugo_Durant>)
+>
+
+**Shydopps** were a [sentient](<https://starwars.fandom.com/wiki/Sentience>) [[Species|species]] from the [planet](<https://starwars.fandom.com/wiki/Planet>) [[Morak]].[^MVG-2] After the fall of the [Empire](<https://starwars.fandom.com/wiki/Galactic_Empire>), [Shydopp pirates](<https://starwars.fandom.com/wiki/Shydopp_pirates>) attacked shipments of [rhydonium](<https://starwars.fandom.com/wiki/Rhydonium>) being delivered to an [Imperial remnant](<https://starwars.fandom.com/wiki/Morak_Imperial_remnants>), as well as [Din Djarin](<https://starwars.fandom.com/wiki/Din_Djarin>) and [Migs Mayfeld](<https://starwars.fandom.com/wiki/Migs_Mayfeld>), who were disguised as members of the remnant.[^Chapter-15-The-Believer-1] The Shydopp [Vorg Alsum](<https://starwars.fandom.com/wiki/Vorg_Alsum>) was a [prisoner](<https://starwars.fandom.com/wiki/Prisoner>) of the [New Republic](<https://starwars.fandom.com/wiki/New_Republic>).[^Chapter-14-4] Another Shydopp served as a [fighter](<https://starwars.fandom.com/wiki/Starfighter>) [[Pilot|pilot]] in [Gorian Shard](<https://starwars.fandom.com/wiki/Gorian_Shard>)'s [crew](<https://starwars.fandom.com/wiki/Gorian_Shard's_pirate_crew>).[^Chapter-17-5]
 
 ## Appearances
 
@@ -75,13 +80,15 @@ tags:
 - *[Star Wars: The Mandalorian Handbook](<https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian_Handbook>)* (First identified as Shydopp)
 - *[Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia:_The_Comprehensive_Guide_to_the_Star_Wars_Galaxy>)*
 - *[Star Wars: The Mandalorian Visual Guide](<https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian_Visual_Guide>)*
+- *[Star Wars: The Mandalorian Cookbook](<https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian_Cookbook>)*
 
 ## Notes and references
 
 [^Chapter-15-The-Believer-1]: ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[Star Wars: The Mandalorian](<https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian>)* — "[Chapter 15: The Believer](<https://starwars.fandom.com/wiki/Chapter_15:_The_Believer>)"
 [^MVG-2]: *[Star Wars: The Mandalorian Visual Guide](<https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian_Visual_Guide>)*
-[^Chapter-14-3]: ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[Star Wars: The Mandalorian](<https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian>)* — "[Chapter 14: The Tragedy](<https://starwars.fandom.com/wiki/Chapter_14:_The_Tragedy>)"
-[^Chapter-17-4]: ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[Star Wars: The Mandalorian](<https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian>)* — "[Chapter 17: The Apostate](<https://starwars.fandom.com/wiki/Chapter_17:_The_Apostate>)"
+[^Cookbook-3]: *[Star Wars: The Mandalorian Cookbook](<https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian_Cookbook>)*
+[^Chapter-14-4]: ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[Star Wars: The Mandalorian](<https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian>)* — "[Chapter 14: The Tragedy](<https://starwars.fandom.com/wiki/Chapter_14:_The_Tragedy>)"
+[^Chapter-17-5]: ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[Star Wars: The Mandalorian](<https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian>)* — "[Chapter 17: The Apostate](<https://starwars.fandom.com/wiki/Chapter_17:_The_Apostate>)"
 
 In other languages
 
@@ -92,4 +99,4 @@ In other languages
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%B7%E3%83%A3%E3%82%A4%E3%83%89%E3%83%83%E3%83%97)
 
 - Related categories:
-- Shydopps
+- [Shydopps](<https://starwars.fandom.com/wiki/Category:Shydopps>)

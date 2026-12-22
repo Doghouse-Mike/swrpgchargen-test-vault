@@ -46,7 +46,7 @@ tags:
 
 ## Behind the scenes
 
-In the current *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [canon](<https://starwars.fandom.com/wiki/Canon>), Sulon was mentioned in "[Scarif and Other Planets in the Outer Rim](<https://starwars.fandom.com/wiki/Scarif_and_Other_Planets_in_the_Outer_Rim>)," a part of [De Agostini](<https://starwars.fandom.com/wiki/De_Agostini>)'s [*Star Wars Encyclopedia*](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_(series)>) series[^Scarif-1] released on [July 20](<https://starwars.fandom.com/wiki/July_20>), [2021](<https://starwars.fandom.com/wiki/2021>).[^De-Agostini-7]
+In the current *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [canon](<https://starwars.fandom.com/wiki/Canon>), Sulon was mentioned in "[Scarif and Other Planets in the Outer Rim](<https://starwars.fandom.com/wiki/Scarif_and_Other_Planets_in_the_Outer_Rim>)," a part of De Agostini's [*Star Wars Encyclopedia*](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_(series)>) series[^Scarif-1] released on [July 20](<https://starwars.fandom.com/wiki/July_20>), [2021](<https://starwars.fandom.com/wiki/2021>).[^De-Agostini-7]
 
 ## Appearances
 
@@ -66,7 +66,7 @@ In the current *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [cano
 [^TFABG-4]: Based on corresponding information [[Sullust]] from [*Star Wars: The Force Awakens* Beginner Game](<https://starwars.fandom.com/wiki/Star_Wars:_The_Force_Awakens_Beginner_Game>)
 [^Smuggler-s-Guide-5]: Based on corresponding information [[Sullust]] from *[Star Wars: Smuggler's Guide](<https://starwars.fandom.com/wiki/Star_Wars:_Smuggler's_Guide>)*
 [^Moving-Target-6]: Based on corresponding information [[Sullust]] from *[Moving Target: A Princess Leia Adventure](<https://starwars.fandom.com/wiki/Moving_Target:_A_Princess_Leia_Adventure>)*
-[^De-Agostini-7]: [Star Wars Encyclopedia](https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars) on [De Agostini](<https://starwars.fandom.com/wiki/De_Agostini>)'s [official Spain website](https://www.planetadeagostini.es) ([backup link](https://web.archive.org/web/20240720071359/https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars))
+[^De-Agostini-7]: [Star Wars Encyclopedia](https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars) on De Agostini's [official Spain website](https://www.planetadeagostini.es) ([backup link](https://web.archive.org/web/20240720071359/https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars))
 
 - Related categories:
 - Battles of Sulon

@@ -6,6 +6,8 @@ region:
 system:
   - "Colla system"
 grid_square: "N-9"
+climate:
+  - "Tropics (equatorial)"
 native_species:
   - "Colicoid"
 exports:
@@ -50,7 +52,8 @@ tags:
 > **Orbital position:** 4  
 
 > [!note] World
-> **Fauna:** [[Toothspike raptor]]  
+> **Climate:** Tropics (equatorial)  
+> **Fauna:** [[Pisto (2)]], [[Toothspike raptor]]  
 
 > [!info] People & power
 > **Native species:** Colicoid  

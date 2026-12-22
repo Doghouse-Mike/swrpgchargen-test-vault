@@ -3,8 +3,8 @@ title: "Nos monster"
 aliases:
   - "Nos Monster"
 source: "https://starwars.fandom.com/wiki/Nos_monster"
-revision: 15827827
-archived: 2026-12-02
+revision: 15890477
+archived: 2026-12-21
 categories:
   - "Category - Aquatic creatures"
   - "Category - Canon articles"
@@ -115,4 +115,5 @@ In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Monstruo_Nos)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%8E%E3%82%A6%E3%82%B9%E3%83%BB%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC)
+- [polski](https://www.ossus.pl/biblioteka/Potw%C3%B3r_nos)
 - [português](https://starwars.fandom.com/pt/wiki/Monstro_nos)

@@ -70,7 +70,7 @@ tags:
 > **Affiliation:** [Galactic Republic - Legends](<https://starwars.fandom.com/wiki/Galactic_Republic/Legends>), [Trade Federation - Legends](<https://starwars.fandom.com/wiki/Trade_Federation/Legends>), [Baktoid Armor Workshop - Legends](<https://starwars.fandom.com/wiki/Baktoid_Armor_Workshop/Legends>), [Techno Union - Legends](<https://starwars.fandom.com/wiki/Techno_Union/Legends>), [Order of the Sith Lords](<https://starwars.fandom.com/wiki/Order_of_the_Sith_Lords>), [Confederacy of Independent Systems - Legends](<https://starwars.fandom.com/wiki/Confederacy_of_Independent_Systems/Legends>), [Zann Consortium - Legends](<https://starwars.fandom.com/wiki/Zann_Consortium/Legends>)  
 
 > [!tip] Trade & places
-> **Points of interest:** Hypori droid factory  
+> **Points of interest:** [Hypori droid factory (2)](<https://starwars.fandom.com/wiki/Hypori_droid_factory>)  
 
 ## Through the eras
 

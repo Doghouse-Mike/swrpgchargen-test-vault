@@ -3,6 +3,8 @@ planet: "Ooo-sek"
 continuity: "Legends"
 region:
   - "Mid Rim - Legends"
+  - "Trailing Sectors - Legends"
+  - "The Slice - Legends"
 sector:
   - "Daimar sector - Legends"
 system:
@@ -11,15 +13,12 @@ grid_square: "Q-16"
 terrain:
   - "Swamps"
   - "Jungles"
-native_species:
-  - "Yo'uqiol"
-native_species_names:
-  - "Yo'uqiol"
 species_names:
-  - "Yo'uqiol"
   - "Rodian - Legends"
 place_names:
   - "Mid Rim - Legends"
+  - "Trailing Sectors - Legends"
+  - "The Slice - Legends"
   - "Daimar sector - Legends"
   - "Ooo-sek system - Legends"
 eras_covered: 0
@@ -31,17 +30,17 @@ tags:
 
 > [!abstract] Location
 > **Grid square:** Q-16  
-> **Region:** [Mid Rim - Legends](<https://starwars.fandom.com/wiki/Mid_Rim/Legends>)  
+> **Region:** [Mid Rim - Legends](<https://starwars.fandom.com/wiki/Mid_Rim/Legends>), [Trailing Sectors - Legends](<https://starwars.fandom.com/wiki/Trailing_Sectors/Legends>), [The Slice - Legends](<https://starwars.fandom.com/wiki/The_Slice/Legends>)  
 > **Sector:** [Daimar sector - Legends](<https://starwars.fandom.com/wiki/Daimar_sector/Legends>)  
 > **System:** [Ooo-sek system - Legends](<https://starwars.fandom.com/wiki/Ooo-sek_system/Legends>)  
 
 > [!note] World
+> **Class:** Terrestrial  
 > **Terrain:** Swamps, Jungles  
+> **Flora:** [Yo'uqiol](<https://starwars.fandom.com/wiki/Yo'uqiol>), [Plant - Legends](<https://starwars.fandom.com/wiki/Plant/Legends>)  
 
 > [!info] People & power
-> **Native species:** Yo'uqiol  
 > **Other species:** Rodians  
-> **Languages:** [Rodese - Legends](<https://starwars.fandom.com/wiki/Rodese/Legends>)  
 
 ## Through the eras
 

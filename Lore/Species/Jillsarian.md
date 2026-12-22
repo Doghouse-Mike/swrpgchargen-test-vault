@@ -1,8 +1,8 @@
 ---
 title: "Jillsarian"
 source: "https://starwars.fandom.com/wiki/Jillsarian"
-revision: 15711887
-archived: 2026-12-02
+revision: 15901030
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Outer Rim Territories sentient species"
@@ -27,8 +27,8 @@ tags:
 > | **Biological classification** | |
 > | Designation | [Sentient](<https://starwars.fandom.com/wiki/Sentience>)[^Encyclopedia-1] |
 > | **Physical characteristics** | |
-> | Skin color | Light |
-> | Distinctions | Four arms |
+> | Skin color | [Light](<https://starwars.fandom.com/wiki/Color>)[^Encyclopedia-1] |
+> | Distinctions | Four [[Limb\|arms]][^Encyclopedia-1] |
 > | **Sociocultural characteristics** | |
 > | Point of origin | [Jillsaria system](<https://starwars.fandom.com/wiki/Jillsaria_system>)[^Planetnamia-2] |
 
@@ -65,4 +65,4 @@ In other languages
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%B8%E3%83%AB%E3%82%B5%E3%83%AA%E3%82%A2%E3%83%B3)
 
 - Related categories:
-- Jillsarians
+- [Jillsarians](<https://starwars.fandom.com/wiki/Category:Jillsarians>)

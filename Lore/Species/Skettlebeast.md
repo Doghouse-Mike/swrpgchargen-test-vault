@@ -1,8 +1,8 @@
 ---
 title: "Skettlebeast"
 source: "https://starwars.fandom.com/wiki/Skettlebeast"
-revision: 14640048
-archived: 2026-12-03
+revision: 15906366
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Domesticated creatures"
@@ -11,6 +11,12 @@ kind: "Species"
 tags:
   - fandom/starwars
 ---
+> [!infobox|species] Skettlebeast
+> | | |
+> |---|---|
+> | **Physical characteristics** | |
+> | Distinctions | Multiple [tails](<https://starwars.fandom.com/wiki/Tail_(disambiguation)>)[^Outlaws-1] |
+
 > "*Mine was a skettlebeast. Common as dirt.*"
 >
 > ―Rooster Trace, to Kay Vess

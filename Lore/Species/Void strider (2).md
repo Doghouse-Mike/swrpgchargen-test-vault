@@ -4,8 +4,8 @@ aliases:
   - "Void strider"
   - "Void strider/Canon"
 source: "https://starwars.fandom.com/wiki/Void_strider"
-revision: 15724580
-archived: 2026-12-03
+revision: 15895157
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Creatures of unspecified biology"
@@ -68,7 +68,7 @@ During the [Clone Wars](<https://starwars.fandom.com/wiki/Clone_Wars>), [Colonel
 - [Monsters of *The Clone Wars*: A Season Five Bestiary](<https://starwars.fandom.com/wiki/Monsters_of_The_Clone_Wars>) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20200219012424/https://www.starwars.com/news/monsters-of-the-clone-wars-a-season-five-bestiary)) ([original link](https://www.starwars.com/news/monsters-of-the-clone-wars-a-season-five-bestiary) is obsolete) (First identified as void strider)
 - *[Star Wars: Absolutely Everything You Need to Know](<https://starwars.fandom.com/wiki/Star_Wars:_Absolutely_Everything_You_Need_to_Know>)*
 - [*Star Wars: Build the Millennium Falcon* 71](<https://starwars.fandom.com/wiki/Star_Wars:_Build_the_Millennium_Falcon_71>) [Starship Fact File: *Trident*-class Assault Ship](<https://starwars.fandom.com/wiki/Starship_Fact_File>)
-- [*Star Wars Helmet Collection*: First Order Engineer](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_68>) Databank A-Z: Pre Vizsla–Quinlan Vos
+- [*Star Wars Helmet Collection*: First Order Engineer](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_68>) Databank A-Z: Pre Vizsla–Quinlan Vos (First identified as Void Strider)
 - *[Star Wars: Absolutely Everything You Need to Know, Updated and Expanded](<https://starwars.fandom.com/wiki/Star_Wars:_Absolutely_Everything_You_Need_to_Know,_Updated_and_Expanded>)*
 - [*Star Wars: Build Your Own R2-D2* 84](<https://starwars.fandom.com/wiki/Star_Wars:_Build_Your_Own_R2-D2_84>) [Droid Directory: R2-D2 Astromech, Part 6](<https://starwars.fandom.com/wiki/Droid_Directory>)
 - ["A Different Approach" Episode Guide | The Bad Batch](https://www.starwars.com/series/the-bad-batch/a-different-approach-episode-guide) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20240229172557/https://www.starwars.com/series/the-bad-batch/a-different-approach-episode-guide))

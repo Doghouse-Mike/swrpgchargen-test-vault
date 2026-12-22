@@ -1,8 +1,8 @@
 ---
 title: "Ogoth Tiir"
 source: "https://starwars.fandom.com/wiki/Ogoth_Tiir"
-revision: 15624369
-archived: 2026-12-02
+revision: 15888896
+archived: 2026-12-21
 categories:
   - "Category - Astronomical objects in the Outer Rim Territories"
   - "Category - Atravis sector locations"
@@ -36,7 +36,7 @@ tags:
 
 ## Behind the scenes
 
-Ogoth Tiir was mentioned in the current *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [canon](<https://starwars.fandom.com/wiki/Canon>) in *[Servants of the Empire: The Secret Academy](<https://starwars.fandom.com/wiki/Servants_of_the_Empire:_The_Secret_Academy>)*, a [2015](<https://starwars.fandom.com/wiki/2015>) young readers book written by [Jason Fry](<https://starwars.fandom.com/wiki/Jason_Fry>).[^secret-2] In the [*Star Wars* Legends](<https://starwars.fandom.com/wiki/Star_Wars_Legends>) continuity, **Ogoth Tiir** was mentioned in *[Han Solo and the Corporate Sector Sourcebook](<https://starwars.fandom.com/wiki/Han_Solo_and_the_Corporate_Sector_Sourcebook>)*, a roleplaying guide written by [Michael Allen Horne](<https://starwars.fandom.com/wiki/Michael_Allen_Horne>) and published in [November](<https://starwars.fandom.com/wiki/November>) [1993](<https://starwars.fandom.com/wiki/1993>).[^HSCSS-3]
+Ogoth Tiir was mentioned in the current *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [canon](<https://starwars.fandom.com/wiki/Canon>) in *[Servants of the Empire: The Secret Academy](<https://starwars.fandom.com/wiki/Servants_of_the_Empire:_The_Secret_Academy>)*, a [2015](<https://starwars.fandom.com/wiki/2015>) young readers book written by [Jason Fry](<https://starwars.fandom.com/wiki/Jason_Fry>).[^secret-2] In the [*Star Wars* Legends](<https://starwars.fandom.com/wiki/Star_Wars_Legends>) continuity, [Ogoth Tiir](<https://starwars.fandom.com/wiki/Ogoth_Tiir/Legends>) was mentioned in *[Han Solo and the Corporate Sector Sourcebook](<https://starwars.fandom.com/wiki/Han_Solo_and_the_Corporate_Sector_Sourcebook>)*, a roleplaying guide written by [Michael Allen Horne](<https://starwars.fandom.com/wiki/Michael_Allen_Horne>) and published in [November](<https://starwars.fandom.com/wiki/November>) [1993](<https://starwars.fandom.com/wiki/1993>).[^HSCSS-3]
 
 ## Appearances
 

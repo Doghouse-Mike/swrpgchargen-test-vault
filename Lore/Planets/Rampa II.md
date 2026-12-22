@@ -1,8 +1,8 @@
 ---
 title: "Rampa II"
 source: "https://starwars.fandom.com/wiki/Rampa_II"
-revision: 15118633
-archived: 2026-12-02
+revision: 15906099
+archived: 2026-12-21
 categories:
   - "Category - Astronomical objects in the Outer Rim Territories"
   - "Category - Canon articles"
@@ -18,6 +18,7 @@ system:
   - "Rampa system"
 grid_square: "S-4"
 trade_routes:
+  - "Rampa Rapids (2)"
   - "Bubble Wink"
 points_of_interest:
   - "Port Hoshim"
@@ -36,7 +37,7 @@ tags:
 > | Sector | [Corporate Sector](<https://starwars.fandom.com/wiki/Corporate_Sector>)[^Smuggler-s-Guide-1] |
 > | System | [Rampa system](<https://starwars.fandom.com/wiki/Rampa_system>)[^Appendix-2] |
 > | Grid square | [S-4](<https://starwars.fandom.com/wiki/Standard_Galactic_Grid>)[^Appendix-2] |
-> | Trade routes | • Rampa Rapids[^Smuggler-s-Guide-1]<br>• [Bubble Wink](<https://starwars.fandom.com/wiki/Bubble_Wink>)[^Smuggler-s-Guide-1] |
+> | Trade routes | • [Rampa Rapids](<https://starwars.fandom.com/wiki/Rampa_Rapids>)[^Smuggler-s-Guide-1]<br>• [Bubble Wink](<https://starwars.fandom.com/wiki/Bubble_Wink>)[^Smuggler-s-Guide-1] |
 > | **Physical information** | |
 > | Points of interest | [Port Hoshim](<https://starwars.fandom.com/wiki/Port_Hoshim>)[^Smuggler-s-Guide-1] |
 > | **Societal information** | |
@@ -53,7 +54,7 @@ tags:
 
 Between [10 BBY](<https://starwars.fandom.com/wiki/10_BBY>) and [3 ABY](<https://starwars.fandom.com/wiki/3_ABY>),[^Date-3] [Han Solo](<https://starwars.fandom.com/wiki/Han_Solo>) and [Chewbacca](<https://starwars.fandom.com/wiki/Chewbacca>) worked with the [Briil Twins](<https://starwars.fandom.com/wiki/Briil_Twins>) to smuggle hundred bottles of [R'alla mineral water](<https://starwars.fandom.com/wiki/R'alla_mineral_water>) to the people of Rampa II. Solo hoped that they'll earn enough to get them off the [Red List](<https://starwars.fandom.com/wiki/Red_List>) and shake the debt collectors.[^Smuggler-s-Guide-1]
 
-Later, the pair were intercepted on the Rampa Rapids and imprisoned on Rampa II. Then the [smuggler](<https://starwars.fandom.com/wiki/Smuggler>) [Sana Starros](<https://starwars.fandom.com/wiki/Sana_Starros>), who wished to claim the belongings of her [husband](<https://starwars.fandom.com/wiki/Marriage>) [Han Solo](<https://starwars.fandom.com/wiki/Han_Solo>) and his co-[[Pilot|pilot]] [Chewbacca](<https://starwars.fandom.com/wiki/Chewbacca>), bribed [customs agent](<https://starwars.fandom.com/wiki/Customs_official>) of the [Rampa II Port Authority](<https://starwars.fandom.com/wiki/Rampa_II_Port_Authority>) [373-CR](<https://starwars.fandom.com/wiki/373-CR>), who approved Starros's merchandise claim form, allowing her to take the gear, which included the [book](<https://starwars.fandom.com/wiki/Book>) known as the *[Smuggler's Guide](<https://starwars.fandom.com/wiki/Smuggler's_Guide>)*, in which Starros wrote about bribing the agent.[^Smuggler-s-Guide-1]
+Later, the pair were intercepted on the [Rampa Rapids](<https://starwars.fandom.com/wiki/Rampa_Rapids>) and imprisoned on Rampa II. Then the [smuggler](<https://starwars.fandom.com/wiki/Smuggler>) [Sana Starros](<https://starwars.fandom.com/wiki/Sana_Starros>), who wished to claim the belongings of her [husband](<https://starwars.fandom.com/wiki/Marriage>) [Han Solo](<https://starwars.fandom.com/wiki/Han_Solo>) and his co-[[Pilot|pilot]] [Chewbacca](<https://starwars.fandom.com/wiki/Chewbacca>), bribed [customs agent](<https://starwars.fandom.com/wiki/Customs_official>) of the [Rampa II Port Authority](<https://starwars.fandom.com/wiki/Rampa_II_Port_Authority>) [373-CR](<https://starwars.fandom.com/wiki/373-CR>), who approved Starros's merchandise claim form, allowing her to take the gear, which included the [book](<https://starwars.fandom.com/wiki/Book>) known as the *[Smuggler's Guide](<https://starwars.fandom.com/wiki/Smuggler's_Guide>)*, in which Starros wrote about bribing the agent.[^Smuggler-s-Guide-1]
 
 ## Behind the scenes
 

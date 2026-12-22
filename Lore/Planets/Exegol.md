@@ -5,8 +5,8 @@ aliases:
   - "Exogul"
   - "Ixigul"
 source: "https://starwars.fandom.com/wiki/Exegol"
-revision: 15880918
-archived: 2026-12-02
+revision: 15887313
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Desert planets"
@@ -95,7 +95,7 @@ tags:
 > ―[C-3PO](<https://starwars.fandom.com/wiki/C-3PO>)
 >
 
-**Exegol**, also known as **Ixigul** in ancient texts, was a dark [desert](<https://starwars.fandom.com/wiki/Desert>) [planet](<https://starwars.fandom.com/wiki/Planet>) in the [Unknown Regions](<https://starwars.fandom.com/wiki/Unknown_Regions>) that served as a hidden redoubt world for the [Sith](<https://starwars.fandom.com/wiki/Sith>). Once a verdant and green world, the Sith laid waste to Exegol following their arrival in the [Old Republic-era](<https://starwars.fandom.com/wiki/Old_Republic-era>), leaving the planet barren and dead. Despite this, Exegol became a bastion for the Sith, serving as the Order's [throneworld](<https://starwars.fandom.com/wiki/Throneworld>) for a time, though the world still remained unknown even the most studious of [galactic](<https://starwars.fandom.com/wiki/The_galaxy>) [historian](<https://starwars.fandom.com/wiki/Historian>). According to legend, two [Sith Lords](<https://starwars.fandom.com/wiki/Sith_Lord>), [Darth Noctyss](<https://starwars.fandom.com/wiki/Darth_Noctyss>) and [Darth Sanguis](<https://starwars.fandom.com/wiki/Darth_Sanguis>), ventured to Exegol in their individual quests for [immortality](<https://starwars.fandom.com/wiki/Immortality>), which they achieved by transforming into twisted creatures left alone and immortal.
+**Exegol**, also known as **Ixigul** in ancient texts, was a dark [desert](<https://starwars.fandom.com/wiki/Desert>) [planet](<https://starwars.fandom.com/wiki/Planet>) in the [Unknown Regions](<https://starwars.fandom.com/wiki/Unknown_Regions>) that served as a hidden redoubt world for the [Sith](<https://starwars.fandom.com/wiki/Sith>). Once a verdant and green world, the Sith laid waste to Exegol following their arrival in the [Old Republic-era](<https://starwars.fandom.com/wiki/Age_of_the_Old_Republic>), leaving the planet barren and dead. Despite this, Exegol became a bastion for the Sith, serving as the Order's [throneworld](<https://starwars.fandom.com/wiki/Throneworld>) for a time, though the world still remained unknown even the most studious of [galactic](<https://starwars.fandom.com/wiki/The_galaxy>) [historians](<https://starwars.fandom.com/wiki/Historian>). According to legend, two [Sith Lords](<https://starwars.fandom.com/wiki/Sith_Lord>), [Darth Sanguis](<https://starwars.fandom.com/wiki/Darth_Sanguis>) and [Darth Noctyss](<https://starwars.fandom.com/wiki/Darth_Noctyss>), ventured to Exegol in their individual quests for [immortality](<https://starwars.fandom.com/wiki/Immortality>), which they achieved by transforming into twisted creatures left alone and immortal.
 
 By the [Imperial Era](<https://starwars.fandom.com/wiki/Imperial_Era>), the Sith-worshipping [cult](<https://starwars.fandom.com/wiki/Religion>) known as the [Sith Eternal](<https://starwars.fandom.com/wiki/Sith_Eternal>) established their headquarters at a [crumbling citadel](<https://starwars.fandom.com/wiki/Sith_Citadel>) on Exegol, having chosen the dead planet due to its remote location and obscurity. When the [Dark Lord of the Sith](<https://starwars.fandom.com/wiki/Dark_Lord_of_the_Sith>) [Darth Sidious](<https://starwars.fandom.com/wiki/Darth_Sidious>) made himself the ruler of the [Galactic Empire](<https://starwars.fandom.com/wiki/Galactic_Empire>)— and by extension, much of the [known galaxy](<https://starwars.fandom.com/wiki/Lesser_Space>)—, the Sith Lord intended for Exegol to become his permanent seat of power. To this end, Sidious modernized and automated Exegol's ancient [shipyards](<https://starwars.fandom.com/wiki/Shipyard>), and tasked the [Sith cultists](<https://starwars.fandom.com/wiki/Sith_cultist>) of the Sith Eternal to experiment with [cloning](<https://starwars.fandom.com/wiki/Cloning>), leading to the creation of several artificial constructs.
 
@@ -280,4 +280,4 @@ In other languages
 - [українська](https://starwars.fandom.com/uk/wiki/%D0%95%D0%BA%D0%B7%D0%B5%D2%91%D0%BE%D0%BB)
 
 - Related categories:
-- Exegol locations
+- [Exegol locations](<https://starwars.fandom.com/wiki/Category:Exegol_locations>)

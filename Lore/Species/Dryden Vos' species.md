@@ -1,14 +1,16 @@
 ---
 title: "Dryden Vos' species"
 source: "https://starwars.fandom.com/wiki/Dryden_Vos'_species"
-revision: 15883807
-archived: 2026-12-02
+revision: 15900498
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Human and Near-Human species"
 designation: "Sentient"
 classification:
   - "Near-human"
+diet:
+  - "Seafood, and other human diet components"
 skin_color:
   - "Light"
 continuity: "Canon"
@@ -29,12 +31,14 @@ tags:
 > | Hair color | [Blond](<https://starwars.fandom.com/wiki/Color>)[^Solo-2] |
 > | Eye color | Blue[^Solo-2] |
 > | Distinctions | • Color-changing facial markings[^Solo-2]<br>• [[Claw\|Clawed]] thumbs[^Solo-2] |
+> | **Sociocultural characteristics** | |
+> | Diet | Seafood, and other human diet components[^Solo-2] |
 
 [Dryden Vos](<https://starwars.fandom.com/wiki/Dryden_Vos>) was a member of a [[Near-human (2)|near-human]][^TOG-1] **species** which were nearly identical to baseline [[Human|humans]] with the exception of their facial markings, which would change [color](<https://starwars.fandom.com/wiki/Color>) when they were angry, and their [[Claw|clawed]] thumbs.[^Solo-2]
 
 ## Behind the scenes
 
-The species first appeared in the [2018](<https://starwars.fandom.com/wiki/2018>) [*Star Wars* Anthology film](<https://starwars.fandom.com/wiki/Star_Wars_Anthology_Series>) *[Solo: A Star Wars Story](<https://starwars.fandom.com/wiki/Solo:_A_Star_Wars_Story>)*.[^Solo-2] [Leland Chee](<https://starwars.fandom.com/wiki/Leland_Chee>), a member of the [Lucasfilm Story Group](<https://starwars.fandom.com/wiki/Lucasfilm_Story_Group>), hinted that [Naare](<https://starwars.fandom.com/wiki/Naare>), a character from *[LEGO Star Wars: The Freemaker Adventures](<https://starwars.fandom.com/wiki/LEGO_Star_Wars:_The_Freemaker_Adventures>)*, could be of the same species, given that she has similar markings to [Dryden](<https://starwars.fandom.com/wiki/Dryden_Vos>).[^Naare1-3]
+The species first appeared in the [2018](<https://starwars.fandom.com/wiki/2018>) [*Star Wars* Anthology film](<https://starwars.fandom.com/wiki/Star_Wars_Anthology_Series>) *[Solo: A Star Wars Story](<https://starwars.fandom.com/wiki/Solo:_A_Star_Wars_Story>)*.[^Solo-2] [Leland Chee](<https://starwars.fandom.com/wiki/Leland_Chee>), a member of the [Lucasfilm Story Group](<https://starwars.fandom.com/wiki/Lucasfilm_Story_Group>), hinted that [Naare](<https://starwars.fandom.com/wiki/Naare>), a character from *[LEGO Star Wars: The Freemaker Adventures](<https://starwars.fandom.com/wiki/LEGO_Star_Wars:_The_Freemaker_Adventures>)*, could be of the same species, given that she has similar facial markings to [Dryden](<https://starwars.fandom.com/wiki/Dryden_Vos>).[^Naare1-3]
 
 ## Appearances
 

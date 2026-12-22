@@ -1,8 +1,8 @@
 ---
 title: "Unidentified long-necked masked species"
 source: "https://starwars.fandom.com/wiki/Unidentified_long-necked_masked_species"
-revision: 15347285
-archived: 2026-12-03
+revision: 15896949
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Sentient species"
@@ -20,7 +20,7 @@ tags:
 > | **Biological classification** | |
 > | Designation | [Sentient](<https://starwars.fandom.com/wiki/Sentience>)[^A-Pirate-s-Pet-1] |
 > | **Physical characteristics** | |
-> | Distinctions | • Distinctive [mask](<https://starwars.fandom.com/wiki/Helmet>)[^A-Pirate-s-Pet-1]<br>• Long necks[^A-Pirate-s-Pet-1] |
+> | Distinctions | Distinctive [mask](<https://starwars.fandom.com/wiki/Helmet>)[^A-Pirate-s-Pet-1] |
 
 This **species** was a [sentient](<https://starwars.fandom.com/wiki/Sentience>) [[Species|species]] that existed in [the galaxy](<https://starwars.fandom.com/wiki/The_galaxy>).[^A-Pirate-s-Pet-1]
 

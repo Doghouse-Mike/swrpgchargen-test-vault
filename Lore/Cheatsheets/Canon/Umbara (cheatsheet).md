@@ -80,7 +80,7 @@ tags:
 > [!tip] Trade & places
 > **Exports:** Doonium  
 > **Major cities:** [Umbaran capital city](<https://starwars.fandom.com/wiki/Umbaran_capital_city>)  
-> **Points of interest:** Sector delta, [Umbaran airbase](<https://starwars.fandom.com/wiki/Umbaran_airbase>)  
+> **Points of interest:** [Sector delta (2)](<https://starwars.fandom.com/wiki/Sector_delta>), [Umbaran airbase](<https://starwars.fandom.com/wiki/Umbaran_airbase>)  
 
 ## Through the eras
 

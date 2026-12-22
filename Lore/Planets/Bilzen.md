@@ -1,8 +1,8 @@
 ---
 title: "Bilzen"
 source: "https://starwars.fandom.com/wiki/Bilzen"
-revision: 15878383
-archived: 2026-12-02
+revision: 15898192
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Locations in grid square U-12"
@@ -38,7 +38,7 @@ tags:
 > | Atmosphere | [Type I](<https://starwars.fandom.com/wiki/Atmosphere>) (breathable)[^Atmosphere-4] |
 > | Terrain | • [Cavern](<https://starwars.fandom.com/wiki/Cave>)[^Ice-3]<br>• [Mountains](<https://starwars.fandom.com/wiki/Mountain>)[^Ice-3] |
 
-**Bilzen** was a [planet](<https://starwars.fandom.com/wiki/Planet>) in the [Bilzen system](<https://starwars.fandom.com/wiki/Bilzen_system>) of [Wild Space](<https://starwars.fandom.com/wiki/Wild_Space>) that featured [mountains](<https://starwars.fandom.com/wiki/Mountain>) and at least one frozen [cavern](<https://starwars.fandom.com/wiki/Cave>), which contained giant icicles. In [3 BBY](<https://starwars.fandom.com/wiki/3_BBY>), [Jedi](<https://starwars.fandom.com/wiki/Jedi>) [Kanan Jarrus](<https://starwars.fandom.com/wiki/Kanan_Jarrus>) traveled there with his [[Padawan|apprentice]] [Ezra Bridger](<https://starwars.fandom.com/wiki/Ezra_Bridger>) in their [shuttle](<https://starwars.fandom.com/wiki/Shuttle>), the *[[Phantom]]*, to practice the latter's connection to [the Force](<https://starwars.fandom.com/wiki/The_Force>). However, their training was interrupted when the [Seventh Sister](<https://starwars.fandom.com/wiki/Seventh_Sister>) and the [Fifth Brother](<https://starwars.fandom.com/wiki/Fifth_Brother>), two [Jedi hunters](<https://starwars.fandom.com/wiki/Jedi_hunter>) serving in the [Galactic Empire](<https://starwars.fandom.com/wiki/Galactic_Empire>)'s [Inquisitorius](<https://starwars.fandom.com/wiki/Inquisitorius>), [confronted](<https://starwars.fandom.com/wiki/Duel_on_Bilzen>) them.
+**Bilzen** was a [planet](<https://starwars.fandom.com/wiki/Planet>) in the [Bilzen system](<https://starwars.fandom.com/wiki/Bilzen_system>) of [Wild Space](<https://starwars.fandom.com/wiki/Wild_Space>) that featured [mountains](<https://starwars.fandom.com/wiki/Mountain>) and at least one frozen [cavern](<https://starwars.fandom.com/wiki/Cave>), which contained giant icicles. In [3 BBY](<https://starwars.fandom.com/wiki/3_BBY>), [Jedi](<https://starwars.fandom.com/wiki/Jedi>) [Kanan Jarrus](<https://starwars.fandom.com/wiki/Kanan_Jarrus>) traveled there with his [[Padawan|apprentice]] [Ezra Bridger](<https://starwars.fandom.com/wiki/Ezra_Bridger>) in their [shuttle](<https://starwars.fandom.com/wiki/Shuttle>), the *[[Phantom]]*, to [practice](<https://starwars.fandom.com/wiki/Jedi_training>) the latter's connection to [the Force](<https://starwars.fandom.com/wiki/The_Force>). However, their training was interrupted when the [Seventh Sister](<https://starwars.fandom.com/wiki/Seventh_Sister>) and the [Fifth Brother](<https://starwars.fandom.com/wiki/Fifth_Brother>), two [Jedi hunters](<https://starwars.fandom.com/wiki/Jedi_hunter>) serving in the [Galactic Empire](<https://starwars.fandom.com/wiki/Galactic_Empire>)'s [Inquisitorius](<https://starwars.fandom.com/wiki/Inquisitorius>), [confronted](<https://starwars.fandom.com/wiki/Duel_on_Bilzen>) them.
 
 ## Description
 
@@ -46,11 +46,11 @@ Bilzen was terrestrial [planet](<https://starwars.fandom.com/wiki/Planet>)[^Ice-
 
 ## History
 
-In [3 BBY](<https://starwars.fandom.com/wiki/3_BBY>),[^Date-5] the [Jedi](<https://starwars.fandom.com/wiki/Jedi>) [Kanan Jarrus](<https://starwars.fandom.com/wiki/Kanan_Jarrus>) and his [[Padawan]] [Ezra Bridger](<https://starwars.fandom.com/wiki/Ezra_Bridger>), members of the [rebel cell](<https://starwars.fandom.com/wiki/Alliance_to_Restore_the_Republic>) the *[Spectres](<https://starwars.fandom.com/wiki/Spectres>)*, traveled to Bilzen to continue Bridger's Jedi training.[^Ice-3]
+In [3 BBY](<https://starwars.fandom.com/wiki/3_BBY>),[^Date-5] the [Jedi](<https://starwars.fandom.com/wiki/Jedi>) [Kanan Jarrus](<https://starwars.fandom.com/wiki/Kanan_Jarrus>) and his [[Padawan]] [Ezra Bridger](<https://starwars.fandom.com/wiki/Ezra_Bridger>), members of the [rebel cell](<https://starwars.fandom.com/wiki/Alliance_to_Restore_the_Republic>) the *[Spectres](<https://starwars.fandom.com/wiki/Spectres>)*, traveled to Bilzen to continue Bridger's [Jedi training](<https://starwars.fandom.com/wiki/Jedi_training>).[^Ice-3]
 
 ## Locations
 
-At least one cavern resided among Bilzen's mountains.[^Ice-3]
+At least one cavern resided among Bilzen's mountains. The cave sported multiple stalagnates and icicles that resembled clusters of crystals.[^Ice-3]
 
 ## Behind the scenes
 

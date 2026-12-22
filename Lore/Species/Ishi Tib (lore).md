@@ -1,8 +1,8 @@
 ---
 title: "Ishi Tib"
 source: "https://starwars.fandom.com/wiki/Ishi_Tib"
-revision: 15813623
-archived: 2026-12-02
+revision: 15898145
+archived: 2026-12-21
 categories:
   - "Category - Amphibian sentient species"
   - "Category - Canon articles"
@@ -213,6 +213,7 @@ In other languages
 - [français](https://starwars.fandom.com/fr/wiki/Ishi_Tib)
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%98%E1%83%A8%E1%83%98_%E1%83%A2%E1%83%98%E1%83%91%E1%83%94%E1%83%91%E1%83%98)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%A4%E3%82%B7%E3%83%BB%E3%83%86%E3%82%A3%E3%83%96)
+- [polski](https://www.ossus.pl/biblioteka/Ishi_Tibowie)
 
 - Related categories:
-- Ishi Tib
+- [Ishi Tib](<https://starwars.fandom.com/wiki/Category:Ishi_Tib>)

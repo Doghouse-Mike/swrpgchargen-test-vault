@@ -45,7 +45,7 @@ Before the Battle of [[Endor]], the map of the Moddell sector and the accompanyi
 
 ## Behind the scenes
 
-Ast Kikorie was first mentioned in [*Star Wars: Build the Millennium Falcon* 18](<https://starwars.fandom.com/wiki/Star_Wars:_Build_the_Millennium_Falcon_18>), a [canon](<https://starwars.fandom.com/wiki/Canon>) magazine first released in [2015](<https://starwars.fandom.com/wiki/2015>) and published by [De Agostini](<https://starwars.fandom.com/wiki/De_Agostini>).[^BTM-6]
+Ast Kikorie was first mentioned in [*Star Wars: Build the Millennium Falcon* 18](<https://starwars.fandom.com/wiki/Star_Wars:_Build_the_Millennium_Falcon_18>), a [canon](<https://starwars.fandom.com/wiki/Canon>) magazine first released in [2015](<https://starwars.fandom.com/wiki/2015>) and published by De Agostini.[^BTM-6]
 
 ## Sources
 

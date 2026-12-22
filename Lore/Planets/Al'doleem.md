@@ -1,10 +1,11 @@
 ---
 title: "Al'doleem"
 aliases:
+  - "River Moon of Al'doleem"
   - "River moon of Al'doleem"
 source: "https://starwars.fandom.com/wiki/Al'doleem"
-revision: 15884911
-archived: 2026-12-02
+revision: 15885578
+archived: 2026-12-21
 categories:
   - "Category - Arboreal moons"
   - "Category - Canon articles"
@@ -71,12 +72,12 @@ tags:
 > ―Arex, to Kirak Infil'a
 >
 
-**Al'doleem**,[^Darth-Vader-Storybook-9] also known as the **river moon of Al'doleem**, was a [moon](<https://starwars.fandom.com/wiki/Moon>) located in [the galaxy](<https://starwars.fandom.com/wiki/The_galaxy>)'s [Mid Rim](<https://starwars.fandom.com/wiki/Mid_Rim_Territories>) that the [[Droid|droid]] [Arex](<https://starwars.fandom.com/wiki/Arex>) spent many [years](<https://starwars.fandom.com/wiki/Standard_year>) on with many [Jedi](<https://starwars.fandom.com/wiki/Jedi>). During the early stages of the [Great Jedi Purge](<https://starwars.fandom.com/wiki/Great_Jedi_Purge>), [Jedi Master](<https://starwars.fandom.com/wiki/Jedi_Master>) [Kirak Infil'a](<https://starwars.fandom.com/wiki/Kirak_Infil'a>) lived in seclusion on the moon.[^Dark-Lord-3-1]
+**Al'doleem**,[^Darth-Vader-Storybook-9] also known as the **River Moon of Al'doleem**, was a [moon](<https://starwars.fandom.com/wiki/Moon>) located in [the galaxy](<https://starwars.fandom.com/wiki/The_galaxy>)'s [Mid Rim](<https://starwars.fandom.com/wiki/Mid_Rim_Territories>) that the [[Droid|droid]] [Arex](<https://starwars.fandom.com/wiki/Arex>) spent many [years](<https://starwars.fandom.com/wiki/Standard_year>) on with many [Jedi](<https://starwars.fandom.com/wiki/Jedi>). During the early stages of the [Great Jedi Purge](<https://starwars.fandom.com/wiki/Great_Jedi_Purge>), [Jedi Master](<https://starwars.fandom.com/wiki/Jedi_Master>) [Kirak Infil'a](<https://starwars.fandom.com/wiki/Kirak_Infil'a>) lived in seclusion on the moon.[^Dark-Lord-3-1]
 
 ## Appearances
 
 - [*Darth Vader* (2017) 2](<https://starwars.fandom.com/wiki/Darth_Vader_(2017)_2>) (First appearance)
-- [*Darth Vader* (2017) 3](<https://starwars.fandom.com/wiki/Darth_Vader_(2017)_3>) (First identified as river moon of Al'doleem)
+- [*Darth Vader* (2017) 3](<https://starwars.fandom.com/wiki/Darth_Vader_(2017)_3>) (First identified as River Moon of Al'doleem)
 - [*Darth Vader* (2017) 4](<https://starwars.fandom.com/wiki/Darth_Vader_(2017)_4>)
 - [*Darth Vader* (2017) 5](<https://starwars.fandom.com/wiki/Darth_Vader_(2017)_5>) (Mentioned only; in the opening crawl)
 - "[Darth Vader and the Weapon of a Sith](<https://starwars.fandom.com/wiki/Darth_Vader_and_the_Weapon_of_a_Sith>)" — *[Galactic Adventures Storybook Collection](<https://starwars.fandom.com/wiki/Galactic_Adventures_Storybook_Collection>)* (and [audiobook](<https://starwars.fandom.com/wiki/Galactic_Adventures_Storybook_Collection_(audiobook)>)) (First identified as Al'doleem, in book)
@@ -92,7 +93,7 @@ tags:
 - [*Darth Vader* (2020) 37](<https://starwars.fandom.com/wiki/Darth_Vader_(2020)_37>) (Mentioned only)
 - [*Legacy of Vader* 6](<https://starwars.fandom.com/wiki/Legacy_of_Vader_6>) (In flashback(s))
 - [*Legacy*](<https://starwars.fandom.com/wiki/Legacy_(novel)>) (and [audiobook](<https://starwars.fandom.com/wiki/Legacy_(audiobook)>)) (Mentioned only)
-- [*The Fall of Kylo Ren* 5](<https://starwars.fandom.com/wiki/The_Fall_of_Kylo_Ren_5>) (First identified as River Moon of Al'doleem)
+- [*The Fall of Kylo Ren* 5](<https://starwars.fandom.com/wiki/The_Fall_of_Kylo_Ren_5>)
 
 ## Sources
 
@@ -124,4 +125,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Al%27doleem)
 
 - Related categories:
-- Al'doleem locations
+- [Al'doleem locations](<https://starwars.fandom.com/wiki/Category:Al'doleem_locations>)

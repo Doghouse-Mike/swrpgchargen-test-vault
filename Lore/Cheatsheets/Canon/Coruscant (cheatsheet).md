@@ -138,7 +138,7 @@ tags:
 > [!tip] Trade & places
 > **Imports:** Foodstuffs, Medical goods  
 > **Exports:** Culture, Paperwork  
-> **Major cities:** [Imperial City](<https://starwars.fandom.com/wiki/Imperial_City>), [Abbo-Suer District](<https://starwars.fandom.com/wiki/Abbo-Suer_District>), [Arts District](<https://starwars.fandom.com/wiki/Arts_District>), [B'ankor Refuge](<https://starwars.fandom.com/wiki/B'ankor_Refuge>), Bindai district, [Central District](<https://starwars.fandom.com/wiki/Central_District>), [CoCo Town](<https://starwars.fandom.com/wiki/CoCo_Town>), [Federal District](<https://starwars.fandom.com/wiki/Federal_District>), [Capital](<https://starwars.fandom.com/wiki/Capital>), [Palace Court](<https://starwars.fandom.com/wiki/Palace_Court>) and 15 more  
+> **Major cities:** [Imperial City](<https://starwars.fandom.com/wiki/Imperial_City>), [Abbo-Suer District](<https://starwars.fandom.com/wiki/Abbo-Suer_District>), [Arts District](<https://starwars.fandom.com/wiki/Arts_District>), [B'ankor Refuge](<https://starwars.fandom.com/wiki/B'ankor_Refuge>), [Bindai district (2)](<https://starwars.fandom.com/wiki/Bindai_district>), [Central District](<https://starwars.fandom.com/wiki/Central_District>), [CoCo Town](<https://starwars.fandom.com/wiki/CoCo_Town>), [Federal District](<https://starwars.fandom.com/wiki/Federal_District>), [Capital](<https://starwars.fandom.com/wiki/Capital>), [Palace Court](<https://starwars.fandom.com/wiki/Palace_Court>) and 15 more  
 > **Points of interest:** [Great Western Sea](<https://starwars.fandom.com/wiki/Great_Western_Sea>), [Manarai range](<https://starwars.fandom.com/wiki/Manarai_range>), [Umate](<https://starwars.fandom.com/wiki/Umate>)  
 
 ## Through the eras

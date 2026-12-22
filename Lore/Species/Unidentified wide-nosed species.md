@@ -1,8 +1,8 @@
 ---
 title: "Unidentified wide-nosed species"
 source: "https://starwars.fandom.com/wiki/Unidentified_wide-nosed_species"
-revision: 15197514
-archived: 2026-12-03
+revision: 15902717
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Sentient species"
@@ -38,7 +38,7 @@ In [2 BBY](<https://starwars.fandom.com/wiki/2_BBY>), [one member](<https://star
 
 ## Behind the scenes
 
-The species made their debut in the [ninth episode](<https://starwars.fandom.com/wiki/Welcome_to_the_Rebellion>) of the [second season](<https://starwars.fandom.com/wiki/Andor_Season_2>) of the television series *[Star Wars: Andor](<https://starwars.fandom.com/wiki/Star_Wars:_Andor>)*,[^Welcome-to-the-Rebellion-1] directed by [Janus Metz](<https://starwars.fandom.com/wiki/Janus_Metz>) and aired on [May 6](<https://starwars.fandom.com/wiki/May_6>), [2025](<https://starwars.fandom.com/wiki/2025>)[^Trailer-News-2]
+The species made their debut in the [ninth episode](<https://starwars.fandom.com/wiki/Welcome_to_the_Rebellion>) of the [second season](<https://starwars.fandom.com/wiki/Andor_Season_2>) of the television series *[Star Wars: Andor](<https://starwars.fandom.com/wiki/Star_Wars:_Andor>)*,[^Welcome-to-the-Rebellion-1] directed by [Janus Metz](<https://starwars.fandom.com/wiki/Janus_Metz>) and aired on [May 6](<https://starwars.fandom.com/wiki/May_6>), [2025](<https://starwars.fandom.com/wiki/2025>).[^Trailer-News-2]
 
 ## Appearances
 

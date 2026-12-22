@@ -1,8 +1,8 @@
 ---
 title: "Ceewag"
 source: "https://starwars.fandom.com/wiki/Ceewag"
-revision: 15829725
-archived: 2026-12-02
+revision: 15896320
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Creatures of Malastare"
@@ -26,7 +26,7 @@ tags:
 > | Eye color | Black[^Beyond-Victory-1] |
 > | Distinctions | Quadrupedal[^Beyond-Victory-1] |
 
-**Ceewags** were [[Species|creatures]] found roaming on the [planet](<https://starwars.fandom.com/wiki/Planet>) [[Malastare]].[^Beyond-Victory-1] One member of the species was [Ba'zhu](<https://starwars.fandom.com/wiki/Ba'zhu>)[^SW-2]
+**Ceewags** were [[Species|creatures]] found roaming on the [planet](<https://starwars.fandom.com/wiki/Planet>) [[Malastare]].[^Beyond-Victory-1] One member of the species was [Ba'zhu](<https://starwars.fandom.com/wiki/Ba'zhu>).[^SW-2]
 
 ## Appearances
 

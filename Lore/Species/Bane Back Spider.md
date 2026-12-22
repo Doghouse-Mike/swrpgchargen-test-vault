@@ -3,8 +3,8 @@ title: "Bane Back Spider"
 aliases:
   - "Bane back spider"
 source: "https://starwars.fandom.com/wiki/Bane_Back_Spider"
-revision: 15749704
-archived: 2026-12-02
+revision: 15898553
+archived: 2026-12-21
 categories:
   - "Category - Arachnids"
   - "Category - Canon articles"
@@ -105,5 +105,6 @@ Bane Back Spiders appeared in the current *[Star Wars](<https://starwars.fandom.
 In other languages
 
 - [Deutsch](https://www.jedipedia.net/wiki/Fluchr%C3%BCckenspinne)
+- [français](https://starwars.fandom.com/fr/wiki/Araign%C3%A9e-fl%C3%A9au)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%99%E3%82%A4%E3%83%B3%E3%83%BB%E3%83%90%E3%83%83%E3%82%AF%E3%83%BB%E3%82%B9%E3%83%91%E3%82%A4%E3%83%80%E3%83%BC)
 - [polski](https://www.ossus.pl/biblioteka/Grzbietnik_morowiec)

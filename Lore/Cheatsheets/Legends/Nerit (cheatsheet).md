@@ -7,6 +7,7 @@ region:
 sector:
   - "Auril sector - Legends"
 system:
+  - "Auril systems"
   - "Adega system - Legends"
 grid_square: "R-6"
 climate:
@@ -17,6 +18,7 @@ place_names:
   - "Outer Rim Territories - Legends"
   - "The Slice - Legends"
   - "Auril sector - Legends"
+  - "Auril systems"
   - "Adega system - Legends"
 eras_covered: 0
 generated_by: "cheatsheets.py"
@@ -29,7 +31,7 @@ tags:
 > **Grid square:** R-6  
 > **Region:** [Outer Rim Territories - Legends](<https://starwars.fandom.com/wiki/Outer_Rim_Territories/Legends>), [The Slice - Legends](<https://starwars.fandom.com/wiki/The_Slice/Legends>)  
 > **Sector:** [Auril sector - Legends](<https://starwars.fandom.com/wiki/Auril_sector/Legends>)  
-> **System:** [Adega system - Legends](<https://starwars.fandom.com/wiki/Adega_system/Legends>)  
+> **System:** [Auril systems](<https://starwars.fandom.com/wiki/Auril_systems>), [Adega system - Legends](<https://starwars.fandom.com/wiki/Adega_system/Legends>)  
 > **Orbits:** [Ossus - Legends](<https://starwars.fandom.com/wiki/Ossus/Legends>)  
 
 > [!note] World

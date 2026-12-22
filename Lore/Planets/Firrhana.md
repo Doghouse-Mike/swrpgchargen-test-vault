@@ -1,8 +1,8 @@
 ---
 title: "Firrhana"
 source: "https://starwars.fandom.com/wiki/Firrhana"
-revision: 15823902
-archived: 2026-12-02
+revision: 15893399
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Locations in grid square N-7"
@@ -21,7 +21,9 @@ atmosphere:
 points_of_interest:
   - "Sith temple (Firrhana)"
 fauna:
+  - "[[Crab]]"
   - "[[Arthropod]]"
+  - "[[Salamander]]"
   - "Snail"
 affiliation:
   - "Sith"
@@ -41,7 +43,7 @@ tags:
 > | **Physical information** | |
 > | Atmosphere | [Breathable](<https://starwars.fandom.com/wiki/Atmosphere>)[^IRRB-1] |
 > | Points of interest | [Sith temple](<https://starwars.fandom.com/wiki/Sith_temple_(Firrhana)>)[^IRRB-1] |
-> | Fauna | • [[Arthropod\|Arthropods]]<br>• [Snail](<https://starwars.fandom.com/wiki/Snail>)[^IRRB-1] |
+> | Fauna | • [[Crab]]-like [[Arthropod\|arthropod]][^IRRB-1]<br>• [[Salamander]][^IRRB-1]<br>• [Snail](<https://starwars.fandom.com/wiki/Snail>)[^IRRB-1] |
 > | Other lifeforms | [[Fungus]][^IRRB-1] |
 > | **Societal information** | |
 > | Affiliation | [Sith](<https://starwars.fandom.com/wiki/Sith>)[^IRRB-1] |

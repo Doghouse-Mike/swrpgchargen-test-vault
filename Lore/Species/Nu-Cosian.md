@@ -1,8 +1,8 @@
 ---
 title: "Nu-Cosian"
 source: "https://starwars.fandom.com/wiki/Nu-Cosian"
-revision: 15817127
-archived: 2026-12-02
+revision: 15897525
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Deep Core sentient species"
@@ -90,4 +90,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Nu-Cosianie)
 
 - Related categories:
-- Nu-Cosians
+- [Nu-Cosians](<https://starwars.fandom.com/wiki/Category:Nu-Cosians>)

@@ -8,6 +8,8 @@ sector:
 system:
   - "Frong system"
 grid_square: "N-7"
+terrain:
+  - "Forest"
 native_species:
   - "Frong"
 affiliation:
@@ -34,6 +36,9 @@ tags:
 > **Region:** [Outer Rim Territories](<https://starwars.fandom.com/wiki/Outer_Rim_Territories>)  
 > **Sector:** [Ojoster sector](<https://starwars.fandom.com/wiki/Ojoster_sector>)  
 > **System:** [Frong system](<https://starwars.fandom.com/wiki/Frong_system>)  
+
+> [!note] World
+> **Terrain:** Forest  
 
 > [!info] People & power
 > **Native species:** Frong  

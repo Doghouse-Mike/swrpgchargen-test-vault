@@ -3,8 +3,8 @@ title: "Drabatan"
 aliases:
   - "Drabata"
 source: "https://starwars.fandom.com/wiki/Drabatan"
-revision: 15827866
-archived: 2026-12-02
+revision: 15894332
+archived: 2026-12-21
 categories:
   - "Category - Amphibian sentient species"
   - "Category - Canon articles"
@@ -49,7 +49,7 @@ tags:
 > ―A war cry used by Drabatans who fought the Galactic Empire
 >
 
-**Drabatans**, ( [pronounced](https://static.wikia.nocookie.net/starwars/images/e/ea/Drabatan-Pronunciation-RogueOneNovelization.flac/revision/latest?cb=20260502174120) /[Drabatan](https://en.wikipedia.org/wiki/IPA_chart_for_English_dialects)/) also known as **Drabatas** were a [sentient](<https://starwars.fandom.com/wiki/Sentience>) [[Amphibian|amphibious]] [[Species|species]] [native](<https://starwars.fandom.com/wiki/Homeworld>) to the [planet](<https://starwars.fandom.com/wiki/Planet>) [[Pipada]]. Their homeworld was harvested for materials by the [Galactic Empire](<https://starwars.fandom.com/wiki/Galactic_Empire>), displacing much of the native population, including the Drabatans. [Pao](<https://starwars.fandom.com/wiki/Paodok'Draba'Takat_Sap'De'Rekti_Nik'Linke'Ti'_Ki'Vef'Nik'NeSevef'Li'Kek>), a [[Commando|commando]] for the [Alliance to Restore the Republic](<https://starwars.fandom.com/wiki/Alliance_to_Restore_the_Republic>), was a Drabatan. During the [Cold War](<https://starwars.fandom.com/wiki/Cold_War>), one [Drabatan](<https://starwars.fandom.com/wiki/Unidentified_Drabatan>) served as a [mechanic](<https://starwars.fandom.com/wiki/Technician>) on staff at the [Resistance base](<https://starwars.fandom.com/wiki/Resistance_base>) on the planet [[D'Qar]].
+**Drabatans**, (![20?cb=20250116042720](https://static.wikia.nocookie.net/starwars/images/e/ee/Quote-audio.png/revision/latest/scale-to-width-down/800) [Link](https://static.wikia.nocookie.net/starwars/images/e/ea/Drabatan-Pronunciation-RogueOneNovelization.flac/revision/latest?cb=20260502174120)▶️) also known as **Drabatas** were a [sentient](<https://starwars.fandom.com/wiki/Sentience>) [[Amphibian|amphibious]] [[Species|species]] [native](<https://starwars.fandom.com/wiki/Homeworld>) to the [planet](<https://starwars.fandom.com/wiki/Planet>) [[Pipada]]. Their homeworld was harvested for materials by the [Galactic Empire](<https://starwars.fandom.com/wiki/Galactic_Empire>), displacing much of the native population, including the Drabatans. [Pao](<https://starwars.fandom.com/wiki/Paodok'Draba'Takat_Sap'De'Rekti_Nik'Linke'Ti'_Ki'Vef'Nik'NeSevef'Li'Kek>), a [[Commando|commando]] for the [Alliance to Restore the Republic](<https://starwars.fandom.com/wiki/Alliance_to_Restore_the_Republic>), was a Drabatan. During the [Cold War](<https://starwars.fandom.com/wiki/Cold_War>), one [Drabatan](<https://starwars.fandom.com/wiki/Unidentified_Drabatan>) served as a [mechanic](<https://starwars.fandom.com/wiki/Technician>) on staff at the [Resistance base](<https://starwars.fandom.com/wiki/Resistance_base>) on the planet [[D'Qar]].
 
 The Drabatans primarily spoke a language called [Drabatese](<https://starwars.fandom.com/wiki/Drabatese>). However, as this language was unusually loud, the Drabatans also used a second form of speech that was based off of passing air through a [[Vocal pouch|vocal pouch]].
 
@@ -161,4 +161,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Drabatanie)
 
 - Related categories:
-- Drabatans
+- [Drabatans](<https://starwars.fandom.com/wiki/Category:Drabatans>)

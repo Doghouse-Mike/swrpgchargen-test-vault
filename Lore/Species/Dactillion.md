@@ -4,8 +4,8 @@ aliases:
   - "Dactilloid"
   - "Dartdactilli"
 source: "https://starwars.fandom.com/wiki/Dactillion"
-revision: 15706881
-archived: 2026-12-02
+revision: 15898135
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Creatures of Utapau"
@@ -104,3 +104,4 @@ In other languages
 - [Deutsch](https://www.jedipedia.net/wiki/Dactillion)
 - [español](https://starwars.fandom.com/es/wiki/Dactillion)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%80%E3%82%AF%E3%83%86%E3%82%A3%E3%83%AA%E3%82%AA%E3%83%B3)
+- [polski](https://www.ossus.pl/biblioteka/Dactyllion)

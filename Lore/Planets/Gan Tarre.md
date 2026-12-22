@@ -1,8 +1,8 @@
 ---
 title: "Gan Tarre"
 source: "https://starwars.fandom.com/wiki/Gan_Tarre"
-revision: 15697879
-archived: 2026-12-02
+revision: 15894319
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Confederacy of Independent Systems planets"
@@ -44,7 +44,7 @@ tags:
 > ―A Republic news anchor, *Missives from the Front*
 >
 
-**Gan Tarre** (pronounced /[gæn tɑrə](https://en.wikipedia.org/wiki/IPA_chart_for_English_dialects)/) was a [planet](<https://starwars.fandom.com/wiki/Planet>) in the [Treskall sector](<https://starwars.fandom.com/wiki/Treskall_sector>) of the [Outer Rim Territories](<https://starwars.fandom.com/wiki/Outer_Rim_Territories>) known for its [engineers](<https://starwars.fandom.com/wiki/Engineer>). For [decades](<https://starwars.fandom.com/wiki/Standard_decade>), [[Tarran]] materials experts assisted builders of the [Galactic Republic](<https://starwars.fandom.com/wiki/Galactic_Republic>), supplying geopolymers and composite materials.[^Zero-Company-1]
+**Gan Tarre** was a [planet](<https://starwars.fandom.com/wiki/Planet>) in the [Treskall sector](<https://starwars.fandom.com/wiki/Treskall_sector>) of the [Outer Rim Territories](<https://starwars.fandom.com/wiki/Outer_Rim_Territories>) known for its [engineers](<https://starwars.fandom.com/wiki/Engineer>). For [decades](<https://starwars.fandom.com/wiki/Standard_decade>), [[Tarran]] materials experts assisted builders of the [Galactic Republic](<https://starwars.fandom.com/wiki/Galactic_Republic>), supplying geopolymers and composite materials.[^Zero-Company-1]
 
 In [19 BBY](<https://starwars.fandom.com/wiki/19_BBY>),[^Timelines-2] during the [Outer Rim Sieges](<https://starwars.fandom.com/wiki/Outer_Rim_Sieges>) of the [Clone Wars](<https://starwars.fandom.com/wiki/Clone_Wars>), a [political](<https://starwars.fandom.com/wiki/Politics>) bloc in the [Tarran Assembly](<https://starwars.fandom.com/wiki/Tarran_Assembly>) ratified [Articles of Secession](<https://starwars.fandom.com/wiki/Articles_of_Secession>), withdrawing Gan Tarre from the Galactic Republic. This allowed a [fleet](<https://starwars.fandom.com/wiki/Fleet>) from the [Confederacy of Independent Systems](<https://starwars.fandom.com/wiki/Confederacy_of_Independent_Systems>) to occupy the world, leading to the removal of [Kaiser](<https://starwars.fandom.com/wiki/Kaiser>) [Traumont](<https://starwars.fandom.com/wiki/Traumont>), a Republic ally and a personal friend of [Supreme Chancellor](<https://starwars.fandom.com/wiki/Supreme_Chancellor>) [Sheev Palpatine](<https://starwars.fandom.com/wiki/Darth_Sidious>).[^Zero-Company-1]
 

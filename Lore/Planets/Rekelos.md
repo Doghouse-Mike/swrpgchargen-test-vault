@@ -1,8 +1,8 @@
 ---
 title: "Rekelos"
 source: "https://starwars.fandom.com/wiki/Rekelos"
-revision: 15529319
-archived: 2026-12-02
+revision: 15905567
+archived: 2026-12-21
 categories:
   - "Category - Arc d'Stot sector locations"
   - "Category - Astronomical objects in the Expansion Region"
@@ -50,13 +50,14 @@ tags:
 > ―Jaxxon T. Tumperakki, on his [[Droid|droid]], [ML-08](<https://starwars.fandom.com/wiki/ML-08>)
 >
 
-**Rekelos** was a terrestrial astronomical object.[^Rabbit-Hunt-5] During the [High Republic Era](<https://starwars.fandom.com/wiki/High_Republic_Era>), the [Jedi](<https://starwars.fandom.com/wiki/Jedi>) [[Padawan]] [Bell Zettifar](<https://starwars.fandom.com/wiki/Bell_Zettifar>) witnessed the results of a swarm of [Nihil](<https://starwars.fandom.com/wiki/Nihil>) [scav droids](<https://starwars.fandom.com/wiki/Scav_droid>) on Rekelos.[^The-Rising-Storm-6] By the [time](<https://starwars.fandom.com/wiki/Imperial_Era>) of the [Galactic Empire](<https://starwars.fandom.com/wiki/Galactic_Empire>), a large [city](<https://starwars.fandom.com/wiki/City>) was present on Rekelos. In a cantina on Rekelos, the [smuggler](<https://starwars.fandom.com/wiki/Smuggler>) [Jaxxon T. Tumperakki](<https://starwars.fandom.com/wiki/Jaxxon_T._Tumperakki>) was confronted by the gangster [Scram](<https://starwars.fandom.com/wiki/Scram>) and the [Scram Gang](<https://starwars.fandom.com/wiki/Scram_Gang>) before being pursued by the [bounty hunter](<https://starwars.fandom.com/wiki/Bounty_hunter>) [Dengar](<https://starwars.fandom.com/wiki/Dengar>). As he tried to escape, Tumperakki was found by [Rebel Alliance](<https://starwars.fandom.com/wiki/Alliance_to_Restore_the_Republic>) members [Luke Skywalker](<https://starwars.fandom.com/wiki/Luke_Skywalker>), [Han Solo](<https://starwars.fandom.com/wiki/Han_Solo>), and [Chewbacca](<https://starwars.fandom.com/wiki/Chewbacca>).[^Rabbit-Hunt-5]
+**Rekelos** was a terrestrial astronomical object.[^Rabbit-Hunt-5] During the [High Republic Era](<https://starwars.fandom.com/wiki/High_Republic_Era>), the [Jedi](<https://starwars.fandom.com/wiki/Jedi>) [[Padawan]] [Bell Zettifar](<https://starwars.fandom.com/wiki/Bell_Zettifar>) witnessed the results of a swarm of [Nihil](<https://starwars.fandom.com/wiki/Nihil>) [scav droids](<https://starwars.fandom.com/wiki/Scav_droid>) on Rekelos.[^The-Rising-Storm-6] By the [time](<https://starwars.fandom.com/wiki/Imperial_Era>) of the [Galactic Empire](<https://starwars.fandom.com/wiki/Galactic_Empire>), a large [city](<https://starwars.fandom.com/wiki/City>) was present on Rekelos. In a [cantina](<https://starwars.fandom.com/wiki/Cantina>) on Rekelos, the [smuggler](<https://starwars.fandom.com/wiki/Smuggler>) [Jaxxon T. Tumperakki](<https://starwars.fandom.com/wiki/Jaxxon_T._Tumperakki>) was confronted by the gangster [Scram](<https://starwars.fandom.com/wiki/Scram>) and the [Scram Gang](<https://starwars.fandom.com/wiki/Scram_Gang>) before being pursued by the [bounty hunter](<https://starwars.fandom.com/wiki/Bounty_hunter>) [Dengar](<https://starwars.fandom.com/wiki/Dengar>). As he tried to escape, Tumperakki was found by [Rebel Alliance](<https://starwars.fandom.com/wiki/Alliance_to_Restore_the_Republic>) members [Luke Skywalker](<https://starwars.fandom.com/wiki/Luke_Skywalker>), [Han Solo](<https://starwars.fandom.com/wiki/Han_Solo>), and [Chewbacca](<https://starwars.fandom.com/wiki/Chewbacca>).[^Rabbit-Hunt-5]
 
 ## Appearances
 
 - *[The High Republic: The Rising Storm](<https://starwars.fandom.com/wiki/The_High_Republic:_The_Rising_Storm>)* (and [audiobook](<https://starwars.fandom.com/wiki/The_High_Republic:_The_Rising_Storm_(audiobook)>)) (Mentioned only)
 - *[The High Republic: Escape from Valo](<https://starwars.fandom.com/wiki/The_High_Republic:_Escape_from_Valo>)* (and [audiobook](<https://starwars.fandom.com/wiki/The_High_Republic:_Escape_from_Valo_(audiobook)>)) (Mentioned only)
 - *[The High Republic Adventures: Crash Landing](<https://starwars.fandom.com/wiki/The_High_Republic_Adventures:_Crash_Landing>)*
+- *[Smugglers and Scoundrels: The Race for Jabba's Bounty](<https://starwars.fandom.com/wiki/Smugglers_and_Scoundrels:_The_Race_for_Jabba's_Bounty>)*
 - ![IDWAdventures2020LogoSmaller|102](https://static.wikia.nocookie.net/starwars/images/4/4e/IDWAdventures2020LogoSmaller.png/revision/latest/scale-to-width-down/800)
 
    "[Rabbit Hunt](<https://starwars.fandom.com/wiki/Rabbit_Hunt>)" — [*Star Wars Adventures Annual* 2020](<https://starwars.fandom.com/wiki/Star_Wars_Adventures_Annual_2020>) (First appearance)

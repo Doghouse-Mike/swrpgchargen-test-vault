@@ -1,8 +1,8 @@
 ---
 title: "Trandoshan hunting hound"
 source: "https://starwars.fandom.com/wiki/Trandoshan_hunting_hound"
-revision: 15647414
-archived: 2026-12-03
+revision: 15892508
+archived: 2026-12-21
 categories:
   - "Category - Canines"
   - "Category - Canon articles"
@@ -41,6 +41,7 @@ The Trandoshan hunting hound was first mentioned in "[Tooth and Claw](<https://s
 ## Sources
 
 - "[Kashyyyk and Other Planets in the Mid Rim](<https://starwars.fandom.com/wiki/Kashyyyk_and_Other_Planets_in_the_Mid_Rim>)" — *[Star Wars Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_(series)>)*
+- [*Star Wars: Darth Vader* 61](<https://starwars.fandom.com/wiki/Star_Wars:_Darth_Vader_61>) [Planets: Trandosha](<https://starwars.fandom.com/wiki/Planets_(department)>)
 
 ## Notes and references
 

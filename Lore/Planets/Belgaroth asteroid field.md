@@ -3,8 +3,8 @@ title: "Belgaroth asteroid field"
 aliases:
   - "Balgaroth asteroid field"
 source: "https://starwars.fandom.com/wiki/Belgaroth_asteroid_field"
-revision: 15672374
-archived: 2026-12-02
+revision: 15906364
+archived: 2026-12-21
 categories:
   - "Category - Asteroid fields in the Core Worlds"
   - "Category - Belgaroth system locations"
@@ -28,10 +28,10 @@ tags:
 > |---|---|
 > | **Astrographical information** | |
 > | Region | [Core Worlds](<https://starwars.fandom.com/wiki/Core_Worlds>)[^Appendix-1] |
-> | System | [Belgaroth system](<https://starwars.fandom.com/wiki/Belgaroth_system>) |
+> | System | [Belgaroth system](<https://starwars.fandom.com/wiki/Belgaroth_system>)[^Appendix-1] |
 > | Grid square | [K-13](<https://starwars.fandom.com/wiki/Standard_Galactic_Grid>)[^Appendix-1] |
 
-The **Belgaroth asteroid field** was an [asteroid field](<https://starwars.fandom.com/wiki/Asteroid_field>)[^Droidography-2] located in the [Belgaroth system](<https://starwars.fandom.com/wiki/Belgaroth_system>) in [the galaxy](<https://starwars.fandom.com/wiki/The_galaxy>)'s [Core Worlds](<https://starwars.fandom.com/wiki/Core_Worlds>).[^Appendix-1] The field was known to have [ore](<https://starwars.fandom.com/wiki/Ore>) and to employ DLC-13 mining droids to extract it. At some point, during the [Imperial Era](<https://starwars.fandom.com/wiki/Imperial_Era>) the [B1-series battle droid](<https://starwars.fandom.com/wiki/B1-series_battle_droid>) [R0-GR](<https://starwars.fandom.com/wiki/R0-GR>) visited the field and wrote on his autobiography *[From Trenches to Wrenches: The Roger Story](<https://starwars.fandom.com/wiki/From_Trenches_to_Wrenches:_The_Roger_Story>)* that the field was a horrible [[Hutt|hutt]] hideaway.[^Droidography-2]
+The **Belgaroth asteroid field** was an [asteroid field](<https://starwars.fandom.com/wiki/Asteroid_field>)[^Droidography-2] located in the [Belgaroth system](<https://starwars.fandom.com/wiki/Belgaroth_system>) in [the galaxy](<https://starwars.fandom.com/wiki/The_galaxy>)'s [Core Worlds](<https://starwars.fandom.com/wiki/Core_Worlds>).[^Appendix-1] The field was known to have [ore](<https://starwars.fandom.com/wiki/Ore>) and to employ [DLC-13 mining droids](<https://starwars.fandom.com/wiki/DLC-13_mining_droid>) to extract it. At some point, during the [Imperial Era](<https://starwars.fandom.com/wiki/Imperial_Era>) the [B1-series battle droid](<https://starwars.fandom.com/wiki/B1-series_battle_droid>) [R0-GR](<https://starwars.fandom.com/wiki/R0-GR>) visited the field and wrote on his autobiography *[From Trenches to Wrenches: The Roger Story](<https://starwars.fandom.com/wiki/From_Trenches_to_Wrenches:_The_Roger_Story>)* that the field was a horrible [[Hutt|hutt]] hideaway.[^Droidography-2]
 
 ## Behind the scenes
 
@@ -51,6 +51,6 @@ The Belgaroth asteroid field first appeared in the *[LEGO Star Wars: The Freemak
 
 ## Notes and references
 
-[^Appendix-1]: [Star Systems of the Galaxy](<https://starwars.fandom.com/wiki/Star_Systems_of_the_Galaxy>) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([current version](https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf)) ([backup link](https://web.archive.org/web/20251013215033/https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf)) ([previous version](https://web.archive.org/web/20251011065138/https://cdnvideo.dolimg.com/cdn_assets/ff2066584bf86e5376fdfc3b26f0479b8795c403.pdf))
+[^Appendix-1]: [Star Systems of the Galaxy](<https://starwars.fandom.com/wiki/Star_Systems_of_the_Galaxy>) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([current version](https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf)) ([backup link](https://web.archive.org/web/20251013215033/https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf)) ([previous version](https://web.archive.org/web/20251011065138/https://cdnvideo.dolimg.com/cdn_assets/ff2066584bf86e5376fdfc3b26f0479b8795c403.pdf)) — Based on corresponding data for the [Belgaroth system](<https://starwars.fandom.com/wiki/Belgaroth_system>)
 [^Droidography-2]: *[Star Wars: Droidography](<https://starwars.fandom.com/wiki/Star_Wars:_Droidography>)*
 [^Mines-of-Graballa-3]: *[LEGO Star Wars: The Freemaker Adventures](<https://starwars.fandom.com/wiki/LEGO_Star_Wars:_The_Freemaker_Adventures>)* — "[The Mines of Graballa](<https://starwars.fandom.com/wiki/The_Mines_of_Graballa>)"

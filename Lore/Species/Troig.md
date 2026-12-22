@@ -1,8 +1,8 @@
 ---
 title: "Troig"
 source: "https://starwars.fandom.com/wiki/Troig"
-revision: 15632453
-archived: 2026-12-03
+revision: 15898178
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Core Worlds sentient species"
@@ -99,8 +99,7 @@ tags:
 
 ## Sources
 
-
-   [Fode and Beed](https://web.archive.org/web/20140222214305/http://starwars.com/explore/encyclopedia/characters/fodeandbeed) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/characters/fodeandbeed) is defunct)
+- [Fode and Beed](https://web.archive.org/web/20140222214305/http://starwars.com/explore/encyclopedia/characters/fodeandbeed) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/characters/fodeandbeed) is defunct)
 - [*Star Wars Helmet Collection*: Boba Fett](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_2>) Databank A-Z: Alzoc III–Antilles
 - *[Ultimate Star Wars](<https://starwars.fandom.com/wiki/Ultimate_Star_Wars>)*
 - *[Star Wars: Absolutely Everything You Need to Know](<https://starwars.fandom.com/wiki/Star_Wars:_Absolutely_Everything_You_Need_to_Know>)*
@@ -125,6 +124,7 @@ In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Troig)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%88%E3%83%AD%E3%82%A4%E3%82%B0)
+- [polski](https://www.ossus.pl/biblioteka/Troigowie)
 
 - Related categories:
-- Troigs
+- [Troigs](<https://starwars.fandom.com/wiki/Category:Troigs>)

@@ -37,7 +37,7 @@ tags:
 
 ## Behind the scenes
 
-Adrafar was introduced to [canon](<https://starwars.fandom.com/wiki/Canon>) in the [Guide to the Galaxy](<https://starwars.fandom.com/wiki/Guide_to_the_Galaxy>) section of the [seventy-first issue](<https://starwars.fandom.com/wiki/Star_Wars:_Build_the_Millennium_Falcon_71>) of the [De Agostini](<https://starwars.fandom.com/wiki/De_Agostini>) magazine *[Star Wars: Build the Millennium Falcon](<https://starwars.fandom.com/wiki/Star_Wars:_Build_the_Millennium_Falcon>)*, which was published in [2016](<https://starwars.fandom.com/wiki/2016>).[^Falcon-71-2]
+Adrafar was introduced to [canon](<https://starwars.fandom.com/wiki/Canon>) in the [Guide to the Galaxy](<https://starwars.fandom.com/wiki/Guide_to_the_Galaxy>) section of the [seventy-first issue](<https://starwars.fandom.com/wiki/Star_Wars:_Build_the_Millennium_Falcon_71>) of the De Agostini magazine *[Star Wars: Build the Millennium Falcon](<https://starwars.fandom.com/wiki/Star_Wars:_Build_the_Millennium_Falcon>)*, which was published in [2016](<https://starwars.fandom.com/wiki/2016>).[^Falcon-71-2]
 
 ## Sources
 

@@ -1,8 +1,8 @@
 ---
 title: "Neimoidia"
 source: "https://starwars.fandom.com/wiki/Neimoidia"
-revision: 15817000
-archived: 2026-12-02
+revision: 15893806
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Locations in grid square M-10"
@@ -136,7 +136,7 @@ While members of Neimoidian society often found passage off of Neimoidia in favo
 
 ### Trade Federation & the Clone Wars
 
-Afterwards, eager to prove their ingenuity on another world and to show their strength through wealth, the colonists from Neimoidia began the construction of bridge cities on the planet Cato Neimoidia. Neimoidia later became one of the founders of the [Trade Federation](<https://starwars.fandom.com/wiki/Trade_Federation>) in [350 BBY](<https://starwars.fandom.com/wiki/350_BBY>),[^BMF-31-9] and following the [end](<https://starwars.fandom.com/wiki/Battle_of_Naboo>) of the [Invasion of Naboo](<https://starwars.fandom.com/wiki/Invasion_of_Naboo>) in [32 BBY](<https://starwars.fandom.com/wiki/32_BBY>),[^SWGA-10] the Federation opted to retreat from Neimoidia altogether, in favor of the other Purse Worlds. By the end of the [Clone Wars](<https://starwars.fandom.com/wiki/Clone_Wars>) between the Republic and the [Confederacy of Independent Systems](<https://starwars.fandom.com/wiki/Confederacy_of_Independent_Systems>), Neimoidia was [blitzed](<https://starwars.fandom.com/wiki/Battle_on_Neimoidia>) by the Republic and its grub hatcheries were laid to waste, leaving the continuation of the Neimoidians' operations at risk.[^BMF-52-3]
+Afterwards, eager to prove their ingenuity on another world and to show their strength through wealth, the colonists from Neimoidia began the construction of [bridge](<https://starwars.fandom.com/wiki/Bridge_(disambiguation)>) cities on the planet Cato Neimoidia. Neimoidia later became one of the founders of the [Trade Federation](<https://starwars.fandom.com/wiki/Trade_Federation>) in [350 BBY](<https://starwars.fandom.com/wiki/350_BBY>),[^BMF-31-9] and following the [end](<https://starwars.fandom.com/wiki/Battle_of_Naboo>) of the [Invasion of Naboo](<https://starwars.fandom.com/wiki/Invasion_of_Naboo>) in [32 BBY](<https://starwars.fandom.com/wiki/32_BBY>),[^SWGA-10] the Federation opted to retreat from Neimoidia altogether, in favor of the other Purse Worlds. By the end of the [Clone Wars](<https://starwars.fandom.com/wiki/Clone_Wars>) between the Republic and the [Confederacy of Independent Systems](<https://starwars.fandom.com/wiki/Confederacy_of_Independent_Systems>), Neimoidia was [blitzed](<https://starwars.fandom.com/wiki/Battle_on_Neimoidia>) by the Republic and its grub hatcheries were laid to waste, leaving the continuation of the Neimoidians' operations at risk.[^BMF-52-3]
 
 ## Inhabitants
 
@@ -233,4 +233,4 @@ In other languages
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%8B%E3%83%A2%E3%83%BC%E3%83%87%E3%82%A3%E3%82%A2)
 
 - Related categories:
-- Neimoidia locations
+- [Neimoidia locations](<https://starwars.fandom.com/wiki/Category:Neimoidia_locations>)

@@ -1,8 +1,8 @@
 ---
 title: "Xagobah"
 source: "https://starwars.fandom.com/wiki/Xagobah"
-revision: 15528482
-archived: 2026-12-02
+revision: 15894948
+archived: 2026-12-21
 categories:
   - "Category - Astronomical objects in the Outer Rim Territories"
   - "Category - Astronomical objects in the Western Reaches"
@@ -65,7 +65,7 @@ tags:
 
 ## Description
 
-Xagobah was an astronomical object[^Galaxy-9] located in the [Mayagil sector](<https://starwars.fandom.com/wiki/Mayagil_sector>)'s [Xagobah system](<https://starwars.fandom.com/wiki/Xagobah_system>) within an intersecting portion of the [Outer Rim Territories](<https://starwars.fandom.com/wiki/Outer_Rim_Territories>)[^Systems-1] and [Western Reaches](<https://starwars.fandom.com/wiki/Western_Reaches>) regions.[^Western-Reaches-2] A [hyperspace route](<https://starwars.fandom.com/wiki/Sharlissia–Triton_hyperlane>) linked it to[^Galaxy-9] the [planet](<https://starwars.fandom.com/wiki/Planet>)[^Bloodline-10] [[Pamarthe]][^Galaxy-9] and the astronomical object [[Triton]], the latter being along the [Rimma Trade Route](<https://starwars.fandom.com/wiki/Rimma_Trade_Route>). Situated in grid square M-18 of the [Standard Galactic Grid](<https://starwars.fandom.com/wiki/Standard_Galactic_Grid>),[^TFABG-3] it was the [homeworld](<https://starwars.fandom.com/wiki/Homeworld>) of[^CL-2016-11] the [[Xamster]][^AEYNTK-12] [podracer](<https://starwars.fandom.com/wiki/Podracer_(profession)>) [Neva Kee](<https://starwars.fandom.com/wiki/Neva_Kee>)[^CL-2016-11] and included unpleasant-smelling canyons.[^BTC-5] Xagobah shared its name with the famous cocktail [Xagobah Sour](<https://starwars.fandom.com/wiki/Xagobah_Sour>), created by the [bartender](<https://starwars.fandom.com/wiki/Bartender>) [Armo Malou](<https://starwars.fandom.com/wiki/Armo_Malou>).[^Armo-Malou-13]
+Xagobah was an astronomical object[^CL-2016-9] located in the [Mayagil sector](<https://starwars.fandom.com/wiki/Mayagil_sector>)'s [Xagobah system](<https://starwars.fandom.com/wiki/Xagobah_system>) within an intersecting portion of the [Outer Rim Territories](<https://starwars.fandom.com/wiki/Outer_Rim_Territories>)[^Systems-1] and [Western Reaches](<https://starwars.fandom.com/wiki/Western_Reaches>) regions.[^Western-Reaches-2] A [hyperspace route](<https://starwars.fandom.com/wiki/Sharlissia–Triton_hyperlane>) linked it to[^Galaxy-10] the [planet](<https://starwars.fandom.com/wiki/Planet>)[^Bloodline-11] [[Pamarthe]][^Galaxy-10] and the astronomical object [[Triton]], the latter being along the [Rimma Trade Route](<https://starwars.fandom.com/wiki/Rimma_Trade_Route>). Situated in grid square M-18 of the [Standard Galactic Grid](<https://starwars.fandom.com/wiki/Standard_Galactic_Grid>),[^TFABG-3] it was the [homeworld](<https://starwars.fandom.com/wiki/Homeworld>) of[^CL-2016-9] the [[Xamster]][^AEYNTK-12] [podracer](<https://starwars.fandom.com/wiki/Podracer_(profession)>) [Neva Kee](<https://starwars.fandom.com/wiki/Neva_Kee>)[^CL-2016-9] and included unpleasant-smelling canyons.[^BTC-5] Xagobah shared its name with the famous cocktail [Xagobah Sour](<https://starwars.fandom.com/wiki/Xagobah_Sour>), created by the [bartender](<https://starwars.fandom.com/wiki/Bartender>) [Armo Malou](<https://starwars.fandom.com/wiki/Armo_Malou>).[^Armo-Malou-13]
 
 ## History
 
@@ -122,9 +122,9 @@ Xagobah was introduced in the current *[Star Wars](<https://starwars.fandom.com/
 [^Rebel-Files-6]: *[Star Wars: The Rebel Files](<https://starwars.fandom.com/wiki/Star_Wars:_The_Rebel_Files>)*
 [^Victory-s-Price-7]: *[Victory's Price: An Alphabet Squadron Novel](<https://starwars.fandom.com/wiki/Victory's_Price:_An_Alphabet_Squadron_Novel>)*
 [^MandoVG-8]: *[Star Wars: The Mandalorian Visual Guide](<https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian_Visual_Guide>)* — Based on corresponding data for the [Xagobah system](<https://starwars.fandom.com/wiki/Xagobah_system>)
-[^Galaxy-9]: [*Star Wars* Galaxy Map](<https://starwars.fandom.com/wiki/Star_Wars_Galaxy_Map>) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([article](https://www.starwars.com/star-wars-galaxy-map)) ([backup link](https://web.archive.org/web/20251014003840/https://www.starwars.com/star-wars-galaxy-map))
-[^Bloodline-10]: [*Bloodline*](<https://starwars.fandom.com/wiki/Bloodline_(novel)>)
-[^CL-2016-11]: [*Star Wars: Complete Locations*](<https://starwars.fandom.com/wiki/Star_Wars:_Complete_Locations_(2016)>)
+[^CL-2016-9]: [*Star Wars: Complete Locations*](<https://starwars.fandom.com/wiki/Star_Wars:_Complete_Locations_(2016)>)
+[^Galaxy-10]: [*Star Wars* Galaxy Map](<https://starwars.fandom.com/wiki/Star_Wars_Galaxy_Map>) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([article](https://www.starwars.com/star-wars-galaxy-map)) ([backup link](https://web.archive.org/web/20251014003840/https://www.starwars.com/star-wars-galaxy-map))
+[^Bloodline-11]: [*Bloodline*](<https://starwars.fandom.com/wiki/Bloodline_(novel)>)
 [^AEYNTK-12]: *[Star Wars: Absolutely Everything You Need to Know, Updated and Expanded](<https://starwars.fandom.com/wiki/Star_Wars:_Absolutely_Everything_You_Need_to_Know,_Updated_and_Expanded>)*
 [^Armo-Malou-13]: [2018 Topps *Star Wars: The Last Jedi* Series 2](<https://starwars.fandom.com/wiki/2018_Topps_Star_Wars:_The_Last_Jedi_Series_2>) – Patrons of Canto Bight Card: [#4 - Armo Malou](https://www.tcdb.com/ViewCard.cfm/sid/177536/cid/11396881/2018-Topps-Star-Wars-The-Last-Jedi-Series-2---Patron-of-Canto-Bight-CB-4-Armo-Malou)  ([backup link](https://archive.ph/l14ct))
 [^3-ABY-14]: *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)* dates the main events of *[Battlefront: Twilight Company](<https://starwars.fandom.com/wiki/Battlefront:_Twilight_Company>)* to [3 ABY](<https://starwars.fandom.com/wiki/3_ABY>).

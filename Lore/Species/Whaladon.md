@@ -1,8 +1,8 @@
 ---
 title: "Whaladon"
 source: "https://starwars.fandom.com/wiki/Whaladon"
-revision: 15822253
-archived: 2026-12-03
+revision: 15899449
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Creatures of Dac"
@@ -25,7 +25,7 @@ Assumption ends here.
 
 ## Behind the scenes
 
-In the new *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [canon](<https://starwars.fandom.com/wiki/Canon>), a whaladon appeared on an encounter card in the [2019](<https://starwars.fandom.com/wiki/2019>) [Fantasy Flight Games](<https://starwars.fandom.com/wiki/Fantasy_Flight_Games>) board game *[Star Wars: Outer Rim](<https://starwars.fandom.com/wiki/Star_Wars:_Outer_Rim>)*.[^OuterRim-3] They originated as a [sentient species](<https://starwars.fandom.com/wiki/Whaladon/Legends>) in the [*Star Wars* Legends](<https://starwars.fandom.com/wiki/Star_Wars_Legends>) continuity, where they first mentioned in the [1994](<https://starwars.fandom.com/wiki/1994>) reference book *[A Guide to the Star Wars Universe, Second Edition, Revised and Expanded](<https://starwars.fandom.com/wiki/A_Guide_to_the_Star_Wars_Universe,_Second_Edition,_Revised_and_Expanded>)*, which was written by [Bill Slavicsek](<https://starwars.fandom.com/wiki/Bill_Slavicsek>).[^Guide-4]
+In *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [canon](<https://starwars.fandom.com/wiki/Canon>), whaladons first appeared on an encounter card in the [2019](<https://starwars.fandom.com/wiki/2019>) [Fantasy Flight Games](<https://starwars.fandom.com/wiki/Fantasy_Flight_Games>) board game *[Star Wars: Outer Rim](<https://starwars.fandom.com/wiki/Star_Wars:_Outer_Rim>)*.[^OuterRim-3] They originated as a [sentient species](<https://starwars.fandom.com/wiki/Whaladon/Legends>) in the [*Star Wars* Legends](<https://starwars.fandom.com/wiki/Star_Wars_Legends>) continuity, where they first appeared in the junior novel *[The Glove of Darth Vader](<https://starwars.fandom.com/wiki/The_Glove_of_Darth_Vader>)*, which was written by [Paul Davids](<https://starwars.fandom.com/wiki/Paul_Davids>) and [Hollace Davids](<https://starwars.fandom.com/wiki/Hollace_Davids>) and was published by [Bantam Skylark](<https://starwars.fandom.com/wiki/Bantam_Spectra>)[^Glove-4] in [July](<https://starwars.fandom.com/wiki/July>) [1992](<https://starwars.fandom.com/wiki/1992>).[^ERC-5]
 
 ## Appearances
 
@@ -40,7 +40,8 @@ In the new *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [canon](<
 [^Beware-the-Nameless-1]: *[The High Republic: Beware the Nameless](<https://starwars.fandom.com/wiki/The_High_Republic:_Beware_the_Nameless>)*
 [^Convergence-2]: *[The High Republic: Convergence](<https://starwars.fandom.com/wiki/The_High_Republic:_Convergence>)*
 [^OuterRim-3]: [*Star Wars*: Outer Rim](<https://starwars.fandom.com/wiki/Star_Wars:_Outer_Rim>)
-[^Guide-4]: *[A Guide to the Star Wars Universe, Second Edition, Revised and Expanded](<https://starwars.fandom.com/wiki/A_Guide_to_the_Star_Wars_Universe,_Second_Edition,_Revised_and_Expanded>)*
+[^Glove-4]: *[The Glove of Darth Vader](<https://starwars.fandom.com/wiki/The_Glove_of_Darth_Vader>)*
+[^ERC-5]: *[The Essential Reader's Companion](<https://starwars.fandom.com/wiki/The_Essential_Reader's_Companion>)*
 
 - Related categories:
-- Whaladons
+- [Whaladons](<https://starwars.fandom.com/wiki/Category:Whaladons>)

@@ -104,7 +104,7 @@ tags:
 > **Atmosphere:** Type I and Type II (Shu Mai's Compound)  
 > **Climate:** Hot and humid  
 > **Terrain:** Fungus forests  
-> **Fauna:** [Acklay - Legends](<https://starwars.fandom.com/wiki/Acklay/Legends>), [Manta (Felucia) - Legends](<https://starwars.fandom.com/wiki/Manta_(Felucia)/Legends>), Felucian ripper, [Gelagrub - Legends](<https://starwars.fandom.com/wiki/Gelagrub/Legends>), [Kaaten](<https://starwars.fandom.com/wiki/Kaaten>), [Rancor - Legends](<https://starwars.fandom.com/wiki/Rancor/Legends>), [Jungle rancor - Legends](<https://starwars.fandom.com/wiki/Jungle_rancor/Legends>), [Sarlacc - Legends](<https://starwars.fandom.com/wiki/Sarlacc/Legends>) and 2 more  
+> **Fauna:** [Acklay - Legends](<https://starwars.fandom.com/wiki/Acklay/Legends>), [Manta (Felucia) - Legends](<https://starwars.fandom.com/wiki/Manta_(Felucia)/Legends>), [Felucian ripper (2)](<https://starwars.fandom.com/wiki/Felucian_ripper>), [Gelagrub - Legends](<https://starwars.fandom.com/wiki/Gelagrub/Legends>), [Kaaten](<https://starwars.fandom.com/wiki/Kaaten>), [Rancor - Legends](<https://starwars.fandom.com/wiki/Rancor/Legends>), [Jungle rancor - Legends](<https://starwars.fandom.com/wiki/Jungle_rancor/Legends>), [Sarlacc - Legends](<https://starwars.fandom.com/wiki/Sarlacc/Legends>) and 2 more  
 > **Flora:** [Nysillin - Legends](<https://starwars.fandom.com/wiki/Nysillin/Legends>), [Yerdua poison-spitter - Legends](<https://starwars.fandom.com/wiki/Yerdua_poison-spitter/Legends>)  
 
 > [!info] People & power

@@ -47,7 +47,8 @@ tags:
 
 > [!note] World
 > **Terrain:** Rocky  
-> **Fauna:** [[Thylefire scorpion]]  
+> **Fauna:** [[E'roni stag]], [[Thylefire scorpion]], [[Nava spider]]  
+> **Flora:** [Asterpuff](<https://starwars.fandom.com/wiki/Asterpuff>), [Desert rose](<https://starwars.fandom.com/wiki/Desert_rose>), [Cactus flower](<https://starwars.fandom.com/wiki/Cactus_flower>), [Iazacal tree](<https://starwars.fandom.com/wiki/Iazacal_tree>), [Thorn tree](<https://starwars.fandom.com/wiki/Thorn_tree>)  
 
 > [!info] People & power
 > **Other species:** Human, Pantoran  

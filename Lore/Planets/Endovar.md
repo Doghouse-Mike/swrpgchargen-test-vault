@@ -3,8 +3,8 @@ title: "Endovar"
 aliases:
   - "Andovar"
 source: "https://starwars.fandom.com/wiki/Endovar"
-revision: 15708322
-archived: 2026-12-02
+revision: 15888090
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Jedi planets"
@@ -60,7 +60,7 @@ tags:
 > ―Kantam Sy
 >
 
-**Endovar** was a terrestrial [planet](<https://starwars.fandom.com/wiki/Planet>)[^Lightsaber-Collection-6] located in the [Endovar system](<https://starwars.fandom.com/wiki/Endovar_system>) within the [Terrabe sector](<https://starwars.fandom.com/wiki/Terrabe_sector>) of the [Mid Rim](<https://starwars.fandom.com/wiki/Mid_Rim_Territories>)[^Appendix-1] and [the Interior](<https://starwars.fandom.com/wiki/The_Interior>).[^The-Interior-2] It was situated in grid square M-10 of the [Standard Galactic Grid](<https://starwars.fandom.com/wiki/Standard_Galactic_Grid>).[^Appendix-1]
+**Endovar** was a terrestrial [planet](<https://starwars.fandom.com/wiki/Planet>)[^Lightsaber-Collection-6] located in the [Endovar system](<https://starwars.fandom.com/wiki/Endovar_system>) within the [Terrabe sector](<https://starwars.fandom.com/wiki/Terrabe_sector>) of the [Mid Rim](<https://starwars.fandom.com/wiki/Mid_Rim_Territories>)[^Appendix-1] and [the Interior](<https://starwars.fandom.com/wiki/The_Interior>).[^The-Interior-2] It was situated in grid square H-10 of the [Standard Galactic Grid](<https://starwars.fandom.com/wiki/Standard_Galactic_Grid>).[^Appendix-1]
 
 During the [High Republic Era](<https://starwars.fandom.com/wiki/High_Republic_Era>), a [Jedi Temple](<https://starwars.fandom.com/wiki/Jedi_Temple_(Endovar)>) of the [Jedi Order](<https://starwars.fandom.com/wiki/Jedi_Order>) was situated on Endovar.[^THRA-12-4] The [Jedi Masters](<https://starwars.fandom.com/wiki/Jedi_Master>) [Torban Buck](<https://starwars.fandom.com/wiki/Torban_Buck>) and [Kantam Sy](<https://starwars.fandom.com/wiki/Kantam_Sy>) both spent time on Endovar as [[Padawan|Padawans]]. On Endovar, the two participated in an event known as the [Great Jedi Rumble Race](<https://starwars.fandom.com/wiki/Great_Jedi_Rumble_Race>), though the tradition of hosting the race eventually stopped.[^THRA-11-3] [Grand Master](<https://starwars.fandom.com/wiki/Grand_Master>) [Yoda](<https://starwars.fandom.com/wiki/Yoda>) watched after a group of Padawans on the object for some time.[^Midnight-Horizon-5] At some point, Sy's future Padawan, [Lula Talisola](<https://starwars.fandom.com/wiki/Lula_Mrala-Talisola>), was present alongside them and Yoda at the [Jedi temple](<https://starwars.fandom.com/wiki/Jedi_temple>) on Endovar.[^THRA-12-4] The [Jedi](<https://starwars.fandom.com/wiki/Jedi>) also had a pen where they looked after [[Happabore|Happabores]] on Endovar, including one named [Monsalmo](<https://starwars.fandom.com/wiki/Monsalmo>). Endovar was also known to have very frequent [seasonal](<https://starwars.fandom.com/wiki/Season>) festivals.[^Midnight-Horizon-5]
 
@@ -108,4 +108,4 @@ Endovar later appeared in flashbacks in *[The High Republic: Midnight Horizon](<
 [^High-Republic-Lightsaber-Collection-13]: *[Star Wars: The High Republic: The Lightsaber Collection](<https://starwars.fandom.com/wiki/Star_Wars:_The_High_Republic:_The_Lightsaber_Collection>)*
 
 - Related categories:
-- Endovar locations
+- [Endovar locations](<https://starwars.fandom.com/wiki/Category:Endovar_locations>)

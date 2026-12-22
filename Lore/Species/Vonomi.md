@@ -3,8 +3,8 @@ title: "Vonomi"
 aliases:
   - "Rangthang's species"
 source: "https://starwars.fandom.com/wiki/Vonomi"
-revision: 15822127
-archived: 2026-12-03
+revision: 15887700
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Sentient species"

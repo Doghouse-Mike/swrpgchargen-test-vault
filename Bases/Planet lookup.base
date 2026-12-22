@@ -1,5 +1,8 @@
+# Open this in the right sidebar: it lists the planets related to whatever note
+# you are reading (a species, a trade route, a region/sector/system, a faction).
+# "this" is the note open in the main pane.
 formulas:
-  native: list(native_species_names).contains(this.file.basename)
+  native: 'list(native_species_names).contains(this.file.basename)'
 properties:
   formula.native:
     displayName: Native
@@ -10,8 +13,8 @@ views:
     name: Species found here
     filters:
       and:
-        - file.inFolder("Lore/Cheatsheets")
-        - list(species_names).contains(this.file.basename)
+        - 'file.inFolder("Lore/Cheatsheets")'
+        - 'list(species_names).contains(this.file.basename)'
     groupBy:
       property: formula.native
       direction: DESC
@@ -29,8 +32,8 @@ views:
     name: On this trade route
     filters:
       and:
-        - file.inFolder("Lore/Cheatsheets")
-        - list(route_names).contains(this.file.basename)
+        - 'file.inFolder("Lore/Cheatsheets")'
+        - 'list(route_names).contains(this.file.basename)'
     order:
       - file.name
       - grid_square
@@ -44,8 +47,8 @@ views:
     name: In this region, sector or system
     filters:
       and:
-        - file.inFolder("Lore/Cheatsheets")
-        - list(place_names).contains(this.file.basename)
+        - 'file.inFolder("Lore/Cheatsheets")'
+        - 'list(place_names).contains(this.file.basename)'
     order:
       - file.name
       - grid_square
@@ -60,8 +63,8 @@ views:
     name: Held or contested by
     filters:
       and:
-        - file.inFolder("Lore/Cheatsheets")
-        - list(ruler_names).contains(this.file.basename)
+        - 'file.inFolder("Lore/Cheatsheets")'
+        - 'list(ruler_names).contains(this.file.basename)'
     order:
       - file.name
       - grid_square

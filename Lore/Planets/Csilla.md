@@ -1,8 +1,8 @@
 ---
 title: "Csilla"
 source: "https://starwars.fandom.com/wiki/Csilla"
-revision: 15706754
-archived: 2026-12-02
+revision: 15894331
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Csilla system locations"
@@ -82,7 +82,7 @@ tags:
 > ―An artist, in his journal
 >
 
-**Csilla** (pronounced /[ˈt͡ʃiːlə](https://en.wikipedia.org/wiki/IPA_chart_for_English_dialects)/) was a [frigid](<https://starwars.fandom.com/wiki/Temperature>), [ice](<https://starwars.fandom.com/wiki/Water>)-locked [planet](<https://starwars.fandom.com/wiki/Planet>) in the [Unknown Regions](<https://starwars.fandom.com/wiki/Unknown_Regions>). It was the [homeworld](<https://starwars.fandom.com/wiki/Homeworld>) of the [sentient](<https://starwars.fandom.com/wiki/Sentience>), near-human [[Chiss]] [[Species|species]] and the [capital](<https://starwars.fandom.com/wiki/Capital>) world of the [Chiss Ascendancy](<https://starwars.fandom.com/wiki/Chiss_Ascendancy>). Though largely unknown to the wider [galaxy](<https://starwars.fandom.com/wiki/The_galaxy>) during the [age](<https://starwars.fandom.com/wiki/Imperial_Era>) of the Galactic Empire, [[Scout|exploratory]] missions to the Unknown Regions conducted [years](<https://starwars.fandom.com/wiki/Standard_year>) later revealed Csilla and other worlds that could be reached through cautious [hyperspace](<https://starwars.fandom.com/wiki/Hyperspace>) jumps.
+**Csilla** was a [frigid](<https://starwars.fandom.com/wiki/Temperature>), [ice](<https://starwars.fandom.com/wiki/Water>)-locked [planet](<https://starwars.fandom.com/wiki/Planet>) in the [Unknown Regions](<https://starwars.fandom.com/wiki/Unknown_Regions>). It was the [homeworld](<https://starwars.fandom.com/wiki/Homeworld>) of the [sentient](<https://starwars.fandom.com/wiki/Sentience>), [[Near-human (2)|near-human]] [[Chiss]] [[Species|species]] and the [capital](<https://starwars.fandom.com/wiki/Capital>) world of the [Chiss Ascendancy](<https://starwars.fandom.com/wiki/Chiss_Ascendancy>). Though largely unknown to the wider [galaxy](<https://starwars.fandom.com/wiki/The_galaxy>) during the [age](<https://starwars.fandom.com/wiki/Imperial_Era>) of the Galactic Empire, [[Scout|exploratory]] missions to the Unknown Regions conducted [years](<https://starwars.fandom.com/wiki/Standard_year>) later revealed Csilla and other worlds that could be reached through cautious [hyperspace](<https://starwars.fandom.com/wiki/Hyperspace>) jumps.
 
 ## Description
 
@@ -187,4 +187,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Csilla)
 
 - Related categories:
-- Csilla locations
+- [Csilla locations](<https://starwars.fandom.com/wiki/Category:Csilla_locations>)

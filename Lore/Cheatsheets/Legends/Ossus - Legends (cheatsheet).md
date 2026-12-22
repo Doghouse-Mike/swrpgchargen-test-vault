@@ -7,6 +7,7 @@ region:
 sector:
   - "Auril sector - Legends"
 system:
+  - "Auril systems"
   - "Adega system - Legends"
 grid_square: "R-6"
 climate:
@@ -42,6 +43,7 @@ place_names:
   - "Outer Rim Territories - Legends"
   - "The Slice - Legends"
   - "Auril sector - Legends"
+  - "Auril systems"
   - "Adega system - Legends"
 ruler_names:
   - "Xim's empire"
@@ -72,7 +74,7 @@ tags:
 > **Grid square:** R-6  
 > **Region:** [Outer Rim Territories - Legends](<https://starwars.fandom.com/wiki/Outer_Rim_Territories/Legends>), [The Slice - Legends](<https://starwars.fandom.com/wiki/The_Slice/Legends>)  
 > **Sector:** [Auril sector - Legends](<https://starwars.fandom.com/wiki/Auril_sector/Legends>)  
-> **System:** [Adega system - Legends](<https://starwars.fandom.com/wiki/Adega_system/Legends>)  
+> **System:** [Auril systems](<https://starwars.fandom.com/wiki/Auril_systems>), [Adega system - Legends](<https://starwars.fandom.com/wiki/Adega_system/Legends>)  
 > **Suns:** [Adega Prime](<https://starwars.fandom.com/wiki/Adega_Prime>), [Adega Besh](<https://starwars.fandom.com/wiki/Adega_Besh>)  
 > **Orbital position:** 3  
 > **Moons:** 2:, Mim, Nerit  

@@ -57,6 +57,7 @@ tags:
 > **Terrain:** Fields  
 
 > [!info] People & power
+> **Population:** 100–500 million (c. 25 ABY)  
 > **Other species:** Human  
 > **Demonym:** Uyterese; Uyterran  
 > **Languages:** [Galactic Basic Standard - Legends](<https://starwars.fandom.com/wiki/Galactic_Basic_Standard/Legends>)  
@@ -64,7 +65,7 @@ tags:
 
 > [!tip] Trade & places
 > **Exports:** Food  
-> **Major cities:** [Visdic](<https://starwars.fandom.com/wiki/Visdic>)  
+> **Points of interest:** [Visdic territories](<https://starwars.fandom.com/wiki/Visdic_territories>)  
 
 ## Through the eras
 

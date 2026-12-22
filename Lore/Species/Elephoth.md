@@ -1,8 +1,8 @@
 ---
 title: "Elephoth"
 source: "https://starwars.fandom.com/wiki/Elephoth"
-revision: 14952170
-archived: 2026-12-02
+revision: 15901201
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Creatures of Dagobah"
@@ -68,3 +68,4 @@ Although elephoths are said to have two large trunks in *[The Empire Strikes Bac
 In other languages
 
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%A8%E3%83%AC%E3%83%95%E3%82%A9%E3%82%B9)
+- [polski](https://www.ossus.pl/biblioteka/S%C5%82oniomut)

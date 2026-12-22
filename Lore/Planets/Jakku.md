@@ -1,8 +1,8 @@
 ---
 title: "Jakku"
 source: "https://starwars.fandom.com/wiki/Jakku"
-revision: 15884901
-archived: 2026-12-02
+revision: 15899722
+archived: 2026-12-21
 categories:
   - "Category - Arboreal planets"
   - "Category - Canon articles"
@@ -161,7 +161,7 @@ tags:
 > ―[Grand Moff](<https://starwars.fandom.com/wiki/Grand_Moff>) [Randd](<https://starwars.fandom.com/wiki/Randd>)
 >
 
-**Jakku** was a remote [desert](<https://starwars.fandom.com/wiki/Desert>) [planet](<https://starwars.fandom.com/wiki/Planet>) located in the [Jakku system](<https://starwars.fandom.com/wiki/Jakku_system>) in [the galaxy](<https://starwars.fandom.com/wiki/The_galaxy>)'s [Inner Rim](<https://starwars.fandom.com/wiki/Inner_Rim_Territories>) and was the [homeworld](<https://starwars.fandom.com/wiki/Homeworld>) of the [[Teedo]] and [[Uthuthma]] [[Species|species]]. Though considered by many within the [galaxy](<https://starwars.fandom.com/wiki/Galaxy>) to be distant and relatively worthless, Jakku was the site of important events that would shape galactic [history](<https://starwars.fandom.com/wiki/Timeline_of_galactic_history>). In [5 ABY](<https://starwars.fandom.com/wiki/5_ABY>), Jakku was the site of the pivotal [Battle of Jakku](<https://starwars.fandom.com/wiki/Battle_of_Jakku>), which ended the [Galactic Civil War](<https://starwars.fandom.com/wiki/Galactic_Civil_War>) in favor of the [New Republic](<https://starwars.fandom.com/wiki/New_Republic>) and the [collapse](<https://starwars.fandom.com/wiki/Galactic_Concordance>) of the [Galactic Empire](<https://starwars.fandom.com/wiki/Galactic_Empire>).
+**Jakku** was a remote [desert](<https://starwars.fandom.com/wiki/Desert>) [planet](<https://starwars.fandom.com/wiki/Planet>) located in the [Jakku system](<https://starwars.fandom.com/wiki/Jakku_system>) in [the galaxy](<https://starwars.fandom.com/wiki/The_galaxy>)'s [Inner Rim](<https://starwars.fandom.com/wiki/Inner_Rim_Territories>) and was the [homeworld](<https://starwars.fandom.com/wiki/Homeworld>) of the [[Teedo]] and [[Uthuthma]] [[Species|species]]. Though considered by many within the [galaxy](<https://starwars.fandom.com/wiki/Galaxy>) to be distant and relatively worthless, Jakku was the site of important events that would shape galactic [history](<https://starwars.fandom.com/wiki/Timeline_of_galactic_history>). In [5 ABY](<https://starwars.fandom.com/wiki/5_ABY>), Jakku was the site of the pivotal [Battle of Jakku](<https://starwars.fandom.com/wiki/Battle_of_Jakku>), which ended the [Galactic Civil War](<https://starwars.fandom.com/wiki/Galactic_Civil_War>) in favor of the [New Republic](<https://starwars.fandom.com/wiki/New_Republic>) and the unconditional [surrender](<https://starwars.fandom.com/wiki/Galactic_Concordance>) and fall of the [Galactic Empire](<https://starwars.fandom.com/wiki/Galactic_Empire>).
 
 [A generation later](<https://starwars.fandom.com/wiki/34_ABY>), the planet was the [home](<https://starwars.fandom.com/wiki/Homeworld>) of the [[Scavenger|scavenger]] [Rey](<https://starwars.fandom.com/wiki/Rey_Skywalker>), who became involved in the events of the [Cold War](<https://starwars.fandom.com/wiki/Cold_War>) after helping the former [First Order](<https://starwars.fandom.com/wiki/First_Order>) [stormtrooper](<https://starwars.fandom.com/wiki/First_Order_stormtrooper>) [Finn](<https://starwars.fandom.com/wiki/Finn>) and the [astromech droid](<https://starwars.fandom.com/wiki/Astromech_droid>) [BB-8](<https://starwars.fandom.com/wiki/BB-8>) escape offworld with a [map](<https://starwars.fandom.com/wiki/Map_to_Skywalker>) leading to the missing [Jedi](<https://starwars.fandom.com/wiki/Jedi>) [Luke Skywalker](<https://starwars.fandom.com/wiki/Luke_Skywalker>).
 
@@ -238,12 +238,12 @@ After the New Republic's [Galactic Senate](<https://starwars.fandom.com/wiki/New
 
 During the Battle of Jakku, Imperial and New Republic forces fought on both space and land. The Imperial fleet formed a tight defensive formation around the [Super Star Destroyer](<https://starwars.fandom.com/wiki/Super_Star_Destroyer>) *[Ravager](<https://starwars.fandom.com/wiki/Ravager>)*. The [New Republic Defense Fleet](<https://starwars.fandom.com/wiki/New_Republic_Defense_Fleet>) was unable to penetrate this thick wall until the [Star Destroyer](<https://starwars.fandom.com/wiki/Star_Destroyer>) *[Punishment](<https://starwars.fandom.com/wiki/Punishment>)* broke formation and rammed the [*Starhawk*-class battleship](<https://starwars.fandom.com/wiki/Starhawk-class_battleship>) *[Amity](<https://starwars.fandom.com/wiki/Amity>)*. This explosion created a gap which allowed the *Amity*'s sister ship *[Concord](<https://starwars.fandom.com/wiki/Concord>)* to bombard the *Ravager*. Despite being crippled, the *Concord*'s commander Agate used her ship's powerful [tractor beam](<https://starwars.fandom.com/wiki/Tractor_beam>) to drag the Super Star Destroyer down to the surface; turning the tide of the battle in the New Republic's favor.[^Empire-s-End-11]
 
-![The final battle of the Galactic Civil War was fought on Jakku between the New Republic and the remnants of the Galactic Empire.|300](https://static.wikia.nocookie.net/starwars/images/a/af/Battle_of_Jakku.jpg/revision/latest/scale-to-width-down/800)
+![The final battle of the Galactic Civil War was fought on Jakku between the New Republic and the Galactic Empire.|300](https://static.wikia.nocookie.net/starwars/images/a/af/Battle_of_Jakku.jpg/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
-> The final battle of the Galactic Civil War was fought on Jakku between the New Republic and the remnants of the Galactic Empire.
+> The final battle of the Galactic Civil War was fought on Jakku between the New Republic and the Galactic Empire.
 
-The final battle of the Galactic Civil War was fought on Jakku between the New Republic and the remnants of the Galactic Empire.
+The final battle of the Galactic Civil War was fought on Jakku between the New Republic and the Galactic Empire.
 
 Meanwhile, New Republic ground forces under [Lieutenant General](<https://starwars.fandom.com/wiki/Lieutenant_General>) [Brockway](<https://starwars.fandom.com/wiki/Brockway>) assaulted the main Imperial base and weapons facility. Many from both sides were killed or crushed by falling debris from the space battle. Mister Bones was destroyed during the battle after reuniting with Temmin.[^Empire-s-End-11] In an attempt to prevent New Republic forces from capturing her ship, Captain [Ciena Ree](<https://starwars.fandom.com/wiki/Ciena_Ree>) crashed her Star Destroyer *[Inflictor](<https://starwars.fandom.com/wiki/Inflictor>)* onto the planet's surface. She was rescued by her lover New Republic [[Pilot|pilot]] [Thane Kyrell](<https://starwars.fandom.com/wiki/Thane_Kyrell>).[^Lost-Stars-22] Meanwhile, Norra joined forces with Sloane and Brentin to hunt down Rax.[^Empire-s-End-11]
 
@@ -460,8 +460,8 @@ In other languages
 - [中文](https://starwars.fandom.com/zh/wiki/%E8%B4%BE%E5%BA%93%E6%98%9F)
 
 - Related categories:
-- Jakku locations
-- Battles of Jakku
-- Creatures of Jakku
-- Jakkuvians
-- Plants of Jakku
+- [Jakku locations](<https://starwars.fandom.com/wiki/Category:Jakku_locations>)
+- [Battles of Jakku](<https://starwars.fandom.com/wiki/Category:Battles_of_Jakku>)
+- [Creatures of Jakku](<https://starwars.fandom.com/wiki/Category:Creatures_of_Jakku>)
+- [Jakkuvians](<https://starwars.fandom.com/wiki/Category:Jakkuvians>)
+- [Plants of Jakku](<https://starwars.fandom.com/wiki/Category:Plants_of_Jakku>)

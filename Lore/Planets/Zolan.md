@@ -1,8 +1,8 @@
 ---
 title: "Zolan"
 source: "https://starwars.fandom.com/wiki/Zolan"
-revision: 15870827
-archived: 2026-12-02
+revision: 15885664
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Lambda sector locations"
@@ -67,26 +67,26 @@ Zolan was a [warm](<https://starwars.fandom.com/wiki/Temperature>) and dry [plan
 
 ### Solar activity spike
 
-During the evolutionary development the [sentient](<https://starwars.fandom.com/wiki/Sentience>) [[Clawdite]] species, a [sudden spike in solar activity](<https://starwars.fandom.com/wiki/Zolan_solar_activity_spike>) exposed Zolan to intense [radiation](<https://starwars.fandom.com/wiki/Radiation>), triggering the mass [extinction](<https://starwars.fandom.com/wiki/Death>) of most lifeforms on the planet. Much of the surface became desolate wastelands, leading to resource scarcity for the Clawdites. Eventually, [[Plant|plants]] and animals reclaimed the most devastated regions.[^No-Disintegrations-2]
+During the evolutionary development of the [sentient](<https://starwars.fandom.com/wiki/Sentience>) [[Clawdite]] [[Species|species]], a [sudden spike in solar activity](<https://starwars.fandom.com/wiki/Zolan_solar_activity_spike>) exposed Zolan to intense [radiation](<https://starwars.fandom.com/wiki/Radiation>), triggering the mass [extinction](<https://starwars.fandom.com/wiki/Death>) of most lifeforms on the planet. Much of the surface became desolate wastelands, leading to resource scarcity for the Clawdites. Eventually, [[Plant|plants]] and animals reclaimed the most devastated regions.[^No-Disintegrations-2]
 
-Surviving life was forced to develop new traits to survive the radiation. Many species, including the Clawdites and the predatory [[Monzu|monzu]], adapted the ability to [change](<https://starwars.fandom.com/wiki/Changeling>) their skin color and [modify](<https://starwars.fandom.com/wiki/Morph>) their body shape, while others developed [[Bone|bony]] plating. After the [star](<https://starwars.fandom.com/wiki/Star>)'s emission cycle concluded, radiation subsided to survivable levels,[^No-Disintegrations-2] though Zolan was considered a quarantined world.[^Helmet-Collection-10-5]
+Surviving life was forced to develop new traits to survive the radiation. Many species, including the Clawdites and the [[Monzu|monzu]], adapted the ability to [change](<https://starwars.fandom.com/wiki/Changeling>) their skin color and [modify](<https://starwars.fandom.com/wiki/Morph>) their body shape, while others developed [[Bone|bony]] plating. After the [star](<https://starwars.fandom.com/wiki/Star>)'s emission cycle concluded, radiation subsided to survivable levels,[^No-Disintegrations-2] though Zolan was considered a quarantined world.[^Helmet-Collection-10-5]
 
 ### Later history
 
-Virtually all Clawdites were fluent in [Galactic Basic Standard](<https://starwars.fandom.com/wiki/Galactic_Basic_Standard>),[^No-Disintegrations-2] the most widely spoken language in [the galaxy](<https://starwars.fandom.com/wiki/The_galaxy>).[^Aliens-of-the-Galaxy-6] As a result, [Zolanese](<https://starwars.fandom.com/wiki/Zolanese>), the native language of Zolan, was rarely heard offworld and was primarily spoken in the planet's rural regions.[^No-Disintegrations-2]
+Virtually all Clawdites were fluent in [Galactic Basic Standard](<https://starwars.fandom.com/wiki/Galactic_Basic_Standard>),[^No-Disintegrations-2] the most widely spoken [language](<https://starwars.fandom.com/wiki/Language>) in [the galaxy](<https://starwars.fandom.com/wiki/The_galaxy>).[^Aliens-of-the-Galaxy-6] As a result, [Zolanese](<https://starwars.fandom.com/wiki/Zolanese>), the native language of Zolan, was rarely heard offworld and was primarily spoken in the planet's rural regions.[^No-Disintegrations-2]
 
-![Cato Parasitti, a famous native of Zolan.|230](https://static.wikia.nocookie.net/starwars/images/7/72/CatoParasitti-TCWCEJtB.png/revision/latest/scale-to-width-down/800)
+![Cato Parasitti was a famous native of Zolan.|230](https://static.wikia.nocookie.net/starwars/images/7/72/CatoParasitti-TCWCEJtB.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
-> Cato Parasitti, a famous native of Zolan.
+> Cato Parasitti was a famous native of Zolan.
 
-Cato Parasitti, a famous native of Zolan.
+Cato Parasitti was a famous native of Zolan.
 
 As a society comprised entirely by changelings, Clawdites on Zolan developed systems to verify identity. [Political](<https://starwars.fandom.com/wiki/Politics>) and social groups maintained open records so that individuals could freely cross-check one another's work. Many Clawdites felt that because they were primarily known throughout the galaxy for their changeling abilities, the planet's technological and cultural exports were ignored.[^No-Disintegrations-2]
 
 The [Mabari](<https://starwars.fandom.com/wiki/Mabari>) were an ancient [monastic](<https://starwars.fandom.com/wiki/Monk>) order of [warrior-knights](<https://starwars.fandom.com/wiki/Soldier>) that originated on Zolan.[^Helmet-Collection-39-7]
 
-Zolan was the homeworld of [Zam Wesell](<https://starwars.fandom.com/wiki/Zam_Wesell>), a Clawdite [[Assassin|assassin]] active during the [waning years](<https://starwars.fandom.com/wiki/Republic_Era>) of the [Galactic Republic](<https://starwars.fandom.com/wiki/Galactic_Republic>).[^Ultimate-SW-8] After years of training with the Mabari, Wesell left the order due to disagreements with their rigid principles.[^Helmet-Collection-39-7] [Cato Parasitti](<https://starwars.fandom.com/wiki/Cato_Parasitti>) was another Clawdite from Zolan who gained a reputation as a [bounty hunter](<https://starwars.fandom.com/wiki/Bounty_hunter>) and operated during the [Clone Wars](<https://starwars.fandom.com/wiki/Clone_Wars>) between the Republic and the [Confederacy of Independent Systems](<https://starwars.fandom.com/wiki/Confederacy_of_Independent_Systems>).[^HC-39-highlights-9]
+Zolan was the [homeworld](<https://starwars.fandom.com/wiki/Homeworld>) of [Zam Wesell](<https://starwars.fandom.com/wiki/Zam_Wesell>), a Clawdite [[Assassin|assassin]] active during the [waning years](<https://starwars.fandom.com/wiki/Republic_Era>) of the [Galactic Republic](<https://starwars.fandom.com/wiki/Galactic_Republic>).[^Ultimate-SW-8] After years of training with the Mabari, Wesell left the order due to disagreements with their rigid principles.[^Helmet-Collection-39-7] [Cato Parasitti](<https://starwars.fandom.com/wiki/Cato_Parasitti>) was another Clawdite from Zolan who gained a reputation as a [bounty hunter](<https://starwars.fandom.com/wiki/Bounty_hunter>) and operated during the [Clone Wars](<https://starwars.fandom.com/wiki/Clone_Wars>) between the Republic and the [Confederacy of Independent Systems](<https://starwars.fandom.com/wiki/Confederacy_of_Independent_Systems>).[^HC-39-highlights-9]
 
 ## Behind the scenes
 

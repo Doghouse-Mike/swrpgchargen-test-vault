@@ -1,8 +1,8 @@
 ---
 title: "Champala"
 source: "https://starwars.fandom.com/wiki/Champala"
-revision: 15705321
-archived: 2026-12-02
+revision: 15898159
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Galactic Empire planets"
@@ -104,6 +104,7 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Champala)
 - [français](https://starwars.fandom.com/fr/wiki/Champala)
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%A9%E1%83%90%E1%83%9B%E1%83%9E%E1%83%90%E1%83%9A%E1%83%90)
+- [polski](https://www.ossus.pl/biblioteka/Champala)
 
 - Related categories:
-- Champala locations
+- [Champala locations](<https://starwars.fandom.com/wiki/Category:Champala_locations>)

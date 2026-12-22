@@ -49,7 +49,7 @@ tags:
 
 > [!note] World
 > **Terrain:** Tropics  
-> **Fauna:** [Hueche - Legends](<https://starwars.fandom.com/wiki/Hueche/Legends>), [Pisto](<https://starwars.fandom.com/wiki/Pisto>), [Toothspike raptor - Legends](<https://starwars.fandom.com/wiki/Toothspike_raptor/Legends>)  
+> **Fauna:** [Hueche - Legends](<https://starwars.fandom.com/wiki/Hueche/Legends>), [Pisto - Legends](<https://starwars.fandom.com/wiki/Pisto/Legends>), [Toothspike raptor - Legends](<https://starwars.fandom.com/wiki/Toothspike_raptor/Legends>)  
 
 > [!info] People & power
 > **Population:** 100 million to 500 million (c. 25 ABY)  

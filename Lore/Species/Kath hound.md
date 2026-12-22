@@ -1,8 +1,8 @@
 ---
 title: "Kath hound"
 source: "https://starwars.fandom.com/wiki/Kath_hound"
-revision: 15712206
-archived: 2026-12-02
+revision: 15894837
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Carnivorous creatures"
@@ -36,7 +36,7 @@ tags:
 
 **Kath hounds** were a fierce canine [[Species|species]] of pack hunters[^Savage-Spirits-1] found on the [planet](<https://starwars.fandom.com/wiki/Planet>) [[Dantooine]][^BMF-2] that could be leashed.[^Phasma-3] They were about one [meter](<https://starwars.fandom.com/wiki/Meter>) in height and had cloven hooves,[^BMF-2] thick fur and strong jaws. There were a number of subspecies of kath hounds, including variants with powerful, curving horns. Some [xenobiologists](<https://starwars.fandom.com/wiki/Xenobiologist>) attempted to categorize some varieties as more powerful or dangerous than others, but in truth, all members of the species were lethal hunters, especially when hunting alongside their pack mates.[^Savage-Spirits-1]
 
-Some attempts have been made to breed or genetically engineer improved versions of the species, such as highly aggressive and near uncontrollable [[Salky hound|salky hounds]], but few real improvements have been made.[^Savage-Spirits-1] Eventually they became a rare sight on Dantooine, due to many being captured as pets or guard animals.[^BMF-2]
+Some attempts were made to breed or genetically engineer improved versions of the species, such as highly aggressive and near uncontrollable [[Salky hound|salky hounds]], but few real improvements were made.[^Savage-Spirits-1] Eventually they became a rare sight on Dantooine, due to many being captured as pets or guard animals.[^BMF-2]
 
 [Captain](<https://starwars.fandom.com/wiki/Captain>) [Cardinal](<https://starwars.fandom.com/wiki/Archex>) of the [First Order](<https://starwars.fandom.com/wiki/First_Order>) believed that in regards to Captain [Phasma](<https://starwars.fandom.com/wiki/Phasma>), [[General]] [Armitage Hux](<https://starwars.fandom.com/wiki/Armitage_Hux>) believed he had a kath hound that could be leashed, but in reality had a [[Rancor|rancor]] waiting for the gate to open.[^Phasma-3]
 

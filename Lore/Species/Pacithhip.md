@@ -1,8 +1,8 @@
 ---
 title: "Pacithhip"
 source: "https://starwars.fandom.com/wiki/Pacithhip"
-revision: 15836174
-archived: 2026-12-02
+revision: 15901712
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Elephantine sentient species"
@@ -75,4 +75,4 @@ In other languages
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%91%E3%82%B7%E3%82%B9%E3%83%92%E3%83%83%E3%83%97)
 
 - Related categories:
-- Pacithhip
+- [Pacithhip](<https://starwars.fandom.com/wiki/Category:Pacithhip>)

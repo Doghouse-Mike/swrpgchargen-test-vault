@@ -9,6 +9,7 @@ system:
   - "Rampa system"
 grid_square: "S-4"
 trade_routes:
+  - "Rampa Rapids (2)"
   - "Bubble Wink"
 affiliation:
   - "Rampa II Port Authority"
@@ -17,6 +18,7 @@ place_names:
   - "Corporate Sector"
   - "Rampa system"
 route_names:
+  - "Rampa Rapids (2)"
   - "Bubble Wink"
 ruler_names:
   - "Rampa II Port Authority"
@@ -32,7 +34,7 @@ tags:
 > **Region:** [Outer Rim Territories](<https://starwars.fandom.com/wiki/Outer_Rim_Territories>)  
 > **Sector:** [Corporate Sector](<https://starwars.fandom.com/wiki/Corporate_Sector>)  
 > **System:** [Rampa system](<https://starwars.fandom.com/wiki/Rampa_system>)  
-> **Trade routes:** [Bubble Wink](<https://starwars.fandom.com/wiki/Bubble_Wink>)  
+> **Trade routes:** [Rampa Rapids (2)](<https://starwars.fandom.com/wiki/Rampa_Rapids>), [Bubble Wink](<https://starwars.fandom.com/wiki/Bubble_Wink>)  
 
 > [!info] People & power
 > **Affiliation:** [Rampa II Port Authority](<https://starwars.fandom.com/wiki/Rampa_II_Port_Authority>)  

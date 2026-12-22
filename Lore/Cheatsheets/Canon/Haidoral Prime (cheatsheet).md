@@ -57,7 +57,7 @@ tags:
 
 > [!tip] Trade & places
 > **Major cities:** [Haidoral Administrative Center One](<https://starwars.fandom.com/wiki/Haidoral_Administrative_Center_One>)  
-> **Points of interest:** Governor's mansion  
+> **Points of interest:** [Governor's mansion (2)](<https://starwars.fandom.com/wiki/Governor's_mansion>)  
 
 ## Through the eras
 

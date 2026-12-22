@@ -3,8 +3,8 @@ title: "Gelagrub"
 aliases:
   - "Felucian ground beetle"
 source: "https://starwars.fandom.com/wiki/Gelagrub"
-revision: 15812730
-archived: 2026-12-02
+revision: 15898165
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Creatures of Felucia"
@@ -81,4 +81,5 @@ In other languages
 
 - [čeština](https://starwars.fandom.com/cs/wiki/Gelagrub)
 - [español](https://starwars.fandom.com/es/wiki/Gelagrub)
+- [polski](https://www.ossus.pl/biblioteka/Gelagrub)
 - [Türkçe](https://starwarsturkiye.com/wiki/Gelagrub)

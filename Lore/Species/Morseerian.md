@@ -1,8 +1,8 @@
 ---
 title: "Morseerian"
 source: "https://starwars.fandom.com/wiki/Morseerian"
-revision: 15728668
-archived: 2026-12-02
+revision: 15897940
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Methane-breathing sentient species"
@@ -121,8 +121,7 @@ The head of the [[Rodian]] originally fit the head of a four-armed creature name
 
 ## Sources
 
-
-   [Han Solo](https://web.archive.org/web/20140623184043/http://starwars.com/explore/encyclopedia/characters/hansolo) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/characters/hansolo) is defunct)
+- [Han Solo](https://web.archive.org/web/20140623184043/http://starwars.com/explore/encyclopedia/characters/hansolo) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/characters/hansolo) is defunct)
 - *[Star Wars: Absolutely Everything You Need to Know](<https://starwars.fandom.com/wiki/Star_Wars:_Absolutely_Everything_You_Need_to_Know>)*
 - *[The Art of Star Wars: Uprising](<https://starwars.fandom.com/wiki/The_Art_of_Star_Wars:_Uprising>)*
 - [*Star Wars Helmet Collection*: Zuckuss](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_78>) Weapons & Uniforms: Mos Eisley Spaceport Cantina (Picture only)
@@ -142,6 +141,7 @@ The head of the [[Rodian]] originally fit the head of a four-armed creature name
    *[Disney Gallery: The Mandalorian](<https://starwars.fandom.com/wiki/Disney_Gallery:_The_Mandalorian>)* — "[Connections](<https://starwars.fandom.com/wiki/Connections_(Disney_Gallery:_The_Mandalorian)>)"
 - [*Star Wars* Day-at-a-Time Calendar 2023](<https://starwars.fandom.com/wiki/Star_Wars_Day-at-a-Time_Calendar_2023>)
 - *[Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia:_The_Comprehensive_Guide_to_the_Star_Wars_Galaxy>)*
+- "[Database](<https://starwars.fandom.com/wiki/Database>)" — [*Star Wars - Das offizielle Magazin* 124](<https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_124>)
 - [DD-BD](https://www.starwars.com/databank/dd-bd) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20181208104103/https://www.starwars.com/databank/dd-bd))
 
 ## Notes and references
@@ -198,4 +198,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Morseerianie)
 
 - Related categories:
-- Morseerians
+- [Morseerians](<https://starwars.fandom.com/wiki/Category:Morseerians>)

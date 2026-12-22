@@ -3,8 +3,8 @@ title: "Mammal"
 aliases:
   - "Mammalian"
 source: "https://starwars.fandom.com/wiki/Mammal"
-revision: 15816277
-archived: 2026-12-02
+revision: 15887728
+archived: 2026-12-21
 categories:
   - "Category - Biological classifications"
   - "Category - Canon articles"
@@ -78,5 +78,5 @@ In other languages
 - [日本語](https://starwars.fandom.com/ja/wiki/%E5%93%BA%E4%B9%B3%E9%A1%9E)
 
 - Related categories:
-- Mammals
-- Mammalian sentient species
+- [Mammals](<https://starwars.fandom.com/wiki/Category:Mammals>)
+- [Mammalian sentient species](<https://starwars.fandom.com/wiki/Category:Mammalian_sentient_species>)

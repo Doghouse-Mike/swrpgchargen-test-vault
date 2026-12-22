@@ -1,8 +1,8 @@
 ---
 title: "Doshian jellyfish"
 source: "https://starwars.fandom.com/wiki/Doshian_jellyfish"
-revision: 15671813
-archived: 2026-12-02
+revision: 15892506
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Creatures of Trandosha"
@@ -42,6 +42,7 @@ In the current *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [cano
 ## Sources
 
 - "[Kashyyyk and Other Planets in the Mid Rim](<https://starwars.fandom.com/wiki/Kashyyyk_and_Other_Planets_in_the_Mid_Rim>)" — *[Star Wars Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_(series)>)*
+- [*Star Wars: Darth Vader* 61](<https://starwars.fandom.com/wiki/Star_Wars:_Darth_Vader_61>) [Planets: Trandosha](<https://starwars.fandom.com/wiki/Planets_(department)>)
 
 ## Notes and references
 

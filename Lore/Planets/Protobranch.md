@@ -1,8 +1,8 @@
 ---
 title: "Protobranch"
 source: "https://starwars.fandom.com/wiki/Protobranch"
-revision: 15529437
-archived: 2026-12-02
+revision: 15901722
+archived: 2026-12-21
 categories:
   - "Category - Agriworlds"
   - "Category - Canon articles"
@@ -65,9 +65,9 @@ tags:
 
 **Protobranch** was an [agriworld](<https://starwars.fandom.com/wiki/Agriworld>)[^Dooku-Jedi-Lost-1] and the [homeworld](<https://starwars.fandom.com/wiki/Homeworld>) of the [[Bivall]] [[Species|species]],[^Alien-Archive-4] including the [[Scientist|scientist]] [Sionver Boll](<https://starwars.fandom.com/wiki/Sionver_Boll>), who served the [Galactic Republic](<https://starwars.fandom.com/wiki/Galactic_Republic>) during the [Clone Wars](<https://starwars.fandom.com/wiki/Clone_Wars>).[^USW-5]
 
-[Sifo-Dyas](<https://starwars.fandom.com/wiki/Sifo-Dyas>) had a [Force vision](<https://starwars.fandom.com/wiki/Force_vision>) of a catastrophic solar storm threatening the planet Protobranch. Despite the support of [Dooku](<https://starwars.fandom.com/wiki/Dooku>) and [Kostana](<https://starwars.fandom.com/wiki/Lene_Kostana>), the [Jedi Council](<https://starwars.fandom.com/wiki/Jedi_Council>) dismissed the warning, arguing that Force visions were unreliable, as the future was always in flux.[^Dooku-Jedi-Lost-1]
+[Sifo-Dyas](<https://starwars.fandom.com/wiki/Sifo-Dyas>) had a [Force vision](<https://starwars.fandom.com/wiki/Force_vision>) of a catastrophic [solar storm](<https://starwars.fandom.com/wiki/Solar_storm>) threatening the planet Protobranch. Despite the support of [Dooku](<https://starwars.fandom.com/wiki/Dooku>) and [Kostana](<https://starwars.fandom.com/wiki/Lene_Kostana>), the [Jedi Council](<https://starwars.fandom.com/wiki/Jedi_Council>) dismissed the warning, arguing that Force visions were unreliable, as the future was always in flux.[^Dooku-Jedi-Lost-1]
 
-Frustrated by their inaction, Sifo-Dyas, Dooku, and Kostana secretly reached out to the planet's [[Senator]], [Tavetti](<https://starwars.fandom.com/wiki/Tavetti>). However, Tavetti seemed more concerned about the potential loss of resources than the well-being of the people. In response, Dooku, Kostana, Sifo-Dyas, and a hesitant [Yoda](<https://starwars.fandom.com/wiki/Yoda>) traveled to Protobranch to intervene directly. Tragically, Sifo-Dyas' vision proved true. The solar storm struck with devastating force, decimating much of the population, and the Jedi barely managed to survive.[^Dooku-Jedi-Lost-1]
+Frustrated by their inaction, Sifo-Dyas, Dooku, and Kostana secretly reached out to the planet's [[Senator]], [Tavetti](<https://starwars.fandom.com/wiki/Tavetti>). However, Tavetti seemed more concerned about the potential loss of resources than the well-being of the people. In response, Dooku, Kostana, Sifo-Dyas, and a hesitant [Yoda](<https://starwars.fandom.com/wiki/Yoda>) traveled to Protobranch to intervene directly. Tragically, Sifo-Dyas' vision proved true. The [solar storm struck with devastating force](<https://starwars.fandom.com/wiki/Protobranch_solar_storm>), decimating much of the population, and the Jedi barely managed to survive.[^Dooku-Jedi-Lost-1]
 
 ## Behind the scenes
 
@@ -89,6 +89,7 @@ In the current *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [cano
 - *[Ultimate Star Wars](<https://starwars.fandom.com/wiki/Ultimate_Star_Wars>)* (First mentioned)
 - *[Star Wars: The Visual Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars:_The_Visual_Encyclopedia>)*
 - *[Star Wars: Alien Archive](<https://starwars.fandom.com/wiki/Star_Wars:_Alien_Archive>)*
+- *[Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars:_Character_Encyclopedia_-_Join_the_Battle!>)*
 - [*Star Wars* Galaxy Map poster](<https://starwars.fandom.com/wiki/Star_Wars_Galaxy_Map_(poster)>) (also [published on StarWars.com](https://web.archive.org/web/20220528154744/https://www.starwars.com/news/swca-2022-lucasfilm-publishing-behind-the-page-panel)) (Appears as point(s) on [galactic](<https://starwars.fandom.com/wiki/The_galaxy>) map(s))
 - *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)*
 - [The Jedi Council Debates Its Future in *Star Wars: The Living Force* - Exclusive Excerpt](https://www.starwars.com/news/star-wars-the-living-force) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20240226170405/https://www.starwars.com/news/star-wars-the-living-force))
@@ -112,10 +113,11 @@ In other languages
 - [Deutsch](https://www.jedipedia.net/wiki/Protobranch)
 - [español](https://starwars.fandom.com/es/wiki/Protobranch)
 - [français](https://starwars.fandom.com/fr/wiki/Protobranch)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%9E%E1%83%A0%E1%83%9D%E1%83%A2%E1%83%9D%E1%83%91%E1%83%A0%E1%83%94%E1%83%9C%E1%83%A9%E1%83%98)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%97%E3%83%AD%E3%83%88%E3%83%96%E3%83%A9%E3%83%B3%E3%83%81)
 - [polski](https://www.ossus.pl/biblioteka/Protobranch)
 - [português](https://starwars.fandom.com/pt/wiki/Protobranch)
 - [Türkçe](https://starwarsturkiye.com/wiki/Protobranch)
 
 - Related categories:
-- Protobranch locations
+- [Protobranch locations](<https://starwars.fandom.com/wiki/Category:Protobranch_locations>)

@@ -1,8 +1,8 @@
 ---
 title: "Belugan"
 source: "https://starwars.fandom.com/wiki/Belugan"
-revision: 15703811
-archived: 2026-12-02
+revision: 15900969
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Cetacean sentient species"
@@ -93,7 +93,7 @@ Lord Otua Blank, Belugan dictator
 
 During the conflict, Blank developed a lustful interest in the Kage female Pluma Sodi. Desiring her to be his [bride](<https://starwars.fandom.com/wiki/Marriage>), his soldiers kidnapped Sodi from her home. At the time, her brother, [Krismo](<https://starwars.fandom.com/wiki/Krismo_Sodi>), had become the leader of the Kage Warriors.[^Bounty-3]
 
-Fearing a Kage counter-attack on the subtram that was to deliver Sodi, Blank sought outside help from galactic [bounty hunters](<https://starwars.fandom.com/wiki/Bounty_hunter>) to reinforce Sodi's minimal number of Belugan escorts; Blank specifically asked for a team of six. With a fee of 600,000 unmarked [credits](<https://starwars.fandom.com/wiki/Galactic_Credit_Standard>), a [team](<https://starwars.fandom.com/wiki/Krayt's_Claw>) of six bounty hunters led by the Human [Boba Fett](<https://starwars.fandom.com/wiki/Boba_Fett>) accepted the contract and traveled to the Quarzite space station. The [commander](<https://starwars.fandom.com/wiki/Commander>) of the [Belugan mission](<https://starwars.fandom.com/wiki/Safe_cargo_objective>), Belugan officer Major Rigosso, rendezvoused with the bounty hunters and brought them under Quarzite's surface. Sodi was placed into a large chest, and as such the nature of the Belugan cargo was kept a secret from the hunters.[^Bounty-3]
+Fearing a Kage counter-attack on the subtram that was to deliver Sodi, Blank sought outside help from galactic [bounty hunters](<https://starwars.fandom.com/wiki/Bounty_hunter>) to reinforce Sodi's minimal number of Belugan escorts; Blank specifically asked for a team of six. With a fee of 600,000 unmarked [credits](<https://starwars.fandom.com/wiki/Galactic_Credit_Standard>), a [team](<https://starwars.fandom.com/wiki/Krayt's_Claw>) of six bounty hunters led by the Human [Boba Fett](<https://starwars.fandom.com/wiki/Boba_Fett>) accepted the contract and traveled to the Quarzite space station. The [commander](<https://starwars.fandom.com/wiki/Commander>) of the [Belugan mission](<https://starwars.fandom.com/wiki/Job_on_Quarzite>), Belugan officer Major Rigosso, rendezvoused with the bounty hunters and brought them under Quarzite's surface. Sodi was placed into a large chest, and as such the nature of the Belugan cargo was kept a secret from the hunters.[^Bounty-3]
 
 Along with two other Belugan guards, Rigosso's team began to travel to Blank's stronghold to deliver Blank "his bride." However, the subtram was quickly besieged by Krismo and the Kage Warriors. The guards and bounty hunters were shoved off of the tram while Rigosso was personally [killed](<https://starwars.fandom.com/wiki/Death>) by Krismo. Fett and [Asajj Ventress](<https://starwars.fandom.com/wiki/Asajj_Ventress>), the remaining bounty hunters, discovered Sodi soon after. Ventress experienced a change of heart during the ordeal, and set Sodi free. Ventress still collected Blank's fee, however, after stealthily giving him a bound Fett in Sodi's place, surprising, as well as disgusting, the tyrant.[^Bounty-3]
 
@@ -131,14 +131,10 @@ The Belugans were created for the *[Star Wars: The Clone Wars](<https://starwars
 ## Sources
 
 - ["Bounty" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/bounty-episode-guide) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20200325211921/https://www.starwars.com/series/clone-wars/bounty-episode-guide))
-
-   [Kage Warriors](https://web.archive.org/web/20131201084805/http://starwars.com/explore/encyclopedia/groups/kagewarriors) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/groups/kagewarriors) is defunct)
-
-   [Major Rigosso](https://web.archive.org/web/20131108001407/http://starwars.com/explore/encyclopedia/characters/majorrigosso) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/characters/majorrigosso) is defunct)
-
-   [Otua Blank](https://web.archive.org/web/20131130061432/http://starwars.com/explore/encyclopedia/characters/otuablank) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/characters/otuablank) is defunct)
-
-   [Quarzite](https://web.archive.org/web/20131110164626/http://starwars.com/explore/encyclopedia/locations/quarzite) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/locations/quarzite) is defunct)
+- [Kage Warriors](https://web.archive.org/web/20131201084805/http://starwars.com/explore/encyclopedia/groups/kagewarriors) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/groups/kagewarriors) is defunct)
+- [Major Rigosso](https://web.archive.org/web/20131108001407/http://starwars.com/explore/encyclopedia/characters/majorrigosso) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/characters/majorrigosso) is defunct)
+- [Otua Blank](https://web.archive.org/web/20131130061432/http://starwars.com/explore/encyclopedia/characters/otuablank) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/characters/otuablank) is defunct)
+- [Quarzite](https://web.archive.org/web/20131110164626/http://starwars.com/explore/encyclopedia/locations/quarzite) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/locations/quarzite) is defunct)
 - *[Ultimate Star Wars](<https://starwars.fandom.com/wiki/Ultimate_Star_Wars>)*
 - [*Star Wars: Build the Millennium Falcon* 66](<https://starwars.fandom.com/wiki/Star_Wars:_Build_the_Millennium_Falcon_66>) [Guide to the Galaxy: Visiting Quarzite](<https://starwars.fandom.com/wiki/Guide_to_the_Galaxy>)
 - *[Star Wars: Galactic Atlas](<https://starwars.fandom.com/wiki/Star_Wars:_Galactic_Atlas>)*
@@ -157,7 +153,7 @@ The Belugans were created for the *[Star Wars: The Clone Wars](<https://starwars
 [^Bounty-3]: *[Star Wars: The Clone Wars](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars>)* — "[Bounty](<https://starwars.fandom.com/wiki/Bounty_(episode)>)"
 [^HC-46-4]: [*Star Wars Helmet Collection*: Resistance Trooper](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_46>) Databank A-Z: *Providence*-class–Raxus
 [^Out-of-the-Shadows-5]: *[The High Republic: Out of the Shadows](<https://starwars.fandom.com/wiki/The_High_Republic:_Out_of_the_Shadows>)*
-[^SWU-6]: [*Star Wars*: Unlimited](<https://starwars.fandom.com/wiki/Star_Wars:_Unlimited>) — *[Secrets of Power](<https://starwars.fandom.com/wiki/Secrets_of_Power>)* Card: [Inner Rim Coalition (Unit)](https://starwarsunlimited.com/cards?cid=7585037197)  ([backup link](https://megalodon.jp/2026-1006-2017-39/https://starwarsunlimited.com:443/cards?cid=7585037197))
+[^SWU-6]: [*Star Wars*: Unlimited](<https://starwars.fandom.com/wiki/Star_Wars:_Unlimited>) — *[Secrets of Power](<https://starwars.fandom.com/wiki/Secrets_of_Power>)* Card: [Inner Rim Coalition (Unit)](https://starwarsunlimited.com/cards?cid=7585037197)  (content now obsolete; [backup link](https://megalodon.jp/2026-1006-2017-39/https://starwarsunlimited.com:443/cards?cid=7585037197))
 [^Kanan-8-7]: [*Kanan* 8](<https://starwars.fandom.com/wiki/Kanan_8>)
 
 In other languages
@@ -170,4 +166,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Beluganowie)
 
 - Related categories:
-- Belugans
+- [Belugans](<https://starwars.fandom.com/wiki/Category:Belugans>)

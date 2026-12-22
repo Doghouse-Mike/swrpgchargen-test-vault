@@ -5,8 +5,8 @@ aliases:
   - "Kowakian Monkey-Lizard"
   - "Kowakian Monkey-Lizzard"
 source: "https://starwars.fandom.com/wiki/Kowakian_monkey-lizard"
-revision: 15815466
-archived: 2026-12-02
+revision: 15905190
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Domesticated creatures"
@@ -183,4 +183,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Kowakia%C5%84ska_ma%C5%82pojaszczurka)
 
 - Related categories:
-- Kowakian monkey-lizards
+- [Kowakian monkey-lizards](<https://starwars.fandom.com/wiki/Category:Kowakian_monkey-lizards>)

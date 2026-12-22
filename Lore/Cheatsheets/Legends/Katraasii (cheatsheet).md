@@ -12,7 +12,7 @@ grid_square: "O-6"
 affiliation:
   - "Galactic Republic - Legends"
   - "Confederacy of Independent Systems - Legends"
-  - "Imperial Remnant - Legends"
+  - "Galactic Empire - Legends"
   - "Takara's organization"
   - "Galactic Federation of Free Alliances"
   - "Confederation"
@@ -30,7 +30,7 @@ place_names:
 ruler_names:
   - "Galactic Republic - Legends"
   - "Confederacy of Independent Systems - Legends"
-  - "Imperial Remnant - Legends"
+  - "Galactic Empire - Legends"
   - "Takara's organization"
   - "Galactic Federation of Free Alliances"
   - "Confederation"
@@ -53,7 +53,7 @@ tags:
 
 > [!info] People & power
 > **Other species:** Humans, Ugnaughts, Gran, Trandoshans, Weequays  
-> **Affiliation:** [Galactic Republic - Legends](<https://starwars.fandom.com/wiki/Galactic_Republic/Legends>), [Confederacy of Independent Systems - Legends](<https://starwars.fandom.com/wiki/Confederacy_of_Independent_Systems/Legends>), [Imperial Remnant - Legends](<https://starwars.fandom.com/wiki/Imperial_Remnant/Legends>), [Takara's organization](<https://starwars.fandom.com/wiki/Takara's_organization>), [Galactic Federation of Free Alliances](<https://starwars.fandom.com/wiki/Galactic_Federation_of_Free_Alliances>), [Confederation](<https://starwars.fandom.com/wiki/Confederation>)  
+> **Affiliation:** [Galactic Republic - Legends](<https://starwars.fandom.com/wiki/Galactic_Republic/Legends>), [Confederacy of Independent Systems - Legends](<https://starwars.fandom.com/wiki/Confederacy_of_Independent_Systems/Legends>), [Galactic Empire - Legends](<https://starwars.fandom.com/wiki/Galactic_Empire/Legends>), [Takara's organization](<https://starwars.fandom.com/wiki/Takara's_organization>), [Galactic Federation of Free Alliances](<https://starwars.fandom.com/wiki/Galactic_Federation_of_Free_Alliances>), [Confederation](<https://starwars.fandom.com/wiki/Confederation>)  
 
 > [!tip] Trade & places
 > **Major cities:** [Katraasii Spaceport](<https://starwars.fandom.com/wiki/Katraasii_Spaceport>)  

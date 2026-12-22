@@ -3,8 +3,8 @@ title: "Scurrier"
 aliases:
   - "Scurriers"
 source: "https://starwars.fandom.com/wiki/Scurrier"
-revision: 15883158
-archived: 2026-12-03
+revision: 15893782
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Creatures of Tatooine"
@@ -54,7 +54,7 @@ tags:
 
 A horned scurrier
 
-Scurriers were small [[Rodent|rodents]][^DB-2] that possessed some bipedal ability. They had a semi-upright posture, with their [[Limb|limbs]] directly underneath their body, their trunk in a near-horizontal position, their neck curving upwards, and their tail sticking straight out behind. They ran on all fours, adopting a fully horizontal posture, but were also capable of standing on their hindlimbs alone, freeing their forelimbs and paws for digging. Their heads boasted two sideways-facing [[Eye|eyes]], a pair of long, tubular [[Ear|ears]] that were usually held upright, and a distinctive snout ending in a disc-shaped [[Nose|nose]] with four nostrils. Scurriers were covered in naked, wrinkled skin whose [color](<https://starwars.fandom.com/wiki/Color>) varied from pink (on the underside) and grey (on the back and upper part of the skull).[^Chapter-9-5] Some scurriers boasted antlers.[^Part-I-6] The purpose of the horns was unknown as the species did not use them in defense or fights of dominance.[^Bestiary-1]
+Scurriers were small [[Rodent|rodents]][^DB-2] that possessed some bipedal ability. They had a semi-upright posture, with their [[Limb|limbs]] directly underneath their body, their trunk in a near-horizontal position, their neck curving upwards, and their tail sticking straight out behind. They ran on all fours, adopting a fully horizontal posture, but were also capable of standing on their hindlimbs alone, freeing their forelimbs and paws for digging. Their heads boasted two sideways-facing [[Eye|eyes]], a pair of long, tubular [[Ear|ears]] that were usually held upright, and a distinctive snout ending in a disc-shaped [[Nose|nose]] with four nostrils. Scurriers were covered in naked, wrinkled skin whose [color](<https://starwars.fandom.com/wiki/Color>) varied from pink (on the underside) and grey (on the back and upper part of the skull).[^Chapter-9-5] Some scurriers boasted antlers.[^Part-I-6] The purpose of the antlers was unknown as the species did not use them in defense or fights of dominance.[^Bestiary-1]
 
 ## Behavior
 
@@ -111,6 +111,10 @@ TyRuben Ellingson's studies for the scurriers
 The scurriers were created for the [Special Edition](<https://starwars.fandom.com/wiki/The_Star_Wars_Trilogy_Special_Edition>) of [*Star Wars*: Episode IV *A New Hope*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_IV_A_New_Hope>), which saw theatrical release in [1997](<https://starwars.fandom.com/wiki/1997>). Along with the rest of the Mos Eisley menagerie, they were designed by [TyRuben Ellingson](<https://starwars.fandom.com/wiki/TyRuben_Ellingson>). The concept of the scurriers varied from the reptilian to the mammalian to an indeterminate, [Muppet](https://en.wikipedia.org/wiki/Muppet)-like creature. The final design was that of a horned rodent.[^Special-Ed-22] The computer-generated models of the scurrier that appeared in the Special Edition were in fact heavily modified models loosely based on [*Velociraptor*](https://en.wikipedia.org/wiki/Velociraptor) studies developed for the 1993 movie [*Jurassic Park*](https://en.wikipedia.org/wiki/Jurassic_Park_(film%29).[^Old-DB-23]
 
 The scurrier later re-appeared in [the second season](<https://starwars.fandom.com/wiki/The_Mandalorian_Season_Two>) of the live-action TV series *[Star Wars: The Mandalorian](<https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian>)* in [2020](<https://starwars.fandom.com/wiki/2020>).[^Chapter-9-5] Their previous design got refined with the design team taking their previous appearances and updating them for the show. Concept art of a scurrier was created by [Christian Alzmann](<https://starwars.fandom.com/wiki/Christian_Alzmann>) with the production title "Tatooine Scurrier Version 334". Alzmann compared his limited changes to his similar work on the [[Massiff|massiff]] where he only tweaked some of their proportions and left the rest unchanged.[^ArtofTMS2-24]
+
+### Etymology
+
+"Scurrier" maybe a corruption of "squirrel", as both are rodents.
 
 ## Appearances
 

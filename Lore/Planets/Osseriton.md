@@ -3,8 +3,8 @@ title: "Osseriton"
 aliases:
   - "Oserriton"
 source: "https://starwars.fandom.com/wiki/Osseriton"
-revision: 15817330
-archived: 2026-12-02
+revision: 15885658
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Locations in grid square G-9"
@@ -52,6 +52,7 @@ In the current *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [cano
 - "[Starships of the First Order and the Resistance](<https://starwars.fandom.com/wiki/Starships_of_the_First_Order_and_the_Resistance>)" — *[Star Wars Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_(series)>)*
 - [*Star Wars* Galaxy Map poster](<https://starwars.fandom.com/wiki/Star_Wars_Galaxy_Map_(poster)>) (also [published on StarWars.com](https://web.archive.org/web/20220528154744/https://www.starwars.com/news/swca-2022-lucasfilm-publishing-behind-the-page-panel))
 - *[Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia:_The_Comprehensive_Guide_to_the_Star_Wars_Galaxy>)*
+- [Star Wars Celebration LIVE! 2025 - DAY 2](https://www.youtube.com/watch?v=q0trVP56Cy0) on the official *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20250418195329/https://www.youtube.com/watch?v=q0trVP56Cy0)) (Appears as point(s) on [galactic](<https://starwars.fandom.com/wiki/The_galaxy>) map(s))
 - [*Star Wars Encyclopedia of Starfighters and Other Vehicles*, second edition](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_of_Starfighters_and_Other_Vehicles_(second_edition)>)
 - [*Star Wars* Galaxy Map](<https://starwars.fandom.com/wiki/Star_Wars_Galaxy_Map>) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([article](https://www.starwars.com/star-wars-galaxy-map)) ([backup link](https://web.archive.org/web/20251014003840/https://www.starwars.com/star-wars-galaxy-map)) (Appears as point(s) on [galactic](<https://starwars.fandom.com/wiki/The_galaxy>) map(s))
 

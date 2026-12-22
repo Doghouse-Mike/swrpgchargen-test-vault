@@ -1,8 +1,8 @@
 ---
 title: "Hodi"
 source: "https://starwars.fandom.com/wiki/Hodi"
-revision: 15529419
-archived: 2026-12-02
+revision: 15889390
+archived: 2026-12-21
 categories:
   - "Category - Astronomical objects in the Core Worlds"
   - "Category - Canon articles"
@@ -62,4 +62,5 @@ Hodi was first mentioned in "[Welcome to the Rebellion](<https://starwars.fandom
 
 In other languages
 
+- [français](https://starwars.fandom.com/fr/wiki/Hodi)
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%B0%E1%83%9D%E1%83%93%E1%83%98)

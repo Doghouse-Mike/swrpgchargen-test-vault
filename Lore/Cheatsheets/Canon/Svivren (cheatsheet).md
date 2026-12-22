@@ -14,6 +14,7 @@ grid_square: "O-19"
 trade_routes:
   - "Five Veils Route"
 affiliation:
+  - "Galactic Empire"
   - "New Republic"
 place_names:
   - "Outer Rim Territories"
@@ -25,6 +26,7 @@ place_names:
 route_names:
   - "Five Veils Route"
 ruler_names:
+  - "Galactic Empire"
   - "New Republic"
   - "Galactic Republic"
   - "Nihil"
@@ -48,7 +50,7 @@ tags:
 > **Class:** Terrestrial  
 
 > [!info] People & power
-> **Affiliation:** [New Republic](<https://starwars.fandom.com/wiki/New_Republic>)  
+> **Affiliation:** [Galactic Empire](<https://starwars.fandom.com/wiki/Galactic_Empire>), [New Republic](<https://starwars.fandom.com/wiki/New_Republic>)  
 
 ## Through the eras
 

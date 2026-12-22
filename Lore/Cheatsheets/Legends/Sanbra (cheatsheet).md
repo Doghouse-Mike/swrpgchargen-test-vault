@@ -7,7 +7,7 @@ region:
 sector:
   - "Sanbra sector - Legends"
 system:
-  - "De'etta system - Legends"
+  - "Sanbra system - Legends"
 grid_square: "O-17"
 native_species:
   - "Many species"
@@ -19,7 +19,7 @@ place_names:
   - "Outer Rim Territories - Legends"
   - "Trailing Sectors - Legends"
   - "Sanbra sector - Legends"
-  - "De'etta system - Legends"
+  - "Sanbra system - Legends"
 ruler_names:
   - "Galactic Republic - Legends"
   - "Galactic Empire - Legends"
@@ -35,7 +35,7 @@ tags:
 > **Grid square:** O-17  
 > **Region:** [Outer Rim Territories - Legends](<https://starwars.fandom.com/wiki/Outer_Rim_Territories/Legends>), [Trailing Sectors - Legends](<https://starwars.fandom.com/wiki/Trailing_Sectors/Legends>)  
 > **Sector:** [Sanbra sector - Legends](<https://starwars.fandom.com/wiki/Sanbra_sector/Legends>)  
-> **System:** [De'etta system - Legends](<https://starwars.fandom.com/wiki/De'etta_system/Legends>)  
+> **System:** [Sanbra system - Legends](<https://starwars.fandom.com/wiki/Sanbra_system/Legends>)  
 
 > [!info] People & power
 > **Native species:** Many species  

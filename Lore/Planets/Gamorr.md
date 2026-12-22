@@ -1,8 +1,8 @@
 ---
 title: "Gamorr"
 source: "https://starwars.fandom.com/wiki/Gamorr"
-revision: 15812663
-archived: 2026-12-02
+revision: 15898177
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Gamorr system locations"
@@ -110,8 +110,9 @@ In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Gamorr)
 - [français](https://starwars.fandom.com/fr/wiki/Gamorr)
+- [polski](https://www.ossus.pl/biblioteka/Gamorr)
 
 - Related categories:
-- Creatures of Gamorr
-- Gamorr locations
-- Plants of Gamorr
+- [Creatures of Gamorr](<https://starwars.fandom.com/wiki/Category:Creatures_of_Gamorr>)
+- [Gamorr locations](<https://starwars.fandom.com/wiki/Category:Gamorr_locations>)
+- [Plants of Gamorr](<https://starwars.fandom.com/wiki/Category:Plants_of_Gamorr>)

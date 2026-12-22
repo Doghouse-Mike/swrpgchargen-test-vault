@@ -3,8 +3,8 @@ title: "Devaronian"
 aliases:
   - "Devaronians"
 source: "https://starwars.fandom.com/wiki/Devaronian"
-revision: 15811688
-archived: 2026-12-02
+revision: 15898181
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Colonies sentient species"
@@ -160,6 +160,7 @@ In other languages
 - [français](https://starwars.fandom.com/fr/wiki/D%C3%A9varonien)
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%93%E1%83%94%E1%83%95%E1%83%90%E1%83%A0%E1%83%9D%E1%83%9C%E1%83%94%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%87%E3%83%B4%E3%82%A1%E3%83%AD%E3%83%8B%E3%82%A2%E3%83%B3)
+- [polski](https://www.ossus.pl/biblioteka/Devaronianie)
 
 - Related categories:
-- Devaronians
+- [Devaronians](<https://starwars.fandom.com/wiki/Category:Devaronians>)

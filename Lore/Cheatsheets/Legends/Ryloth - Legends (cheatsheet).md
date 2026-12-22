@@ -119,7 +119,7 @@ tags:
 > **Climate:** Varied:, Subarctic, Temperate, Arid  
 > **Terrain:** Mountains, Valleys, Deserts, Tundra, Ice cap on night side, Forests, Plains  
 > **Surface water:** Underground rivers; Springs  
-> **Fauna:** [Bibfort - Legends](<https://starwars.fandom.com/wiki/Bibfort/Legends>), [Blurrg - Legends](<https://starwars.fandom.com/wiki/Blurrg/Legends>), [Can-cell - Legends](<https://starwars.fandom.com/wiki/Can-cell/Legends>), [Doashim - Legends](<https://starwars.fandom.com/wiki/Doashim/Legends>), [Gutkurr - Legends](<https://starwars.fandom.com/wiki/Gutkurr/Legends>), [Lylek - Legends](<https://starwars.fandom.com/wiki/Lylek/Legends>), [Mazer](<https://starwars.fandom.com/wiki/Mazer>), [Rycrit - Legends](<https://starwars.fandom.com/wiki/Rycrit/Legends>)  
+> **Fauna:** [Bibfort - Legends](<https://starwars.fandom.com/wiki/Bibfort/Legends>), [Blurrg - Legends](<https://starwars.fandom.com/wiki/Blurrg/Legends>), [Can-cell - Legends](<https://starwars.fandom.com/wiki/Can-cell/Legends>), [Doashim - Legends](<https://starwars.fandom.com/wiki/Doashim/Legends>), [Gutkurr - Legends](<https://starwars.fandom.com/wiki/Gutkurr/Legends>), [Lylek - Legends](<https://starwars.fandom.com/wiki/Lylek/Legends>), [Mazer](<https://starwars.fandom.com/wiki/Mazer>), [Rycrit - Legends](<https://starwars.fandom.com/wiki/Rycrit/Legends>) and 1 more  
 
 > [!info] People & power
 > **Population:** 1.5 billion:; 76% Twi'lek; 24% other  
@@ -133,7 +133,7 @@ tags:
 > [!tip] Trade & places
 > **Imports:** Foodstuffs, Medicine, Technology  
 > **Exports:** Ryll, Slaves  
-> **Major cities:** [Kala'uun - Legends](<https://starwars.fandom.com/wiki/Kala'uun/Legends>), [Lessu City - Legends](<https://starwars.fandom.com/wiki/Lessu_City/Legends>), [Capital - Legends](<https://starwars.fandom.com/wiki/Capital/Legends>), [Sal'kaasa](<https://starwars.fandom.com/wiki/Sal'kaasa>), [Kala'din (city)](<https://starwars.fandom.com/wiki/Kala'din_(city)>), [Leb'Reen](<https://starwars.fandom.com/wiki/Leb'Reen>), [Nabat - Legends](<https://starwars.fandom.com/wiki/Nabat/Legends>), [Resdin](<https://starwars.fandom.com/wiki/Resdin>)  
+> **Major cities:** [Kala'uun - Legends](<https://starwars.fandom.com/wiki/Kala'uun/Legends>), [Lessu City - Legends](<https://starwars.fandom.com/wiki/Lessu_City/Legends>), [Capital - Legends](<https://starwars.fandom.com/wiki/Capital/Legends>), [Sal'kaasa](<https://starwars.fandom.com/wiki/Sal'kaasa>), [Kala'din (city)](<https://starwars.fandom.com/wiki/Kala'din_(city)>), [Leb'Reen](<https://starwars.fandom.com/wiki/Leb'Reen>), [Nabat - Legends](<https://starwars.fandom.com/wiki/Nabat/Legends>), [Resdin](<https://starwars.fandom.com/wiki/Resdin>), [Konanat](<https://starwars.fandom.com/wiki/Konanat>)  
 > **Points of interest:** [Bright Lands](<https://starwars.fandom.com/wiki/Bright_Lands>), [Crater Sea](<https://starwars.fandom.com/wiki/Crater_Sea>), [Floating Rock Gardens of Ryloth](<https://starwars.fandom.com/wiki/Floating_Rock_Gardens_of_Ryloth>), [Fungus Pit](<https://starwars.fandom.com/wiki/Fungus_Pit>), [Great Tusks](<https://starwars.fandom.com/wiki/Great_Tusks>), [Leb'Reen](<https://starwars.fandom.com/wiki/Leb'Reen>), [Hunvar's Spire](<https://starwars.fandom.com/wiki/Hunvar's_Spire>), [Joreikna](<https://starwars.fandom.com/wiki/Joreikna>), [Junkard](<https://starwars.fandom.com/wiki/Junkard>), [Lohema](<https://starwars.fandom.com/wiki/Lohema>) and 5 more  
 
 ## Through the eras

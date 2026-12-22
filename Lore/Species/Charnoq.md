@@ -36,4 +36,4 @@ Charnoqs originated in the [*Star Wars* Legends](<https://starwars.fandom.com/wi
 
 [^Mustafar-and-Other-Planets-1]: "[Mustafar and Other Planets in the Outer Rim](<https://starwars.fandom.com/wiki/Mustafar_and_Other_Planets_in_the_Outer_Rim>)" — *[Star Wars Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_(series)>)*
 [^GG12-2]: *[Galaxy Guide 12: Aliens — Enemies and Allies](<https://starwars.fandom.com/wiki/Galaxy_Guide_12:_Aliens_—_Enemies_and_Allies>)*
-[^Altaya-3]: [Official Star Wars Encyclopedia](https://www.altaya.fr/livres-bd/encyclopedie-star-wars) on [Altaya](<https://starwars.fandom.com/wiki/De_Agostini>)'s [official French website](https://www.altaya.fr) ([backup link](https://web.archive.org/web/20230327015212/https://www.altaya.fr/livres-bd/encyclopedie-star-wars))
+[^Altaya-3]: [Official Star Wars Encyclopedia](https://www.altaya.fr/livres-bd/encyclopedie-star-wars) on Altaya's [official French website](https://www.altaya.fr) ([backup link](https://web.archive.org/web/20230327015212/https://www.altaya.fr/livres-bd/encyclopedie-star-wars))

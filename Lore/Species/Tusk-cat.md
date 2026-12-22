@@ -4,8 +4,8 @@ aliases:
   - "Nabooian tusk-cat"
   - "Tusk Cat"
 source: "https://starwars.fandom.com/wiki/Tusk-cat"
-revision: 15288748
-archived: 2026-12-03
+revision: 15889750
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Carnivorous creatures"
@@ -73,3 +73,4 @@ In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Gato_colmillo)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%BF%E3%82%B9%E3%82%AF%EF%BC%9D%E3%82%AD%E3%83%A3%E3%83%83%E3%83%88)
+- [polski](https://www.ossus.pl/biblioteka/Kot_k%C5%82owy)

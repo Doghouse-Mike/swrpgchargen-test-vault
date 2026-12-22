@@ -3,8 +3,8 @@ title: "Mirialan"
 aliases:
   - "Mirialans"
 source: "https://starwars.fandom.com/wiki/Mirialan"
-revision: 15829904
-archived: 2026-12-02
+revision: 15899827
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Human and Near-Human species"
@@ -87,12 +87,12 @@ Mirialans possessed enhanced reflexes and were also incredibly flexible and agil
 > ―Maize Raynshi and [Karr Nuq Sin](<https://starwars.fandom.com/wiki/Karr_Nuq_Sin>)
 >
 
-![Mirialans who were part of the Jedi Order often took fellow Mirialans on as their student.|300](https://static.wikia.nocookie.net/starwars/images/3/39/LuminaraUnduli-SWM41.png/revision/latest/scale-to-width-down/800)
+![Mirialans who were part of the Jedi Order often took fellow Mirialans on as their student, as part of tradition.|300](https://static.wikia.nocookie.net/starwars/images/3/39/LuminaraUnduli-SWM41.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
-> Mirialans who were part of the Jedi Order often took fellow Mirialans on as their student.
+> Mirialans who were part of the Jedi Order often took fellow Mirialans on as their student, as part of tradition.
 
-Mirialans who were part of the Jedi Order often took fellow Mirialans on as their student.
+Mirialans who were part of the Jedi Order often took fellow Mirialans on as their student, as part of tradition.
 
 The Mirialans were known for their spirituality and strong connection with the world around them.[^Battlefront-II-23] They had a natural belief in[^Alien-Archive-20] and practiced a primitive understanding of [the Force](<https://starwars.fandom.com/wiki/The_Force>).[^Battlefront-II-23] Because of this, members of the species on Mirial were taught to respect and listen to the Force.[^Squadrons-24] It was a tradition amongst Mirialans who joined the Jedi Order to take fellow Mirialans as their Padawans.[^Ultimate-Star-Wars-2] In Mirialan culture, it was believed that the actions of an individual impacted more than just themselves. Instead, they believed that each choice impacted the whole community as they believed that all lives were intertwined.[^EOA-16]
 
@@ -223,4 +223,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Miriall%C4%B1)
 
 - Related categories:
-- Mirialans
+- [Mirialans](<https://starwars.fandom.com/wiki/Category:Mirialans>)

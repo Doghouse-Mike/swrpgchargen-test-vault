@@ -1,8 +1,8 @@
 ---
 title: "Bat"
 source: "https://starwars.fandom.com/wiki/Bat"
-revision: 15808916
-archived: 2026-12-02
+revision: 15892760
+archived: 2026-12-21
 categories:
   - "Category - Biological classifications"
   - "Category - Canon articles"
@@ -23,7 +23,7 @@ tags:
 > | **Biological classification** | |
 > | Designation | [Non-sentient](<https://starwars.fandom.com/wiki/Sentience>)[^Everything-to-Know-1] |
 
-**Bat** were a type of creatures whose characteristics included wings,[^Aftermath-2] a flat nose, and elongated ears.[^KaleeshDB-3] Known [[Species|species]] of bats included the [[Chirodactyl|chirodactyl]],[^Star-Wars-Jedi-Fallen-Order-4] the [[Jogan-bat|jogan-bat]],[^Aftermath-2] the [[Kinor bat|kinor bat]],[^The-Escape-5] the [[Loth-bat]],[^Battle-to-the-End-6] the [[Snow shredder bat|snow shredder bat]],[^Dawn-7] the [[Sand bat|sandbat]],[^Rites-8] and the [[Spintiri glowbat]].[^Savage-Spirits-9] The [silicon](<https://starwars.fandom.com/wiki/Silicon>)-based [[Parasite|parasites]] called [[Mynock|mynocks]] were bat-like creatures.[^Everything-to-Know-1]
+**Bat** were a type of creatures whose characteristics included wings,[^Aftermath-2] a flat nose, and elongated ears.[^KaleeshDB-3] Known [[Species|species]] of bats included the [[Chirodactyl|chirodactyl]],[^Star-Wars-Jedi-Fallen-Order-4] the [[Jogan-bat|jogan-bat]],[^Aftermath-2] the [[Kinor bat|kinor bat]],[^The-Escape-5] the [[Loth-bat]],[^Battle-to-the-End-6] the [[Snow shredder bat|snow shredder bat]],[^Dawn-7] the [[Sand bat|sandbat]],[^Rites-8] the [[Spiderbat|spiderbat]],[^IRRB-9] and the [[Spintiri glowbat]].[^Savage-Spirits-10] The [silicon](<https://starwars.fandom.com/wiki/Silicon>)-based [[Parasite|parasites]] called [[Mynock|mynocks]] were bat-like creatures.[^Everything-to-Know-1] From a distance, [Jedi Knight](<https://starwars.fandom.com/wiki/Jedi_Knight>) [Iskat Akaris](<https://starwars.fandom.com/wiki/Thirteenth_Sister>) briefly mistook black [[Unidentified venomous bird|birds]] on the [planet](<https://starwars.fandom.com/wiki/Planet>) [[Thule]] for bats.[^IRRB-9]
 
 ## Appearances
 
@@ -68,7 +68,8 @@ tags:
 [^Battle-to-the-End-6]: *[Battle to the End](<https://starwars.fandom.com/wiki/Battle_to_the_End>)*
 [^Dawn-7]: *[Dawn of Rebellion](<https://starwars.fandom.com/wiki/Dawn_of_Rebellion>)*
 [^Rites-8]: "[Rites](<https://starwars.fandom.com/wiki/Rites>)" — *[From a Certain Point of View](<https://starwars.fandom.com/wiki/From_a_Certain_Point_of_View>)*
-[^Savage-Spirits-9]: *[Savage Spirits](<https://starwars.fandom.com/wiki/Savage_Spirits>)*
+[^IRRB-9]: [Inquisitor: Rise of the Red Blade](<https://starwars.fandom.com/wiki/Inquisitor:_Rise_of_the_Red_Blade>)
+[^Savage-Spirits-10]: *[Savage Spirits](<https://starwars.fandom.com/wiki/Savage_Spirits>)*
 
 ## External links
 
@@ -81,4 +82,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Yarasa)
 
 - Related categories:
-- Bats
+- [Bats](<https://starwars.fandom.com/wiki/Category:Bats>)

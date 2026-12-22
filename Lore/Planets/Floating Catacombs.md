@@ -1,8 +1,8 @@
 ---
 title: "Floating Catacombs"
 source: "https://starwars.fandom.com/wiki/Floating_Catacombs"
-revision: 15552886
-archived: 2026-12-02
+revision: 15895201
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Locations of unspecified type"

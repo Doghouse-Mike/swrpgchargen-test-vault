@@ -18,6 +18,8 @@ affiliation:
   - "Scourge"
 species_names:
   - "Human"
+  - "Rodian"
+  - "Barbadelan"
 place_names:
   - "Outer Rim Territories"
   - "Ojoster sector"
@@ -46,7 +48,7 @@ tags:
 > **Terrain:** Forests, Grasslands, Urban  
 
 > [!info] People & power
-> **Other species:** Humans, RodiansBarbadelans  
+> **Other species:** Humans, Rodians, Barbadelans  
 > **Affiliation:** [Scourge](<https://starwars.fandom.com/wiki/Scourge>)  
 
 ## Through the eras

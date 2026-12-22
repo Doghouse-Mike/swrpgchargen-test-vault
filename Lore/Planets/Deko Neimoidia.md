@@ -3,8 +3,8 @@ title: "Deko Neimoidia"
 aliases:
   - "Deku Neimoidia"
 source: "https://starwars.fandom.com/wiki/Deko_Neimoidia"
-revision: 15883171
-archived: 2026-12-02
+revision: 15893815
+archived: 2026-12-21
 categories:
   - "Category - Astronomical objects in the Colonies"
   - "Category - Astronomical objects in the Slice"
@@ -41,7 +41,7 @@ tags:
 > | **Societal information** | |
 > | Government | [Neimoidian government](<https://starwars.fandom.com/wiki/Neimoidian_government>)[^BMF-52-4] |
 
-**Deko Neimoidia** was a [Purse World](<https://starwars.fandom.com/wiki/Purse_world>)[^BMF-31-5] located in the [Deko Neimoidia system](<https://starwars.fandom.com/wiki/Deko_Neimoidia_system>) in the [Quellor sector](<https://starwars.fandom.com/wiki/Quellor_sector>) of the [Colonies](<https://starwars.fandom.com/wiki/Colonies>) region of [the galaxy](<https://starwars.fandom.com/wiki/The_galaxy>),[^Appendix-3] and was in close proximity to the [[Neimoidian]] [homeworld](<https://starwars.fandom.com/wiki/Homeworld>) of [[Neimoidia]].[^Aliens-6] The planet was a major industrial factory for many [Battle droid](<https://starwars.fandom.com/wiki/Battle_droid>) and [Heavy Infantry](<https://starwars.fandom.com/wiki/Heavy_weapon>) for the [Trade Federation](<https://starwars.fandom.com/wiki/Trade_Federation>).
+**Deko Neimoidia** was a [Purse World](<https://starwars.fandom.com/wiki/Purse_world>)[^BMF-31-5] located in the [Deko Neimoidia system](<https://starwars.fandom.com/wiki/Deko_Neimoidia_system>) in the [Quellor sector](<https://starwars.fandom.com/wiki/Quellor_sector>) of the [Colonies](<https://starwars.fandom.com/wiki/Colonies>) region of [the galaxy](<https://starwars.fandom.com/wiki/The_galaxy>),[^Appendix-3] and was in close proximity to the [[Neimoidian]] [homeworld](<https://starwars.fandom.com/wiki/Homeworld>) of [[Neimoidia]].[^Aliens-6]
 
 ## Sources
 

@@ -56,7 +56,7 @@ tags:
 > **Affiliation:** [Confederacy of Independent Systems - Legends](<https://starwars.fandom.com/wiki/Confederacy_of_Independent_Systems/Legends>), [Galactic Republic - Legends](<https://starwars.fandom.com/wiki/Galactic_Republic/Legends>), [New Republic - Legends](<https://starwars.fandom.com/wiki/New_Republic/Legends>), [Galactic Federation of Free Alliances](<https://starwars.fandom.com/wiki/Galactic_Federation_of_Free_Alliances>), [Confederation](<https://starwars.fandom.com/wiki/Confederation>)  
 
 > [!tip] Trade & places
-> **Points of interest:** [Altyr V base](<https://starwars.fandom.com/wiki/Altyr_V_base>), [Ops](<https://starwars.fandom.com/wiki/Ops>), [Communications room](<https://starwars.fandom.com/wiki/Communications_room>)  
+> **Points of interest:** [Altyr V base](<https://starwars.fandom.com/wiki/Altyr_V_base>), [Ops](<https://starwars.fandom.com/wiki/Ops>), [Communications room](<https://starwars.fandom.com/wiki/Communications_room>), [Blue Sector (Altyr V)](<https://starwars.fandom.com/wiki/Blue_Sector_(Altyr_V)>)  
 
 ## Through the eras
 

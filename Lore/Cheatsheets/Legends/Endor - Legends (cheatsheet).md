@@ -138,7 +138,7 @@ tags:
 > **Imports:** None  
 > **Exports:** Foodstuffs, Medicinal goods  
 > **Major cities:** [Bright Tree Village - Legends](<https://starwars.fandom.com/wiki/Bright_Tree_Village/Legends>), [Hanging Moss Village](<https://starwars.fandom.com/wiki/Hanging_Moss_Village>), [Terak's Keep](<https://starwars.fandom.com/wiki/Terak's_Keep>), [Happy Grove - Legends](<https://starwars.fandom.com/wiki/Happy_Grove/Legends>), [Red Bush Grove](<https://starwars.fandom.com/wiki/Red_Bush_Grove>)  
-> **Points of interest:** [Death Star ruins - Legends](<https://starwars.fandom.com/wiki/Death_Star_ruins/Legends>), [Lightning Forest](<https://starwars.fandom.com/wiki/Lightning_Forest>), [Molten Mountains](<https://starwars.fandom.com/wiki/Molten_Mountains>), [Vacant Valley](<https://starwars.fandom.com/wiki/Vacant_Valley>), [Lake Sui - Legends](<https://starwars.fandom.com/wiki/Lake_Sui/Legends>)  
+> **Points of interest:** [Death Star ruins - Legends](<https://starwars.fandom.com/wiki/Death_Star_ruins/Legends>), [Lightning Forest](<https://starwars.fandom.com/wiki/Lightning_Forest>), [Molten Mountains](<https://starwars.fandom.com/wiki/Molten_Mountains>), [Vacant Valley](<https://starwars.fandom.com/wiki/Vacant_Valley>), [Lake Sui - Legends](<https://starwars.fandom.com/wiki/Lake_Sui/Legends>), [Category - Endor locations](<https://starwars.fandom.com/wiki/Category:Endor_locations>)  
 
 ## Through the eras
 

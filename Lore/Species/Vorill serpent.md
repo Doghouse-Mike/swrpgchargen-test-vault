@@ -1,8 +1,8 @@
 ---
 title: "Vorill serpent"
 source: "https://starwars.fandom.com/wiki/Vorill_serpent"
-revision: 15359463
-archived: 2026-12-03
+revision: 15904900
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Creatures of Jakku"
@@ -19,6 +19,8 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|species] Vorill serpent
+> ![HanandChewieVersusVorillSerpents-HuntForTheFalcon4|250](https://static.wikia.nocookie.net/starwars/images/3/3c/HanandChewieVersusVorillSerpents-HuntForTheFalcon4.png/revision/latest/scale-to-width-down/800)
+>
 > | | |
 > |---|---|
 > | **Biological classification** | |

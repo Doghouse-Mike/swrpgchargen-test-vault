@@ -1,8 +1,8 @@
 ---
 title: "Nacronis"
 source: "https://starwars.fandom.com/wiki/Nacronis"
-revision: 15824659
-archived: 2026-12-02
+revision: 15897844
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Devastated planets"

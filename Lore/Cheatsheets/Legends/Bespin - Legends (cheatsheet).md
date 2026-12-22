@@ -28,10 +28,10 @@ native_species:
 imports:
   - "Foodstuffs"
   - "Technology"
-  - "Tourism"
 exports:
   - "Cloud cars"
   - "Tibanna"
+  - "Tourism"
 affiliation:
   - "Neo-Bespinian"
   - "Galactic Republic - Legends"
@@ -87,9 +87,9 @@ ruler_names:
 trade_goods:
   - "Foodstuffs"
   - "Technology"
-  - "Tourism"
   - "Cloud cars"
   - "Tibanna"
+  - "Tourism"
   - "Tibanna gas"
 eras_covered: 6
 summary_model: "gemma4:e4b"
@@ -132,8 +132,8 @@ tags:
 > **Affiliation:** [Neo-Bespinian](<https://starwars.fandom.com/wiki/Neo-Bespinian>), [Galactic Republic - Legends](<https://starwars.fandom.com/wiki/Galactic_Republic/Legends>), [Brotherhood of Darkness - Legends](<https://starwars.fandom.com/wiki/Brotherhood_of_Darkness/Legends>), [Confederacy of Independent Systems - Legends](<https://starwars.fandom.com/wiki/Confederacy_of_Independent_Systems/Legends>), [Galactic Empire - Legends](<https://starwars.fandom.com/wiki/Galactic_Empire/Legends>), [New Republic - Legends](<https://starwars.fandom.com/wiki/New_Republic/Legends>), [Empire Reborn](<https://starwars.fandom.com/wiki/Empire_Reborn>), [Reborn](<https://starwars.fandom.com/wiki/Reborn>), [Imperial Remnant - Legends](<https://starwars.fandom.com/wiki/Imperial_Remnant/Legends>), [Galactic Federation of Free Alliances](<https://starwars.fandom.com/wiki/Galactic_Federation_of_Free_Alliances>), [Five Worlds](<https://starwars.fandom.com/wiki/Five_Worlds>), [Darth Krayt's Galactic Empire](<https://starwars.fandom.com/wiki/Darth_Krayt's_Galactic_Empire>)  
 
 > [!tip] Trade & places
-> **Imports:** Foodstuffs, Technology, Tourism  
-> **Exports:** Cloud cars, Tibanna  
+> **Imports:** Foodstuffs, Technology  
+> **Exports:** Cloud cars, Tibanna, Tourism  
 > **Major cities:** [Cloud City - Legends](<https://starwars.fandom.com/wiki/Cloud_City/Legends>), [Capital - Legends](<https://starwars.fandom.com/wiki/Capital/Legends>), [Tibannopolis](<https://starwars.fandom.com/wiki/Tibannopolis>), [Ugnorgrad - Legends](<https://starwars.fandom.com/wiki/Ugnorgrad/Legends>)  
 > **Points of interest:** [BesGas Three](<https://starwars.fandom.com/wiki/BesGas_Three>), [Bespin construction platform](<https://starwars.fandom.com/wiki/Bespin_construction_platform>), [Cloud City - Legends](<https://starwars.fandom.com/wiki/Cloud_City/Legends>), [Floating health spa](<https://starwars.fandom.com/wiki/Floating_health_spa>), [Rethin Sea](<https://starwars.fandom.com/wiki/Rethin_Sea>), [Tibanna gas platform](<https://starwars.fandom.com/wiki/Tibanna_gas_platform>), [Ugnaught Surface - Legends](<https://starwars.fandom.com/wiki/Ugnaught_Surface/Legends>)  
 

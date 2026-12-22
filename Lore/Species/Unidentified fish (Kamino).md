@@ -1,8 +1,8 @@
 ---
 title: "Unidentified fish (Kamino)"
 source: "https://starwars.fandom.com/wiki/Unidentified_fish_(Kamino)"
-revision: 14953803
-archived: 2026-12-03
+revision: 15894355
+archived: 2026-12-21
 categories:
   - "Category - Aquatic creatures"
   - "Category - Canon articles"
@@ -30,7 +30,7 @@ tags:
 > | Point of origin | [[Kamino]][^Return-to-Kamino-1] |
 > | Habitat | [Sea](<https://starwars.fandom.com/wiki/Ocean>)[^Return-to-Kamino-1] |
 
-A type of **[[Fish|fish]]** lived in the [oceans](<https://starwars.fandom.com/wiki/Ocean>) of the [planet](<https://starwars.fandom.com/wiki/Planet>) [[Kamino]].[^Return-to-Kamino-1]
+A type of **[[Fish|fish]]** lived in the [oceans](<https://starwars.fandom.com/wiki/Ocean>) of the [planet](<https://starwars.fandom.com/wiki/Planet>) [[Kamino]].[^Return-to-Kamino-1] while the primary nature is unknown it is carnivorus and like that of a pirana. while common the are often not in a large enough group to take down larger creatures like an Awihai and feasts on unfortunate souls who fall into kamino's waters.
 
 ## Appearances
 

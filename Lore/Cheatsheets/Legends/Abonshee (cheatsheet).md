@@ -8,7 +8,12 @@ sector:
 system:
   - "Abonshee system - Legends"
 grid_square: "K-9"
+climate:
+  - "Temperate"
+terrain:
+  - "Forest"
 government:
+  - "Primitive feudal hierarchy:"
   - "Godking"
 native_species:
   - "Anointed People"
@@ -41,11 +46,15 @@ tags:
 
 > [!note] World
 > **Class:** Terrestrial  
+> **Atmosphere:** Type I (Breathable)  
+> **Climate:** Temperate  
+> **Terrain:** Forest  
 > **Fauna:** [Eater](<https://starwars.fandom.com/wiki/Eater>), [Griff (creature)](<https://starwars.fandom.com/wiki/Griff_(creature)>), [Likka](<https://starwars.fandom.com/wiki/Likka>)  
 
 > [!info] People & power
+> **Population:** Over 20,000  
 > **Native species:** Anointed People  
-> **Government:** Godking  
+> **Government:** Primitive feudal hierarchy:, Godking  
 > **Affiliation:** [Alliance to Restore the Republic - Legends](<https://starwars.fandom.com/wiki/Alliance_to_Restore_the_Republic/Legends>)  
 
 > [!tip] Trade & places

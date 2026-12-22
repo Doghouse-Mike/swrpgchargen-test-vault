@@ -1,8 +1,8 @@
 ---
 title: "Siniteen"
 source: "https://starwars.fandom.com/wiki/Siniteen"
-revision: 15819378
-archived: 2026-12-03
+revision: 15894727
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Mid Rim sentient species"
@@ -133,7 +133,7 @@ The Siniteen Patron Pons Limbic
 
 [Pons Limbic](<https://starwars.fandom.com/wiki/Pons_Limbic>) was a Siniteen who was nicknamed "Brainiac" for his ability to mentally calculate hyperspace jumps.[^AEYNTK-34] He frequented[^Alien-Archive-1] Chalmun's Spaceport Cantina at the [Mos Eisley](<https://starwars.fandom.com/wiki/Mos_Eisley>) [spaceport](<https://starwars.fandom.com/wiki/Spaceport>) on the planet Tatooine,[^CL-35] and in 1 BBY,[^IVDate-36] sat at a table within the establishment alongside patrons [Hem Dazon](<https://starwars.fandom.com/wiki/Hem_Dazon>), [Bom Vimdin](<https://starwars.fandom.com/wiki/Bom_Vimdin>), [Arleil Schous](<https://starwars.fandom.com/wiki/Arleil_Schous>), and [Braconnor Bakiska](<https://starwars.fandom.com/wiki/Braconnor_Bakiska>).[^AEYNTK-34] The group were refreshing themselves[^GalacticFiles-37] when Jedi-in-exile [Obi-Wan Kenobi](<https://starwars.fandom.com/wiki/Obi-Wan_Kenobi>) and a young [Luke Skywalker](<https://starwars.fandom.com/wiki/Luke_Skywalker>) entered the cantina seeking a [[Pilot|pilot]] to take them to [[Alderaan]].[^ANH-4]
 
-Both Limbic and Vimdin were present in the cantina again after the [Battle of Yavin](<https://starwars.fandom.com/wiki/Battle_of_Yavin>)[^SW5-38], in [0 ABY](<https://starwars.fandom.com/wiki/0_ABY>)[^ComicDate-39] when the bounty hunter [Boba Fett](<https://starwars.fandom.com/wiki/Boba_Fett>) arrived seeking information on Luke Skywalke, remaining silent following his inquiry.[^SW5-38]
+Both Limbic and Vimdin were present in the cantina again after the [Battle of Yavin](<https://starwars.fandom.com/wiki/Battle_of_Yavin>)[^SW5-38], in [0 ABY](<https://starwars.fandom.com/wiki/0_ABY>)[^ComicDate-39] when the bounty hunter [Boba Fett](<https://starwars.fandom.com/wiki/Boba_Fett>) arrived seeking information on Luke Skywalker, remaining silent following his inquiry.[^SW5-38]
 
 Shortly after the [Battle of Yavin](<https://starwars.fandom.com/wiki/Battle_of_Yavin>), a Siniteen sat in a [bar](<https://starwars.fandom.com/wiki/Unidentified_bar_(Nar_Shaddaa)>) on [[Nar Shaddaa]] next to an [[Abyssin]] when Luke Skywalker entered. The [Zabrak bartender](<https://starwars.fandom.com/wiki/Unidentified_Zabrak_bartender>) ordered the patrons to attack and rob Skywalker, and the Siniteen followed the command alongside the others, only to be punched in the face by Skywalker.[^Star-Wars-8-40] Later, a Siniteen sat in a [casino](<https://starwars.fandom.com/wiki/Unidentified_casino_(Han_Solo)>) gambling with [Han Solo](<https://starwars.fandom.com/wiki/Han_Solo>). Solo was using the [Rebellion](<https://starwars.fandom.com/wiki/Alliance_to_Restore_the_Republic>)’s [money](<https://starwars.fandom.com/wiki/Credit_chip>), claiming he was merely doubling it, when in actuality he was cheating. When the other patrons discovered his deceit, they ran him out of the cantina without recovering the stolen funds.[^SW16-41] In [3 ABY](<https://starwars.fandom.com/wiki/3_ABY>),[^WOTBFHA-Date-42] when Boba Fett entered a [[Gladiator|gladiatorial]] championship on Nar Shaddaa, a Siniteen cheered on the fighters from the stands of the [Garkata Fighting Arena](<https://starwars.fandom.com/wiki/Garkata_Fighting_Arena>).[^War-of-the-Bounty-Hunters-1-43]
 
@@ -246,4 +246,4 @@ In other languages
 - [português](https://starwars.fandom.com/pt/wiki/Siniteen)
 
 - Related categories:
-- Siniteen
+- [Siniteen](<https://starwars.fandom.com/wiki/Category:Siniteen>)

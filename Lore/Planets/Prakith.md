@@ -49,7 +49,7 @@ tags:
 
 ## Behind the scenes
 
-Prakith was first created for *[Shield of Lies](<https://starwars.fandom.com/wiki/Shield_of_Lies>)*, a [*Star Wars* Legends](<https://starwars.fandom.com/wiki/Star_Wars_Legends>) novel written by [Michael P. Kube-McDowell](<https://starwars.fandom.com/wiki/Michael_P._Kube-McDowell>) and released in [1996](<https://starwars.fandom.com/wiki/1996>). The planet was confirmed to exist in [canon](<https://starwars.fandom.com/wiki/Canon>) when it appeared on a galactic map included with *[Star Wars: Build the Millennium Falcon 36](<https://starwars.fandom.com/wiki/Star_Wars:_Build_the_Millennium_Falcon_36>)*, a magazine released by [De Agostini](<https://starwars.fandom.com/wiki/De_Agostini>) in [2015](<https://starwars.fandom.com/wiki/2015>).
+Prakith was first created for *[Shield of Lies](<https://starwars.fandom.com/wiki/Shield_of_Lies>)*, a [*Star Wars* Legends](<https://starwars.fandom.com/wiki/Star_Wars_Legends>) novel written by [Michael P. Kube-McDowell](<https://starwars.fandom.com/wiki/Michael_P._Kube-McDowell>) and released in [1996](<https://starwars.fandom.com/wiki/1996>). The planet was confirmed to exist in [canon](<https://starwars.fandom.com/wiki/Canon>) when it appeared on a galactic map included with *[Star Wars: Build the Millennium Falcon 36](<https://starwars.fandom.com/wiki/Star_Wars:_Build_the_Millennium_Falcon_36>)*, a magazine released by De Agostini in [2015](<https://starwars.fandom.com/wiki/2015>).
 
 ## Appearances
 

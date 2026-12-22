@@ -1,15 +1,14 @@
 ---
 title: "Byss"
 source: "https://starwars.fandom.com/wiki/Byss"
-revision: 15885332
-archived: 2026-12-02
+revision: 15896226
+archived: 2026-12-21
 categories:
   - "Category - Byss system locations"
   - "Category - Canon articles"
   - "Category - Locations in grid square K-11"
   - "Category - Planets in the Deep Core"
   - "Category - Planets in the Interior"
-  - "Category - Spoiler usages without time parameter"
   - "Category - Throneworlds"
 counterpart: "Byss - Legends"
 region:
@@ -66,6 +65,13 @@ Byss was a terrestrial[^Topps-6] [world](<https://starwars.fandom.com/wiki/Plane
 ## History
 
 ### Republic and Imperial Eras
+
+![Mas Amedda (pictured) made his way to Byss to plan out the next ten thousand years of the Imperial Era.|350](https://static.wikia.nocookie.net/starwars/images/d/d6/MasAmedda-TotR.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Mas Amedda (pictured) made his way to Byss to plan out the next ten thousand years of the Imperial Era.
+
+Mas Amedda (pictured) made his way to Byss to plan out the next ten thousand years of the Imperial Era.
 
 Byss was only discovered late in the [days](<https://starwars.fandom.com/wiki/Standard_day>) of the [Old Republic](<https://starwars.fandom.com/wiki/Galactic_Republic>)[^BMF36-4] and shared its name with [homeworld](<https://starwars.fandom.com/wiki/Homeworld>) of the [[Abyssin]] [[Species|species]].[^M-A-10] The Deep Core world became important to [Galactic Emperor](<https://starwars.fandom.com/wiki/Galactic_Emperor>) [Sheev Palpatine](<https://starwars.fandom.com/wiki/Darth_Sidious>) during the [reign](<https://starwars.fandom.com/wiki/Imperial_Era>) of the [Galactic Empire](<https://starwars.fandom.com/wiki/Galactic_Empire>).[^BMF36-4] Palpatine used the world as a secret [throneworld](<https://starwars.fandom.com/wiki/Throneworld>) and maintained an [Imperial citadel](<https://starwars.fandom.com/wiki/Imperial_citadel>) there,[^Topps-6] even establishing a [throne room](<https://starwars.fandom.com/wiki/Byss_throne_room>) in the facility.[^The-Fall-of-Kylo-Ren-5-8]
 
@@ -128,7 +134,7 @@ The world's first [in-universe](<https://starwars.fandom.com/wiki/In-universe>) 
 [^Timelines-11]: *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)*
 [^Starcruiserdate-12]: *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)* dates the events of [*Star Wars*: Galactic Starcruiser](<https://starwars.fandom.com/wiki/Star_Wars:_Galactic_Starcruiser>) to [34 ABY](<https://starwars.fandom.com/wiki/34_ABY>).
 [^GS-13]: [*Star Wars*: Galactic Starcruiser](<https://starwars.fandom.com/wiki/Star_Wars:_Galactic_Starcruiser>)
-[^BMFdate-14]: The [second issue](<https://starwars.fandom.com/wiki/Star_Wars:_Build_the_Millennium_Falcon_2>) of the [De Agostini](<https://starwars.fandom.com/wiki/De_Agostini>) weekly magazine *[Star Wars: Build the Millennium Falcon](<https://starwars.fandom.com/wiki/Star_Wars:_Build_the_Millennium_Falcon>)* was set to be published on [January 14](<https://starwars.fandom.com/wiki/January_14>), [2015](<https://starwars.fandom.com/wiki/2015>), according to  [De Agostini Publishing: *Build the Millennium Falcon Magazine* & Model](http://www.theforce.net/story/front/De_Agostini_Publishing_Build_the_Millennium_Falcon_Magazine_Model_161865.asp) by Chris Wyman on [TheForce.net](<https://starwars.fandom.com/wiki/TheForce.net>) ([January 8](<https://starwars.fandom.com/wiki/January_8>), [2015](<https://starwars.fandom.com/wiki/2015>)) ([backup link](https://web.archive.org/web/20161106134715/http://www.theforce.net/story/front/De_Agostini_Publishing_Build_the_Millennium_Falcon_Magazine_Model_161865.asp)). Therefore, [*Star Wars: Build the Millennium Falcon* 36](<https://starwars.fandom.com/wiki/Star_Wars:_Build_the_Millennium_Falcon_36>) was published around [September 9](<https://starwars.fandom.com/wiki/September_9>), 2015.
+[^BMFdate-14]: The [second issue](<https://starwars.fandom.com/wiki/Star_Wars:_Build_the_Millennium_Falcon_2>) of the [De Agostini](<https://starwars.fandom.com/wiki/DeAgostini>) weekly magazine *[Star Wars: Build the Millennium Falcon](<https://starwars.fandom.com/wiki/Star_Wars:_Build_the_Millennium_Falcon>)* was set to be published on [January 14](<https://starwars.fandom.com/wiki/January_14>), [2015](<https://starwars.fandom.com/wiki/2015>), according to  [De Agostini Publishing: *Build the Millennium Falcon Magazine* & Model](http://www.theforce.net/story/front/De_Agostini_Publishing_Build_the_Millennium_Falcon_Magazine_Model_161865.asp) by Chris Wyman on [TheForce.net](<https://starwars.fandom.com/wiki/TheForce.net>) ([January 8](<https://starwars.fandom.com/wiki/January_8>), [2015](<https://starwars.fandom.com/wiki/2015>)) ([backup link](https://web.archive.org/web/20161106134715/http://www.theforce.net/story/front/De_Agostini_Publishing_Build_the_Millennium_Falcon_Magazine_Model_161865.asp)). Therefore, [*Star Wars: Build the Millennium Falcon* 36](<https://starwars.fandom.com/wiki/Star_Wars:_Build_the_Millennium_Falcon_36>) was published around [September 9](<https://starwars.fandom.com/wiki/September_9>), 2015.
 [^LOTJ-15]: *[The High Republic: Light of the Jedi](<https://starwars.fandom.com/wiki/The_High_Republic:_Light_of_the_Jedi>)*
 [^31-Things-16]: [31 Things We Learned in an Exclusive Preview of *Star Wars*: Galactic Starcruiser](https://web.archive.org/web/20211117171342/https://www.starwars.com/news/31-things-we-learned-about-star-wars-galactic-starcruiser) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>)  ([original link](https://www.starwars.com/news/31-things-we-learned-about-star-wars-galactic-starcruiser) is obsolete)
 [^DE2-17]: [*Dark Empire* 2](<https://starwars.fandom.com/wiki/Dark_Empire_2>)

@@ -3,14 +3,14 @@ title: "Convor"
 aliases:
   - "Convorees"
 source: "https://starwars.fandom.com/wiki/Convor"
-revision: 15811167
-archived: 2026-12-02
+revision: 15905221
+archived: 2026-12-21
 categories:
   - "Category - Birds"
   - "Category - Canon articles"
+  - "Category - Carnivorous creatures"
   - "Category - Creatures of Atollon"
   - "Category - Creatures of Wasskah"
-  - "Category - Creatures of unspecified diet"
   - "Category - Domesticated creatures"
   - "Category - Force-sensitive creatures"
   - "Category - Non-sentient species"
@@ -147,4 +147,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Convor)
 
 - Related categories:
-- Convorees
+- [Convorees](<https://starwars.fandom.com/wiki/Category:Convorees>)

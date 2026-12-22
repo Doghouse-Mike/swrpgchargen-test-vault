@@ -1,8 +1,8 @@
 ---
 title: "Weik"
 source: "https://starwars.fandom.com/wiki/Weik"
-revision: 15724849
-archived: 2026-12-02
+revision: 15890671
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Locations in grid square H-20"
@@ -125,4 +125,4 @@ In other languages
 - [Deutsch](https://www.jedipedia.net/wiki/Weik)
 
 - Related categories:
-- Weik locations
+- [Weik locations](<https://starwars.fandom.com/wiki/Category:Weik_locations>)

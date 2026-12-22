@@ -1,8 +1,8 @@
 ---
 title: "Shimia"
 source: "https://starwars.fandom.com/wiki/Shimia"
-revision: 15806334
-archived: 2026-12-02
+revision: 15896358
+archived: 2026-12-21
 categories:
   - "Category - Astronomical objects in the Outer Rim Territories"
   - "Category - Canon articles"

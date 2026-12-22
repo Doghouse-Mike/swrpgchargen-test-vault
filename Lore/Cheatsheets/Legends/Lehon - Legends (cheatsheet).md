@@ -75,7 +75,7 @@ tags:
 > **Day / year:** 18 standard hours / 278 local days  
 > **Climate:** Tropical  
 > **Terrain:** Oceans, Tropical islands, Rocky outcroppings  
-> **Fauna:** [Rancor - Legends](<https://starwars.fandom.com/wiki/Rancor/Legends>), [Acklay - Legends](<https://starwars.fandom.com/wiki/Acklay/Legends>), [Gizka - Legends](<https://starwars.fandom.com/wiki/Gizka/Legends>)  
+> **Fauna:** [Rancor - Legends](<https://starwars.fandom.com/wiki/Rancor/Legends>), [Acklay - Legends](<https://starwars.fandom.com/wiki/Acklay/Legends>), [Gizka - Legends](<https://starwars.fandom.com/wiki/Gizka/Legends>), [Insect - Legends](<https://starwars.fandom.com/wiki/Insect/Legends>), [Bird - Legends](<https://starwars.fandom.com/wiki/Bird/Legends>), [Unidentified six-legged feline](<https://starwars.fandom.com/wiki/Unidentified_six-legged_feline>)  
 
 > [!info] People & power
 > **Population:** Modern: None; Historic: 11 billion; 90% Rakata; 10% other slave species  

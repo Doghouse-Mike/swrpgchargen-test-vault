@@ -1,8 +1,8 @@
 ---
 title: "E'ronoh"
 source: "https://starwars.fandom.com/wiki/E'ronoh"
-revision: 15708044
-archived: 2026-12-02
+revision: 15902741
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Eiram system locations"
@@ -24,7 +24,15 @@ trade_routes:
 terrain:
   - "Rocky"
 fauna:
+  - "[[E'roni stag]]"
   - "[[Thylefire scorpion]]"
+  - "[[Nava spider]]"
+flora:
+  - "Asterpuff"
+  - "Desert rose"
+  - "Cactus flower"
+  - "Iazacal tree"
+  - "Thorn tree"
 other_species:
   - "Human"
   - "Pantoran"
@@ -51,18 +59,37 @@ tags:
 > | Trade routes | [Dalna—Sump hyperlane](<https://starwars.fandom.com/wiki/Dalna—Sump_hyperlane>)[^Map-4] |
 > | **Physical information** | |
 > | Terrain | Rocky[^Convergence-2] |
-> | Fauna | [[Thylefire scorpion]][^Convergence-2] |
+> | Flora | • [Asterpuff](<https://starwars.fandom.com/wiki/Asterpuff>)[^Convergence-2]<br>• [Desert rose](<https://starwars.fandom.com/wiki/Desert_rose>)[^Convergence-2]<br>• [Cactus flower](<https://starwars.fandom.com/wiki/Cactus_flower>)[^Cataclysm-5]<br>• [Iazacal tree](<https://starwars.fandom.com/wiki/Iazacal_tree>)[^Convergence-2]<br>• [Thorn tree](<https://starwars.fandom.com/wiki/Thorn_tree>)[^Convergence-2] |
+> | Fauna | • [[E'roni stag]][^Convergence-2]<br>• [[Thylefire scorpion]][^Convergence-2]<br>• [[Nava spider]][^A-Valiant-Vow-6] |
 > | **Societal information** | |
 > | Other species | • [[Human]][^Cataclysm-5]<br>• [[Pantoran]][^Into-the-Dark-1] |
 > | Socio-cultural group(s) | [E'roni](<https://starwars.fandom.com/wiki/E'roni>)[^Convergence-2] |
 > | Government | [Monarchy](<https://starwars.fandom.com/wiki/Monarchy>)[^Into-the-Dark-1] |
 > | Major cities | [The Rook](<https://starwars.fandom.com/wiki/The_Rook>) (capital)[^Convergence-2] |
 
-**E'ronoh** was a [planet](<https://starwars.fandom.com/wiki/Planet>)[^Into-the-Dark-1] in the [Eiram system](<https://starwars.fandom.com/wiki/Eiram_system>)[^Convergence-2] that was the twin world of [[Eiram]].[^Into-the-Dark-1] E'ronoh was a dusty and rocky [desert](<https://starwars.fandom.com/wiki/Desert>) world. The world once had rivers, but they dried away, leaving marks of where they once flowed.[^Convergence-2] As the [star system](<https://starwars.fandom.com/wiki/Star_system>) was a waypoint in [hyperspace](<https://starwars.fandom.com/wiki/Hyperspace>), E'ronoh competed with its twin for control of the area,[^Into-the-Dark-1] with both planets entering into [war](<https://starwars.fandom.com/wiki/Eiram_and_E'ronoh_War>)[^Midnight-Horizon-6] at many times over their histories.[^Convergence-2]
+**E'ronoh** was a [planet](<https://starwars.fandom.com/wiki/Planet>) in the [Eiram system](<https://starwars.fandom.com/wiki/Eiram_system>) that was the twin world of [[Eiram]]. E'ronoh was a dusty and rocky [desert](<https://starwars.fandom.com/wiki/Desert>) world. The world once had rivers, but they dried away, leaving marks of where they once flowed. As the [star system](<https://starwars.fandom.com/wiki/Star_system>) was a waypoint in [hyperspace](<https://starwars.fandom.com/wiki/Hyperspace>), E'ronoh competed with its twin for control of the area, with both planets entering into [war](<https://starwars.fandom.com/wiki/Eiram_and_E'ronoh_War>) at many times over their histories.
 
 ## Description
 
-E'ronoh was a planet covered in mountains and rocky terrain. It orbited a star with its twin planet in the Eiram System. Located between Eiram and E'ronoh was [[Eirie]], a tidally locked moon. On E'ronoh the moon was coloquially known as the Timekeeper Moon. Due to the planet's desert-like surface, its canyons and mountains were often plagued with dust storms. It was populated by a variety of sentient beings, particularly humans. The capital of the planet, [The Rook](<https://starwars.fandom.com/wiki/The_Rook>), held the monarchy of the planet. Due to repeated conflicts with its neighbor planet, the planet was in a war-torn state by the time of [382 BBY](<https://starwars.fandom.com/wiki/382_BBY>). The nights on E'ronoh were desribed as unforgiving for their cold.[^Convergence-2]
+E'ronoh was a [planet](<https://starwars.fandom.com/wiki/Planet>) covered in [mountains](<https://starwars.fandom.com/wiki/Mountain>) and rocky terrain. It orbited a [star](<https://starwars.fandom.com/wiki/Star>) with its twin planet in the [Eiram system](<https://starwars.fandom.com/wiki/Eiram_system>). Located between Eiram and E'ronoh was [[Eirie]], a tidally locked [moon](<https://starwars.fandom.com/wiki/Moon>). On E'ronoh the moon was colloquially known as the Timekeeper Moon. Due to the planet's desert-like surface, its canyons and mountains were often plagued with dust storms. It was populated by a variety of sentient beings, particularly humans. The capital of the planet, [The Rook](<https://starwars.fandom.com/wiki/The_Rook>), held the monarchy of the planet. Due to repeated conflicts with its neighbor planet, the planet was in a war-torn state by the time of [382 BBY](<https://starwars.fandom.com/wiki/382_BBY>). The nights on E'ronoh were described as unforgiving for their cold.[^Convergence-2]
+
+### Ecosystem
+
+E'ronoh was a desert world with red mountains and sleek canyons. The gold-colored hallucinogenic lichen, [asterpuff](<https://starwars.fandom.com/wiki/Asterpuff>) grew on the canyons. In a desert area known as the [Badlands](<https://starwars.fandom.com/wiki/Badlands_(E'ronoh)>), locals farmed [Iazacal trees](<https://starwars.fandom.com/wiki/Iazacal_tree>). [Thorn trees](<https://starwars.fandom.com/wiki/Thorn_tree>) also grew in the same region.[^Convergence-2] E'ronoh was also home to [cactus flowers](<https://starwars.fandom.com/wiki/Cactus_flower>)[^Cataclysm-5] and [desert roses](<https://starwars.fandom.com/wiki/Desert_rose>).[^Convergence-2]
+
+[[E'roni stag]] lived in the Badlands.[^Convergence-2] [[Nava spider|Nava spiders]] also lived on E'ronoh.[^A-Valiant-Vow-6] [[Thylefire scorpion|Thylefire scorpions]] were particularly celebrated on E'ronoh, being a symbol of the royal house as well as the planet itself. Thylefire scorpions were used in food, candy, and drinks on E'ronoh.[^Convergence-2]
+
+### Religion and culture
+
+E'ronoh had a pantheon of both new and old gods. The names of the old gods however had been forgotten. The temple elders claimed that the old gods were angry with the monarch and punished E'ronoh for the war against Eiram with drought. Some locals believed that the archway of the canyon containing the royal launchpad was the mouth of an old god.[^Cataclysm-5] [Xiri A'lbaran's grandmother](<https://starwars.fandom.com/wiki/Xiri_A'lbaran's_grandmother>) said that billions of years in the past, E'ronoh and Eiram were two cosmic beings who emerged from stardust. The Timekeeper moon which governed E'ronoh's wind and Eiram's tides was their shared heart. In E'roni mythology the Timekeeper moon was of minor concern, with the [sun](<https://starwars.fandom.com/wiki/E'ronoh's_sun>) playing a much more important role.[^Cataclysm-5]
+
+E'ronoh had traditions around combat going back to the first families to inhabit the world. The [A'lbaran line](<https://starwars.fandom.com/wiki/E'ronoh_royal_family>) unseated the [Ferrol family](<https://starwars.fandom.com/wiki/Ferrols>) through a challenge of ritual combat to the death. A challenge could be issued by throwing a [bane blade](<https://starwars.fandom.com/wiki/Bane_blade>) on the ground before an opponent. Bane blades were originally tools of survival used by the first inhabitants of E'ronoh but overtime became more ornate and ceremonial. They were often passed down through families. Bane blades were part of a coming of age ritual where a youth was left in the canyons with nothing but a bane blade for protection and they had to find their way home. Every [E'roni soldier](<https://starwars.fandom.com/wiki/E'ronoh's_military>) had a bane blade and military service was mandatory as a draft had been implemented.[^Convergence-2]
+
+[Remembrance](<https://starwars.fandom.com/wiki/E'ronoh_Remembrance>) was a celebration of the dead on E'ronoh where a deceased person's family, or in rural areas, their whole village would come together and tell stories of the deceased while also singing their favorite songs and cooking their favorite meals. It was difficult to maintain during wartime. Eiram had a similar tradition except that it happened once a year and the whole planet celebrated at once.[^Convergence-2]
+
+### Economy
+
+E'ronoh was a world rich in minerals and metals. [Barakat Outpost](<https://starwars.fandom.com/wiki/Barakat_Outpost>) supplied marble to the planet. Before the war E'ronoh exported marble to the surrounding systems but many contracts were lost over the course of the war. During the war itself the marble was used to repair damage locally. The mining village of [U'ronoh](<https://starwars.fandom.com/wiki/U'ronoh>) mined gemstones. In the badlands the small village of [A'ranni](<https://starwars.fandom.com/wiki/A'ranni>) held [iazacal farms](<https://starwars.fandom.com/wiki/Iazacal_farm>). Locally produced products included [iazacal liquor](<https://starwars.fandom.com/wiki/Iazacal_liquor>) and its variant, [stinger](<https://starwars.fandom.com/wiki/Stinger_(beverage)>), [siltgrog](<https://starwars.fandom.com/wiki/Siltgrog>), [E'roni tea](<https://starwars.fandom.com/wiki/E'roni_tea>), [pilafa stew](<https://starwars.fandom.com/wiki/Pilafa_stew>), asterpuff, [desert rose incense](<https://starwars.fandom.com/wiki/Desert_rose_incense>), as well as candy, syrup and dried meat derived from thylefire scorpions. [^Convergence-2] E'ronoh also produced [candied cactus flower](<https://starwars.fandom.com/wiki/Candied_cactus_flower>) as a delicacy.[^Cataclysm-5] Due to many years of drought E'ronoh imported water, usually in the form of ice from other systems. [^Convergence-2]
 
 ## History
 
@@ -100,7 +127,7 @@ E'ronoh sent [[Ambassador]] [Tintak](<https://starwars.fandom.com/wiki/Tintak>) 
 
 ### Finally reaching a peace
 
-During a cold war between both worlds, E'ronoh was ruled by [Monarch](<https://starwars.fandom.com/wiki/Monarchy>) [Cassel](<https://starwars.fandom.com/wiki/Cassel_(monarch)>), a [[Pantoran]]. Cassel was kidnapped by members of the [Directorate](<https://starwars.fandom.com/wiki/Directorate>), who also kidnapped [Queen](<https://starwars.fandom.com/wiki/Queen>) [Thandeka](<https://starwars.fandom.com/wiki/Thandeka>) of Eiram, causing a [hostage crisis](<https://starwars.fandom.com/wiki/Eiram–E'ronoh_crisis>) in which the two worlds turned to the Jedi Order for assistance. As the [Eiram–E'ronoh crisis](<https://starwars.fandom.com/wiki/Eiram–E'ronoh_crisis>) continued, Eiram along with E'ronoh, offered a ransom to the Directorate and started to investigate the kidnappings on their own. After the crisis came to an end, Eiram and E'ronoh's relationship rapidly improved, and they warmed to the Republic, allowing the [Starlight Beacon](<https://starwars.fandom.com/wiki/Starlight_Beacon>) to be built in their territory.[^Into-the-Dark-1]
+During a [cold war](<https://starwars.fandom.com/wiki/Cold_war>) between both worlds, E'ronoh was ruled by [Monarch](<https://starwars.fandom.com/wiki/Monarchy>) [Cassel](<https://starwars.fandom.com/wiki/Cassel_(monarch)>), a [[Pantoran]]. Cassel was kidnapped by members of the [Directorate](<https://starwars.fandom.com/wiki/Directorate>), who also kidnapped [Queen](<https://starwars.fandom.com/wiki/Queen>) [Thandeka](<https://starwars.fandom.com/wiki/Thandeka>) of Eiram, causing a [hostage crisis](<https://starwars.fandom.com/wiki/Eiram–E'ronoh_crisis>) in which the two worlds turned to the Jedi Order for assistance. As the [Eiram–E'ronoh crisis](<https://starwars.fandom.com/wiki/Eiram–E'ronoh_crisis>) continued, Eiram along with E'ronoh, offered a ransom to the Directorate and started to investigate the kidnappings on their own. After the crisis came to an end, Eiram and E'ronoh's relationship rapidly improved, and they warmed to the Republic, allowing the [Starlight Beacon](<https://starwars.fandom.com/wiki/Starlight_Beacon>) to be built in their territory.[^Into-the-Dark-1]
 
 ### Imperial Era
 
@@ -123,7 +150,7 @@ During the reign of the [Galactic Empire](<https://starwars.fandom.com/wiki/Gala
 [^Grid-3]: The [*Star Wars* Galaxy Map poster](<https://starwars.fandom.com/wiki/Star_Wars_Galaxy_Map_(poster)>) (also [published on StarWars.com](https://web.archive.org/web/20220528154744/https://www.starwars.com/news/swca-2022-lucasfilm-publishing-behind-the-page-panel)) places [[Eiram]] in grid square I-19 of the [Standard Galactic Grid](<https://starwars.fandom.com/wiki/Standard_Galactic_Grid>). As Eiram and E'ronoh are twin planets and in the [same system](<https://starwars.fandom.com/wiki/Eiram_system>), E'ronoh must also be in grid square I-19.
 [^Map-4]: [*Star Wars* Galaxy Map](<https://starwars.fandom.com/wiki/Star_Wars_Galaxy_Map>) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([article](https://www.starwars.com/star-wars-galaxy-map)) ([backup link](https://web.archive.org/web/20251014003840/https://www.starwars.com/star-wars-galaxy-map)) — Based on corresponding data for the [Eiram system](<https://starwars.fandom.com/wiki/Eiram_system>)
 [^Cataclysm-5]: *[The High Republic: Cataclysm](<https://starwars.fandom.com/wiki/The_High_Republic:_Cataclysm>)*
-[^Midnight-Horizon-6]: *[The High Republic: Midnight Horizon](<https://starwars.fandom.com/wiki/The_High_Republic:_Midnight_Horizon>)*
+[^A-Valiant-Vow-6]: *[The High Republic: A Valiant Vow](<https://starwars.fandom.com/wiki/The_High_Republic:_A_Valiant_Vow>)*
 [^TBOJ-7]: *[The High Republic: The Battle of Jedha](<https://starwars.fandom.com/wiki/The_High_Republic:_The_Battle_of_Jedha>)*
 [^Sana-Starros-1-8]: [*Sana Starros* 1](<https://starwars.fandom.com/wiki/Sana_Starros_1>)
 
@@ -132,9 +159,9 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/E%27ronoh)
 
 - Related categories:
-- Battles of E'ronoh
-- Creatures of E'ronoh
-- E'roni
-- E'ronoh locations
-- Organizations of E'ronoh
-- Plants of E'ronoh
+- [Battles of E'ronoh](<https://starwars.fandom.com/wiki/Category:Battles_of_E'ronoh>)
+- [Creatures of E'ronoh](<https://starwars.fandom.com/wiki/Category:Creatures_of_E'ronoh>)
+- [E'roni](<https://starwars.fandom.com/wiki/Category:E'roni>)
+- [E'ronoh locations](<https://starwars.fandom.com/wiki/Category:E'ronoh_locations>)
+- [Organizations of E'ronoh](<https://starwars.fandom.com/wiki/Category:Organizations_of_E'ronoh>)
+- [Plants of E'ronoh](<https://starwars.fandom.com/wiki/Category:Plants_of_E'ronoh>)

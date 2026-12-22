@@ -18,9 +18,9 @@ terrain:
 native_species:
   - "Arkudan"
 native_species_names:
-  - "Arkudan"
+  - "Arkudan - Legends"
 species_names:
-  - "Arkudan"
+  - "Arkudan - Legends"
 place_names:
   - "Outer Rim Territories - Legends"
   - "Trans-Hydian - Legends"
