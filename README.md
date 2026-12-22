@@ -2,7 +2,7 @@
 
 A copy of the [SWRPG GM Vault](https://github.com/Doghouse-Mike/SWRPG-GM-Vault) with the
 [**Luck of the Droid**](https://github.com/Doghouse-Mike/luck-of-the-droid) character builder plugin installed and
-enabled. It's for trying and testing the plugin.
+enabled.
 
 ![A character sheet in this vault](https://raw.githubusercontent.com/Doghouse-Mike/swrpgchargen-vault/main/.github/screenshots/07-ed-sheet.webp)
 
