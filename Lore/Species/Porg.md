@@ -5,8 +5,8 @@ aliases:
   - "Porgs"
   - "Roasted porg"
 source: "https://starwars.fandom.com/wiki/Porg"
-revision: 15834851
-archived: 2026-12-02
+revision: 15909362
+archived: 2026-12-25
 categories:
   - "Category - Aquatic creatures"
   - "Category - Birds"
@@ -271,4 +271,4 @@ In other languages
 - [中文](https://starwars.fandom.com/zh/wiki/%E6%B3%A2%E6%A0%BC%E9%B8%9F)
 
 - Related categories:
-- Porgs
+- [Porgs](<https://starwars.fandom.com/wiki/Category:Porgs>)

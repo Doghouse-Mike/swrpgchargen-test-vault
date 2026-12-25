@@ -1,8 +1,8 @@
 ---
 title: "Tharnaka"
 source: "https://starwars.fandom.com/wiki/Tharnaka"
-revision: 15473012
-archived: 2026-12-02
+revision: 15909147
+archived: 2026-12-25
 categories:
   - "Category - Canon articles"
   - "Category - Locations along the Corellian Trade Spine"
@@ -50,7 +50,7 @@ tags:
 > | **Societal information** | |
 > | Native species | [[Tharnakan]][^The-Thieves-of-Tharnaka-3] |
 
-**Tharnaka** was a [planet](<https://starwars.fandom.com/wiki/Planet>) that housed the artifact [Tharnakan Story Stone](<https://starwars.fandom.com/wiki/Tharnakan_Story_Stone>). It was the native planet of the [[Tharnakan]] [[Species|species]].[^The-Thieves-of-Tharnaka-3] Long before [233 BBY](<https://starwars.fandom.com/wiki/233_BBY>),[^Date-4] the climate on Tharnaka changed, causing a flood to descend on the entire planet. As a result, the vast plains and hilly landscapes of the planet disappeared without a trace.[^The-Thieves-of-Tharnaka-3]
+**Tharnaka** was a [planet](<https://starwars.fandom.com/wiki/Planet>) that housed the artifact [Tharnakan Story Stone](<https://starwars.fandom.com/wiki/Tharnakan_Story_Stone>). It was the native planet of the [[Tharnakan]] [[Species|species]].[^The-Thieves-of-Tharnaka-3] Long before [233 BBY](<https://starwars.fandom.com/wiki/233_BBY>),[^Date-4] the climate on Tharnaka changed, causing a flood to descend on the entire planet. As a result, the vast plains and hilly landscapes of the planet disappeared without a trace. Only in 233 BBY the water receded and allowed better exploration of the ruined planet surface.[^The-Thieves-of-Tharnaka-3]
 
 ## Appearances
 

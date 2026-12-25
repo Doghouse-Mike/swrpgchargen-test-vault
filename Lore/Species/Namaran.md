@@ -4,8 +4,8 @@ aliases:
   - "Namara"
   - "Silvasu Fi's species"
 source: "https://starwars.fandom.com/wiki/Namaran"
-revision: 15873605
-archived: 2026-12-02
+revision: 15909121
+archived: 2026-12-25
 categories:
   - "Category - Canon articles"
   - "Category - Sentient species"
@@ -106,9 +106,9 @@ Jake Lunt Davies later revealed his involvement in the creation of the species i
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Especie_de_Silvasu_Fi)
-- [français](https://starwars.fandom.com/fr/wiki/Esp%C3%A8ce_non-identifi%C3%A9e_(Silvasu_Fi%29)
-- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%9C%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%94%E1%83%91%E1%83%98)
+- [français](https://starwars.fandom.com/fr/wiki/Esp%C3%A8ce_non_identifi%C3%A9e_(Silvasu_Fi%29)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%9C%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%90%E1%83%9C%E1%83%94%E1%83%91%E1%83%98)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%8A%E3%83%9E%E3%83%A9)
 
 - Related categories:
-- Namarans
+- [Namarans](<https://starwars.fandom.com/wiki/Category:Namarans>)

@@ -42,6 +42,7 @@ tags:
 > **Fauna:** [Sagcatcher](<https://starwars.fandom.com/wiki/Sagcatcher>), [Scatalpen - Legends](<https://starwars.fandom.com/wiki/Scatalpen/Legends>)  
 
 > [!info] People & power
+> **Population:** 100–500 million (c. 25 ABY)  
 > **Other species:** Aleena  
 > **Languages:** [Aleena (language) - Legends](<https://starwars.fandom.com/wiki/Aleena_(language)/Legends>)  
 > **Affiliation:** [Galactic Republic - Legends](<https://starwars.fandom.com/wiki/Galactic_Republic/Legends>)  

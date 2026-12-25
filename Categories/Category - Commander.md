@@ -321,7 +321,7 @@ This section provides rules that allow GMs to use the *Star Wars* **Roleplaying 
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (59)
+## Pages in this category (60)
 
 - [[1.4 FD P-Tower Light Anti-Vehicle Battery]]
 - [[AA-70 Observation and Command Speeder]]
@@ -338,6 +338,7 @@ This section provides rules that allow GMs to use the *Star Wars* **Roleplaying 
 - [[COM C-52 Command Center]]
 - [[Commanding Presence talent]]
 - [[Commodore]]
+- [[Commodore (reSpec)]]
 - [[Conditioned talent]]
 - [[Confidence talent]]
 - [[CryonCorp Mk. I Cat's Eye Multipurpose Sensor Suite]]

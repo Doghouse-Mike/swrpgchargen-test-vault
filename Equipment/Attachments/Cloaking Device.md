@@ -1,8 +1,8 @@
 ---
 title: "Cloaking Device"
 source: "https://star-wars-rpg-ffg.fandom.com/wiki/Cloaking_Device"
-revision: 22457
-archived: 2026-11-23
+revision: 25679
+archived: 2026-12-25
 categories:
   - "[[Category - Attachments]]"
   - "[[Category - Spy]]"
@@ -32,7 +32,7 @@ Source: [^1]
 This attachment can be applied to any starship of silhouette 3 or larger.
 
 **Models Include:** Sienar Fleet Systems Mk III Stygium Cloaking Device, Kerner Corp Multi-Phase Hibridum Stealth System.\
-**Base Modifiers:** Provides a star ship with a cloaking device which can be activated or deactivated by spending a maneuver. A character must make a **[[Narrative Dice#Standard Difficulties|Daunting difficulty]] [[Perception (Cun)|Perception]]** or **[[Vigilance (Will)|Vigilance check]]** to spot a cloaked ship. Ships with an active cloaking device have their speed reduced by half (rounded up) and cannot use active sensors, comms, or weapons. The cloaking device\
+**Base Modifiers:** Provides a star ship with a cloaking device which can be activated or deactivated by spending a maneuver. A character must make a **[[Narrative Dice#Standard Difficulties|Daunting difficulty]] [[Perception (Cun)|Perception]]** or **[[Vigilance (Will)|Vigilance check]]** to spot a cloaked ship. Ships with an active cloaking device have their speed reduced by half (rounded up) and cannot use active sensors, comms, or weapons. The cloaking device *\[sic\]*\
 **Modification Options:** None.
 
 [^1]: [[Category - Spy|Cyphers and Masks]]: *A Sourcebook for Spies* (Page 62)

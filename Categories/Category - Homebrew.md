@@ -97,7 +97,7 @@ Whispers from Auratera - [[Category - Story - Whispers from Auratera|Story: Whis
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (759)
+## Pages in this category (764)
 
 - [[Or Else talent|...Or Else talent]]
 - [[00-3 Kraavan Medium Freighter]]
@@ -255,6 +255,7 @@ Whispers from Auratera - [[Category - Story - Whispers from Auratera|Story: Whis
 - [[Collision Avoidance System (Adjusted)]]
 - [[Collor Pondrat Plug-2 Behemoth]]
 - [[Collor Pondrat Plug-F Mammoth (Adjusted)]]
+- [[Commodore (reSpec)]]
 - [[Compelling Counterpart talent]]
 - [[Conditioned talent]]
 - [[Cordair Limousine Speeder]]
@@ -328,6 +329,7 @@ Whispers from Auratera - [[Category - Story - Whispers from Auratera|Story: Whis
 - [[Electromagnetic Pulse Launcher]]
 - [[Elsinore-Cordova Turbodyne 99-U]]
 - [[Embellishment talent]]
+- [[Emergency Bulkheads talent]]
 - [[Emergency Bypass talent]]
 - [[Emergency Outfitting talent]]
 - [[EMP Disruptor]]
@@ -365,7 +367,9 @@ Whispers from Auratera - [[Category - Story - Whispers from Auratera|Story: Whis
 - [[First Order Defector]]
 - [[First Order Loyalist]]
 - [[Fishing Trawler]]
+- [[Flagship talent]]
 - [[Flameout]]
+- [[Flank Speed! talent]]
 - [[Flash Charge]]
 - [[FlexPoly Bacta Suit]]
 - [[Fly Casual talent]]
@@ -603,6 +607,7 @@ Whispers from Auratera - [[Category - Story - Whispers from Auratera|Story: Whis
 - [[Politico (reSpec)]]
 - [[Porax-38 Starfighter]]
 - [[Porax-48 Gunship]]
+- [[Port of Call talent]]
 - [[Portable Comlink Relay]]
 - [[Portable Plasma Shield (weapon)]]
 - [[Pragmatic talent]]

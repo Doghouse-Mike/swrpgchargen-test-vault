@@ -1,8 +1,8 @@
 ---
 title: "Odona"
 source: "https://starwars.fandom.com/wiki/Odona"
-revision: 15715034
-archived: 2026-12-02
+revision: 15908665
+archived: 2026-12-25
 categories:
   - "Category - Canon articles"
   - "Category - Locations in grid square Q-17"
@@ -59,7 +59,7 @@ tags:
 > | **Societal information** | |
 > | Major exports | [Cordaxian ore](<https://starwars.fandom.com/wiki/Cordaxian_ore>)[^Annual-3-3] |
 
-**Odona** was a remote, harsh, rocky [planet](<https://starwars.fandom.com/wiki/Planet>) located in the[^Annual-3-3] [Outer Rim Territories](<https://starwars.fandom.com/wiki/Outer_Rim_Territories>).[^Galaxy-Map-1] Much of the planet was also covered by [seas](<https://starwars.fandom.com/wiki/Ocean>). Underneath ruins depicting four-armed warriors, Odona had networks of tunnels and secret alcoves that [[Pirate|pirates]] and [smugglers](<https://starwars.fandom.com/wiki/Smuggler>) used to avoid the [Galactic Empire](<https://starwars.fandom.com/wiki/Galactic_Empire>).
+**Odona** was a remote, harsh, rocky [planet](<https://starwars.fandom.com/wiki/Planet>) located in the[^Annual-3-3] [Outer Rim Territories](<https://starwars.fandom.com/wiki/Outer_Rim_Territories>).[^Galaxy-Map-1] Much of the planet was also covered by [seas](<https://starwars.fandom.com/wiki/Ocean>). Underneath ruins depicting four-armed warriors, Odona had networks of tunnels and secret alcoves that [[Pirate|pirates]] and [smugglers](<https://starwars.fandom.com/wiki/Smuggler>) used to avoid the [Galactic Empire](<https://starwars.fandom.com/wiki/Galactic_Empire>).[^Annual-3-3]
 
 While looking for a new base for the [Rebel Alliance](<https://starwars.fandom.com/wiki/Alliance_to_Restore_the_Republic>) after the [Battle of Yavin](<https://starwars.fandom.com/wiki/Battle_of_Yavin>), [Han Solo](<https://starwars.fandom.com/wiki/Han_Solo>) and [Princess](<https://starwars.fandom.com/wiki/Princess>) [Leia Organa](<https://starwars.fandom.com/wiki/Leia_Skywalker_Organa_Solo>) [traveled to Odona](<https://starwars.fandom.com/wiki/Mission_to_Odona>). They nearly froze to death during a severe snowstorm; the vengeful [[Nikto]] named [Frax](<https://starwars.fandom.com/wiki/Frax>) froze solid while attempting to shoot Organa.[^Annual-3-3]
 

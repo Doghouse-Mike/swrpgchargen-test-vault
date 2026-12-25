@@ -1,8 +1,8 @@
 ---
 title: "Rishi eel"
 source: "https://starwars.fandom.com/wiki/Rishi_eel"
-revision: 15717515
-archived: 2026-12-03
+revision: 15907969
+archived: 2026-12-25
 categories:
   - "Category - Canon articles"
   - "Category - Non-sentient species"
@@ -105,5 +105,6 @@ In other languages
 
 - [Deutsch](https://www.jedipedia.net/wiki/Rishi-Aal)
 - [español](https://starwars.fandom.com/es/wiki/Anguila_de_Rishi)
+- [français](https://starwars.fandom.com/fr/wiki/Anguille_de_Rishi)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%AA%E3%82%B7%E3%83%BB%E3%82%A4%E3%83%BC%E3%83%AB)
 - [polski](https://www.ossus.pl/biblioteka/W%C4%99gorz_rishi)

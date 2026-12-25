@@ -1,8 +1,8 @@
 ---
 title: "Fuzzball (species)"
 source: "https://starwars.fandom.com/wiki/Fuzzball_(species)"
-revision: 15812593
-archived: 2026-12-02
+revision: 15908648
+archived: 2026-12-25
 categories:
   - "Category - Canon articles"
   - "Category - Creatures of unspecified biology"

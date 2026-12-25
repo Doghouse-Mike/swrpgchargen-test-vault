@@ -1,8 +1,8 @@
 ---
 title: "Arakurth"
 source: "https://starwars.fandom.com/wiki/Arakurth"
-revision: 15793266
-archived: 2026-12-02
+revision: 15907898
+archived: 2026-12-25
 categories:
   - "Category - Canon articles"
   - "Category - Creatures of the Mid Rim"
@@ -106,4 +106,5 @@ In the [2022](<https://starwars.fandom.com/wiki/2022>) non-[canon](<https://star
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Criatura_no_identificada_(Nebulosa_Tif%C3%B3nica%29)
+- [français](https://starwars.fandom.com/fr/wiki/Arakurth)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%A2%E3%83%A9%E3%82%AF%E3%83%AB%E3%82%B9)

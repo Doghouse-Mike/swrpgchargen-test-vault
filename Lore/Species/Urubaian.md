@@ -1,8 +1,8 @@
 ---
 title: "Urubaian"
 source: "https://starwars.fandom.com/wiki/Urubaian"
-revision: 15824658
-archived: 2026-12-03
+revision: 15908020
+archived: 2026-12-25
 categories:
   - "Category - Canon articles"
   - "Category - Sentient species"
@@ -59,6 +59,7 @@ Concept art by Kieran McKeown[^Best-5]
 ## Appearances
 
 - [*Jar Jar* 1](<https://starwars.fandom.com/wiki/Jar_Jar_1>) (First appearance)
+- [*Rogue One - Cassian Andor* 1](<https://starwars.fandom.com/wiki/Rogue_One_–_Cassian_Andor_1>)
 
 ## Notes and references
 
@@ -75,4 +76,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Urubaiano)
 
 - Related categories:
-- Urubaians
+- [Urubaians](<https://starwars.fandom.com/wiki/Category:Urubaians>)

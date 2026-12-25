@@ -1,8 +1,8 @@
 ---
 title: "Konos"
 source: "https://starwars.fandom.com/wiki/Konos"
-revision: 15905344
-archived: 2026-12-21
+revision: 15908864
+archived: 2026-12-25
 categories:
   - "Category - Canon articles"
   - "Category - Colonies locations"
@@ -32,7 +32,7 @@ tags:
 
 ## Behind the scenes
 
-Konos was mentioned in the [first issue](<https://starwars.fandom.com/wiki/Han_Solo_1>) of the [comic book](<https://starwars.fandom.com/wiki/Star_Wars_comic_books>) series *[Star Wars: Han Solo](<https://starwars.fandom.com/wiki/Star_Wars:_Han_Solo>)*,[^HS1-3] which was written by [Marjorie Liu](<https://starwars.fandom.com/wiki/Marjorie_Liu>) and published by [Marvel Comics](<https://starwars.fandom.com/wiki/Marvel_Comics>) on [June 15](<https://starwars.fandom.com/wiki/June_15>), [2016](<https://starwars.fandom.com/wiki/2016>).[^Marvel-6]
+Konos was mentioned in the [first issue](<https://starwars.fandom.com/wiki/Han_Solo_1>) of the [2016](<https://starwars.fandom.com/wiki/2016>) [comic book](<https://starwars.fandom.com/wiki/Star_Wars_comic_books>) miniseries *[Star Wars: Han Solo](<https://starwars.fandom.com/wiki/Star_Wars:_Han_Solo>)*. The issue was written by [Marjorie Liu](<https://starwars.fandom.com/wiki/Marjorie_Liu>) and published by [Marvel Comics](<https://starwars.fandom.com/wiki/Marvel_Comics>)[^HS1-3] on [June 15](<https://starwars.fandom.com/wiki/June_15>), 2016.[^Marvel-6]
 
 ## Appearances
 

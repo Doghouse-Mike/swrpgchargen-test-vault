@@ -1,8 +1,8 @@
 ---
 title: "Ardennian"
 source: "https://starwars.fandom.com/wiki/Ardennian"
-revision: 15883495
-archived: 2026-12-02
+revision: 15907597
+archived: 2026-12-25
 categories:
   - "Category - Canon articles"
   - "Category - Outer Rim Territories sentient species"
@@ -180,7 +180,7 @@ Several early concepts differed markedly from the final look, one by Manzella an
 - [Trailer - Pedro Pascal Stars in The Mandalorian and Grogu](https://www.starwars.com/news/star-wars-the-mandalorian-and-grogu-trailer-key-art-2) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20260217174809/https://www.starwars.com/news/star-wars-the-mandalorian-and-grogu-trailer-key-art-2))
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
-   "*Star Wars: The Mandalorian and Grogu*: Strap In!" — [*Star Wars Insider* 237](<https://starwars.fandom.com/wiki/Star_Wars_Insider_237>) (as Adrennian)
+   "[*Star Wars: The Mandalorian and Grogu*: Strap In!](<https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian_and_Grogu:_Strap_In!>)" — [*Star Wars Insider* 237](<https://starwars.fandom.com/wiki/Star_Wars_Insider_237>) (as Adrennian)
 - [Rio Durant](https://www.starwars.com/databank/rio-durant) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20180416224522/https://www.starwars.com/databank/rio-durant)) (First identified as Ardennian)
 
 ## Notes and references
@@ -230,4 +230,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Ardennial%C4%B1)
 
 - Related categories:
-- Ardennians
+- [Ardennians](<https://starwars.fandom.com/wiki/Category:Ardennians>)

@@ -77,7 +77,7 @@ tags:
 
 > [!tip] Trade & places
 > **Major cities:** [Bollin](<https://starwars.fandom.com/wiki/Bollin>), [Gadrin](<https://starwars.fandom.com/wiki/Gadrin>), [Hedrett](<https://starwars.fandom.com/wiki/Hedrett>), [Lissken](<https://starwars.fandom.com/wiki/Lissken>), [Mikish](<https://starwars.fandom.com/wiki/Mikish>), [Soboll](<https://starwars.fandom.com/wiki/Soboll>), [Tindark](<https://starwars.fandom.com/wiki/Tindark>)  
-> **Points of interest:** [Cloud Mountain](<https://starwars.fandom.com/wiki/Cloud_Mountain>), [Hiironi irstat](<https://starwars.fandom.com/wiki/Hiironi_irstat>), [Ishkik caverns](<https://starwars.fandom.com/wiki/Ishkik_caverns>), [Kiallquis Mountain Range](<https://starwars.fandom.com/wiki/Kiallquis_Mountain_Range>), [Kiirloor](<https://starwars.fandom.com/wiki/Kiirloor>), [Sacred ch'hala tree grove](<https://starwars.fandom.com/wiki/Sacred_ch'hala_tree_grove>)  
+> **Points of interest:** [Cloud Mountain](<https://starwars.fandom.com/wiki/Cloud_Mountain>), [Hiironi irstat](<https://starwars.fandom.com/wiki/Hiironi_irstat>), [Ishkik Caverns](<https://starwars.fandom.com/wiki/Ishkik_Caverns>), [Kiallquis Mountain Range](<https://starwars.fandom.com/wiki/Kiallquis_Mountain_Range>), [Kiirloor](<https://starwars.fandom.com/wiki/Kiirloor>), [Sacred ch'hala tree grove](<https://starwars.fandom.com/wiki/Sacred_ch'hala_tree_grove>)  
 
 ## Through the eras
 

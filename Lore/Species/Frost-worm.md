@@ -1,8 +1,8 @@
 ---
 title: "Frost-worm"
 source: "https://starwars.fandom.com/wiki/Frost-worm"
-revision: 15906142
-archived: 2026-12-21
+revision: 15908876
+archived: 2026-12-25
 categories:
   - "Category - Canon articles"
   - "Category - Creatures of unspecified diet"
@@ -34,7 +34,7 @@ Frost-worms were mentioned in the "A Pirate's Fortune" expansion for [Massive En
 
 ## Appearances
 
-- *[Star Wars Outlaws](<https://starwars.fandom.com/wiki/Star_Wars_Outlaws>)* (*A Pirate's Fortune* DLC) (First mentioned)
+- *[Star Wars Outlaws](<https://starwars.fandom.com/wiki/Star_Wars_Outlaws>)* (First mentioned) (*A Pirate's Fortune* DLC)
 
 ## Notes and references
 

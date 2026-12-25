@@ -4,8 +4,8 @@ aliases:
   - "Oovo Four"
   - "Oovo IV"
 source: "https://starwars.fandom.com/wiki/Oovo_4"
-revision: 15799138
-archived: 2026-12-02
+revision: 15908022
+archived: 2026-12-25
 categories:
   - "Category - Canon articles"
   - "Category - Galactic Empire moons"
@@ -73,12 +73,12 @@ Located near [asteroid](<https://starwars.fandom.com/wiki/Asteroid>)-strewn [spa
 
 > "*My mission is confidential. All I can tell you is that I'm escorting a prisoner to Oovo 4.*"
 >
-> ―K-2SO
+> ―K-2SO's cover story when confronted by stormtroopers on Kafrene
 >
 
 At some point by [32 BBY](<https://starwars.fandom.com/wiki/32_BBY>),[^Chronology-note-11] the [Mandalorian](<https://starwars.fandom.com/wiki/Mandalorian>) [bounty hunter](<https://starwars.fandom.com/wiki/Bounty_hunter>) [Jango Fett](<https://starwars.fandom.com/wiki/Jango_Fett>) stole a Firespray-31 from Oovo 4 and named it *[[Slave I]]*.[^Star-Pilot-12] Later, during the [reign](<https://starwars.fandom.com/wiki/Imperial_Era>) of the Galactic Empire, the moon became home to the [Oovo Four detention center](<https://starwars.fandom.com/wiki/Oovo_Four_detention_center>), and after [[Bodyguard|bodyguard]] [[Instructor|instructor]] [Juahir Madras](<https://starwars.fandom.com/wiki/Juahir_Madras>) was [arrested](<https://starwars.fandom.com/wiki/Imperial_espionage_operation>) for convincing her trainees to both assault and [murder](<https://starwars.fandom.com/wiki/Death>) [Imperial Senators](<https://starwars.fandom.com/wiki/Imperial_Senate>) they were tasked with protecting, she was [imprisoned](<https://starwars.fandom.com/wiki/Prisoner>) at the detention center. While imprisoned, Madras sent at least twenty messages to her friend [Governor](<https://starwars.fandom.com/wiki/Governor>) [Arihnda Pryce](<https://starwars.fandom.com/wiki/Arihnda_Pryce>) of the [planet](<https://starwars.fandom.com/wiki/Planet>) [[Lothal]].[^Thrawn-4]
 
-During their [mission to the Ring of Kafrene](<https://starwars.fandom.com/wiki/Mission_to_the_Ring_of_Kafrene>), the [Alliance to Restore the Republic](<https://starwars.fandom.com/wiki/Alliance_to_Restore_the_Republic>) [spy](<https://starwars.fandom.com/wiki/Spy>) and his reprogrammed Imperial [KX-series security droid](<https://starwars.fandom.com/wiki/KX-series_security_droid>) ran into a patrol of [Stormtroopers](<https://starwars.fandom.com/wiki/Stormtrooper>) outside of the [fry-market](<https://starwars.fandom.com/wiki/Fry-market>). When questioned by the Imperials, K-2SO made up the story that he was barred from revealing details, but that he was taking a prisoner to **Oovo 4**.[^Cassian1-10]
+During their [mission to the Ring of Kafrene](<https://starwars.fandom.com/wiki/Mission_to_the_Ring_of_Kafrene>), the [Rebel Alliance](<https://starwars.fandom.com/wiki/Alliance_to_Restore_the_Republic>) [spy](<https://starwars.fandom.com/wiki/Spy>) [Cassian Andor](<https://starwars.fandom.com/wiki/Cassian_Jeron_Andor>) and his reprogrammed Imperial [KX-series security droid](<https://starwars.fandom.com/wiki/KX-series_security_droid>) [K-2SO](<https://starwars.fandom.com/wiki/K-2SO>) ran into a patrol of [stormtroopers](<https://starwars.fandom.com/wiki/Stormtrooper>) outside of the [fry-market](<https://starwars.fandom.com/wiki/Fry-market>). When questioned by the Imperials, K-2SO made up the story that he was barred from revealing details, but that he was taking a prisoner to Oovo 4.[^Cassian1-10]
 
 In [9 ABY](<https://starwars.fandom.com/wiki/9_ABY>),[^Date-13] the [New Republic](<https://starwars.fandom.com/wiki/New_Republic>) controlled Oovo 4. The [[Zabrak]] [Thene Kross](<https://starwars.fandom.com/wiki/Thene_Kross>) was listed as being sentenced to thirty [years](<https://starwars.fandom.com/wiki/Standard_year>) on the moon for theft of [starships](<https://starwars.fandom.com/wiki/Starship>) and resisting arrest.[^Chapter14-5]
 

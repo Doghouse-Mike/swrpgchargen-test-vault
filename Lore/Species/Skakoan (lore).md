@@ -3,8 +3,8 @@ title: "Skakoan"
 aliases:
   - "Skakoans"
 source: "https://starwars.fandom.com/wiki/Skakoan"
-revision: 15905725
-archived: 2026-12-21
+revision: 15906929
+archived: 2026-12-25
 categories:
   - "Category - Canon articles"
   - "Category - Core Worlds sentient species"
@@ -111,15 +111,25 @@ Other nearby inhabited worlds mostly ignored Skako, believing it to be uninhabit
 
 ### Isolationist industrialists
 
-![Wat Tambor|200](https://static.wikia.nocookie.net/starwars/images/a/ad/WatTambor-TCW.png/revision/latest/scale-to-width-down/800)
+![Wat Tambor arose to become foreman of the Techno Union and greatly changed things for his people.|300](https://static.wikia.nocookie.net/starwars/images/2/2b/WatTambor-Icons2027.png/revision/latest/scale-to-width-down/800)
 
-Wat Tambor
+> [!quote] Image text
+> Wat Tambor arose to become foreman of the Techno Union and greatly changed things for his people.
+
+Wat Tambor arose to become foreman of the Techno Union and greatly changed things for his people.
 
 Despite Skako being located within the [Core Worlds](<https://starwars.fandom.com/wiki/Core_Worlds>), Skakoans remained disconnected from the [Galactic Republic](<https://starwars.fandom.com/wiki/Galactic_Republic>) for [millennia](<https://starwars.fandom.com/wiki/Millennium>) due to the differences in Skakoans' environmental needs compared to other species. As the rest of the galaxy advanced around them, the species developed their own sophisticated civilization which harnessed the power of their unusual atmosphere and advanced technology. Despite their difficulties in traveling away from home, they created galactic companies like [Baktoid Armor Workshop](<https://starwars.fandom.com/wiki/Baktoid_Armor_Workshop>), which they headquartered on Skako so that offworlders would have to come to them and they could avoid traveling offworld.[^FO-5]
 
 Even when Skakoans did begin leaving Skako, they avoided Republic membership as they did not wish to deal with [Galactic Senate](<https://starwars.fandom.com/wiki/Galactic_Senate>) representation or political shenanigans. This eventually changed when the Skakoan [Wat Tambor](<https://starwars.fandom.com/wiki/Wat_Tambor>) became [foreman](<https://starwars.fandom.com/wiki/Foreman>) of the [Techno Union](<https://starwars.fandom.com/wiki/Techno_Union>) and began serving as its representative in the Senate, making him de facto representative of Skako as well. The headquarters of the Techno Union were moved to Skako Minor so that, as with Baktoid Armor Workshop, outsiders were forced to come to Skako and deal on the Skakoans' terms.[^FO-5]
 
 ### Galactic wars
+
+![The Techno Union profited greatly from the Clone Wars.|300](https://static.wikia.nocookie.net/starwars/images/1/14/WartimeProfiteering-TotR.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> The Techno Union profited greatly from the Clone Wars.
+
+The Techno Union profited greatly from the Clone Wars.
 
 During the [Separatist Crisis](<https://starwars.fandom.com/wiki/Separatist_Crisis>) and [Clone Wars](<https://starwars.fandom.com/wiki/Clone_Wars>) that followed, Tambor and other Skakoan business interests feared Republic overreach and sided with the [Confederacy of Independent Systems](<https://starwars.fandom.com/wiki/Confederacy_of_Independent_Systems>), unaware that they were being manipulated by the [Sith](<https://starwars.fandom.com/wiki/Sith>). While the Techno Union remained officially neutral, Tambor directly aided Separatist efforts, turning the Republic against Skako with his expansionist tendencies[^FO-5] and resulting in the [conquest of Skako](<https://starwars.fandom.com/wiki/Conquest_of_Skako>).[^Skako-Note-12] [Skakoan commandos](<https://starwars.fandom.com/wiki/Skakoan_commando>) and [combat engineers](<https://starwars.fandom.com/wiki/Combat_engineer_(Techno_Union)>) were active under the Techno Union.[^Rise-13] Prior to and during the Clone Wars, the Skakoan combat engineers worked on developing the [octuptarra tri-droid](<https://starwars.fandom.com/wiki/Octuptarra_tri-droid>) for the Techno Union.[^OSWM-124-14] Once Tambor was [killed](<https://starwars.fandom.com/wiki/Death>)[^FO-5] by the [Sith Lord](<https://starwars.fandom.com/wiki/Sith_Lord>) [Darth Vader](<https://starwars.fandom.com/wiki/Anakin_Skywalker>)[^Vader-28-15] and the Confederacy defeated at the end of the war, the Republic quickly sanctioned Skako despite the fact that it had only indirectly aided the Separatists. The [Galactic Empire](<https://starwars.fandom.com/wiki/Galactic_Empire>), successor state to the Republic, inherited its predecessor's prejudice against the world, and Skakoans found themselves to be shunned as enemies of the [Emperor](<https://starwars.fandom.com/wiki/Galactic_Emperor>). The Techno Union was dissolved, removing the species' major means of galactic influence.[^FO-5]
 

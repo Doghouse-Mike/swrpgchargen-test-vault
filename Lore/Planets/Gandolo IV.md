@@ -1,8 +1,8 @@
 ---
 title: "Gandolo IV"
 source: "https://starwars.fandom.com/wiki/Gandolo_IV"
-revision: 15773348
-archived: 2026-12-02
+revision: 15908280
+archived: 2026-12-25
 categories:
   - "Category - Astronomical objects in the New Territories"
   - "Category - Astronomical objects in the Outer Rim Territories"
@@ -74,3 +74,7 @@ In the current *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [cano
 [^Date-4]: The events of "[Tooth and Claw](<https://starwars.fandom.com/wiki/Tooth_and_Claw>)" take place in parallel to the events of [*Star Wars*: Episode V *The Empire Strikes Back*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_V_The_Empire_Strikes_Back>), which *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)* dates to [3 ABY](<https://starwars.fandom.com/wiki/3_ABY>).
 [^GG3-5]: *[Galaxy Guide 3: The Empire Strikes Back](<https://starwars.fandom.com/wiki/Galaxy_Guide_3:_The_Empire_Strikes_Back>)*
 [^Rebellion-6]: [*Star Wars: Rebellion*](<https://starwars.fandom.com/wiki/Star_Wars:_Rebellion_(video_game)>)
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Gandolo_IV)

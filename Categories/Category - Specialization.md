@@ -17,7 +17,7 @@ An important consideration at this stage is the fact that a character’s career
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (194)
+## Pages in this category (195)
 
 - [[Acolyte]]
 - [[Advisor]]
@@ -60,6 +60,7 @@ An important consideration at this stage is the fact that a character’s career
 - [[Colossus]]
 - [[Commando]]
 - [[Commodore]]
+- [[Commodore (reSpec)]]
 - [[Courier]]
 - [[Cyber Tech]]
 - [[Cyber Tech (reSpec)]]

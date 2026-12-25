@@ -638,7 +638,7 @@ Specialization trees contain twenty talents each, tailored towards the flavor an
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (729)
+## Pages in this category (733)
 
 - [[Or Else talent|...Or Else talent]]
 - [[A Call For Aid talent]]
@@ -812,6 +812,7 @@ Specialization trees contain twenty talents each, tailored towards the flavor an
 - [[Dynamic Personality talent]]
 - [[Embellishment talent]]
 - [[Embrace Your Hate talent]]
+- [[Emergency Bulkheads talent]]
 - [[Emergency Bypass talent]]
 - [[Emergency Outfitting talent]]
 - [[Empty Soul talent]]
@@ -857,6 +858,8 @@ Specialization trees contain twenty talents each, tailored towards the flavor an
 - [[Fire Support talent]]
 - [[Fire When Ready talent]]
 - [[First Among Brothers talent]]
+- [[Flagship talent]]
+- [[Flank Speed! talent]]
 - [[Flows Through All Things talent]]
 - [[Fly Casual talent]]
 - [[Follow My Lead talent]]
@@ -1129,6 +1132,7 @@ Specialization trees contain twenty talents each, tailored towards the flavor an
 - [[Planet Mapper talent]]
 - [[Plausible Deniability talent]]
 - [[Point Blank talent]]
+- [[Port of Call talent]]
 - [[Positive Spin talent]]
 - [[Power From Pain talent]]
 - [[Power Of Darkness talent]]

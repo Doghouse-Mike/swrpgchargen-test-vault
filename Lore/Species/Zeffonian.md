@@ -1,8 +1,8 @@
 ---
 title: "Zeffonian"
 source: "https://starwars.fandom.com/wiki/Zeffonian"
-revision: 15822515
-archived: 2026-12-03
+revision: 15909000
+archived: 2026-12-25
 categories:
   - "Category - Canon articles"
   - "Category - Extinct sentient species"
@@ -119,7 +119,7 @@ The skeleton of a Zeffonian who had been killed in a disaster laid on Zeffo in a
 
 The skeleton of a Zeffonian laborer who had been part of a work force who helped construct the Tomb of Miktrull, but had died before it was finished, remained in a hidden chamber in the complex. The tomb was also the location of another skeleton of a Zeffonian laborer who had been worked to death. At some point, a [Zeffo soldier](<https://starwars.fandom.com/wiki/Unidentified_Zeffo_soldier>) tried to steal an offering to Miktrull from the tomb, but was killed for it, with their bones remaining in a room next an offering room with votive [candles](<https://starwars.fandom.com/wiki/Candle>).[^JFO-1]
 
-A hastily build [burial](<https://starwars.fandom.com/wiki/Burial>) site containing the bones of at least one Zeffonian was located in a cave next to the [Great Divide](<https://starwars.fandom.com/wiki/Great_Divide>) on Bogano; with another skeleton laying in the [grass](<https://starwars.fandom.com/wiki/Grass>) outside the cave.[^JFO-1]
+A hastily built [burial](<https://starwars.fandom.com/wiki/Burial>) site containing the bones of at least one Zeffonian was located in a cave next to the [Great Divide](<https://starwars.fandom.com/wiki/Great_Divide>), on Bogano, with another skeleton laying in the [grass](<https://starwars.fandom.com/wiki/Grass>) outside the cave.[^JFO-1]
 
 ## Behind the scenes
 
@@ -171,7 +171,7 @@ Concept art by Bruno Werneck[^ArtofJFO-6]
 - [*Star Wars* Inside Intel: Religions of the Force](<https://starwars.fandom.com/wiki/Star_Wars_Inside_Intel>) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([article](https://www.starwars.com/news/star-wars-inside-intel-religions-of-the-force)) ([backup link](https://web.archive.org/web/20210720151805/https://www.starwars.com/news/star-wars-inside-intel-religions-of-the-force))
 - *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)*
 - *[Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia:_The_Comprehensive_Guide_to_the_Star_Wars_Galaxy>)*
-- [*Star Wars*: Unlimited](<https://starwars.fandom.com/wiki/Star_Wars:_Unlimited>) — *[Legends of the Force](<https://starwars.fandom.com/wiki/Legends_of_the_Force>)* Card: [Life Wind Sage](https://starwarsunlimited.com/cards?cid=5522824465)  ([backup link](https://megalodon.jp/2026-0919-1247-52/https://starwarsunlimited.com:443/cards?cid=5522824465)) (Picture only)
+- [*Star Wars*: Unlimited](<https://starwars.fandom.com/wiki/Star_Wars:_Unlimited>) — *[Legends of the Force](<https://starwars.fandom.com/wiki/Legends_of_the_Force>)* Card: [Life Wind Sage](https://starwarsunlimited.com/cards?cid=5522824465)  (content now obsolete; [backup link](https://megalodon.jp/2026-0919-1247-52/https://starwarsunlimited.com:443/cards?cid=5522824465)) (Picture only)
 - [Bogano](https://www.starwars.com/databank/bogano) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20191029163201/https://www.starwars.com/databank/bogano)) (Picture only)
 - [Cal Kestis](https://www.starwars.com/databank/cal-kestis) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20230320175029/https://www.starwars.com/databank/cal-kestis)) (Indirect mention only)
 - [Eno Cordova](https://www.starwars.com/databank/eno-cordova) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20250915213705/https://www.starwars.com/databank/eno-cordova))
@@ -197,4 +197,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Zeffolu)
 
 - Related categories:
-- Zeffo
+- [Zeffo](<https://starwars.fandom.com/wiki/Category:Zeffo>)

@@ -3,8 +3,8 @@ title: "Category:ReSpecialized"
 aliases:
   - "Category:ReSpecialized"
 source: "https://star-wars-rpg-ffg.fandom.com/wiki/Category:ReSpecialized"
-revision: 25611
-archived: 2026-11-23
+revision: 25680
+archived: 2026-12-25
 categories:
   - "[[Category - Homebrew]]"
 homebrew: true
@@ -53,6 +53,9 @@ All Edge of the Empire reSpecialized trees are now available, having completed t
 - [[Operator (reSpec)|Operator]]
 - [[Skip Tracer (reSpec)|Skip Tracer]]
 - [[Survivalist (reSpec)|Survivalist]]
+- Signature Abilities
+  - Always Get My Mark
+  - Unmatched Devastation
 
 ##### [[Category - Colonist|Colonist]]
 
@@ -115,12 +118,15 @@ All Edge of the Empire reSpecialized trees are now available, having completed t
 
 ##### Commander
 
-- Commodore
+- [[Commodore (reSpec)|Commodore]]
 - Figurehead
 - Instructor
 - Squadron Leader
 - Strategist
 - Tactician
+- Signature Abilities
+  - Rousing Oratory
+  - Unmatched Authority
 
 ##### [[Category - Diplomat|Diplomat]]
 
@@ -231,19 +237,19 @@ All Edge of the Empire reSpecialized trees are now available, having completed t
 
 ### Development Updates
 
-#### Version .60 - Diplomat Review
+#### Version .64 - Commander Review
 
 ### Development Roadmap
 
-#### Version .62 - Guardian
+#### Version .66 - Mystic
 
-#### Version .64 - Commander Review
+#### Version .68 - Spy Review
 
 ## POPULAR CONTENT IN THE RESPECIALIZED PROJECT
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (233)
+## Pages in this category (238)
 
 - [[Or Else talent|...Or Else talent]]
 - [[A Call For Aid talent]]
@@ -280,6 +286,7 @@ All Edge of the Empire reSpecialized trees are now available, having completed t
 - [[Charmer (reSpec)]]
 - [[Clear The Room talent]]
 - [[Codebreaker talent]]
+- [[Commodore (reSpec)]]
 - [[Compelling Counterpart talent]]
 - [[Conditioned talent]]
 - [[Cyber Tech (reSpec)]]
@@ -302,6 +309,7 @@ All Edge of the Empire reSpecialized trees are now available, having completed t
 - [[Droid Tech (reSpec)]]
 - [[Dynamic Personality talent]]
 - [[Embellishment talent]]
+- [[Emergency Bulkheads talent]]
 - [[Emergency Bypass talent]]
 - [[Emergency Outfitting talent]]
 - [[Energy Siphon talent]]
@@ -318,6 +326,8 @@ All Edge of the Empire reSpecialized trees are now available, having completed t
 - [[Field Researcher talent]]
 - [[Find The Story talent]]
 - [[Fine Tuning talent]]
+- [[Flagship talent]]
+- [[Flank Speed! talent]]
 - [[Fly Casual talent]]
 - [[Follow My Lead talent]]
 - [[For A Good Cause talent]]
@@ -404,6 +414,7 @@ All Edge of the Empire reSpecialized trees are now available, having completed t
 - [[Persistent Targeting talent]]
 - [[Personal Body Guard talent]]
 - [[Politico (reSpec)]]
+- [[Port of Call talent]]
 - [[Precise Aim talent]]
 - [[Prepare for Turbulence talent]]
 - [[Propagandist (reSpec)]]
